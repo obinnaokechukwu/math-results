@@ -73,11 +73,12 @@ public import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
 public section
 
 /-! # Most convex bodies are not Turán domains
-Exact final mathematical declaration interfaces. The only holes are the advertised
-theorem proofs; all definitions and the statement heads are the literal verified source.
+The published statement interface repeats the exact mathematical definitions of the
+verified library under a separate API namespace. The Solution connects these statements
+to the original named mathematical proofs by checked typed transport.
 -/
 
-namespace TuranConvex
+namespace TuranPublished
 open MeasureTheory
 open scoped ComplexOrder
 /-- The Euclidean ambient space of the specified dimension. -/
@@ -90,12 +91,13 @@ abbrev SymmetricBody (d : ℕ) :=
     (∀ x ∈ K, -x ∈ K) ∧ (interior (K : Set (Ambient d))).Nonempty}
 
 /-- Positivity of every Gram matrix for finite lists (repetitions allowed). -/
-def PositiveDefinite {d : ℕ} (f : Ambient d → ℂ) : Prop :=
+@[expose] def PositiveDefinite {d : ℕ} (f : Ambient d → ℂ) : Prop :=
   ∀ (n : ℕ) (x : Fin n → Ambient d),
     (Matrix.of (fun i j ↦ f (x i - x j))).PosSemidef
 
+attribute [-instance] instCommCStarAlgebraComplex in
 /-- Normalized continuous positive definite test with closed support in the requested set. -/
-def Admissible {d : ℕ} (U : Set (Ambient d)) (f : Ambient d → ℂ) : Prop :=
+@[expose] def Admissible {d : ℕ} (U : Set (Ambient d)) (f : Ambient d → ℂ) : Prop :=
   Continuous f ∧ PositiveDefinite f ∧ f 0 = 1 ∧ tsupport f ⊆ U
 
 /-- A named finite-dimensionality witness keeps the canonical Euclidean volume's
@@ -105,39 +107,39 @@ theorem ambient_moduleFinite (d : ℕ) : Module.Finite ℝ (Ambient d) := inferI
 theorem ambient_borelSpace (d : ℕ) : BorelSpace (Ambient d) := inferInstance
 
 theorem four_atLeastTwo : Nat.AtLeastTwo 4 := inferInstance
-end TuranConvex
+end TuranPublished
 
-namespace TuranConvex
+namespace TuranPublished
 open MeasureTheory
 open scoped ComplexOrder
 attribute [local instance 2000] ambient_moduleFinite ambient_borelSpace four_atLeastTwo
 /-- Integrals of admissible tests, taking the real part of their Bochner integral. -/
-def ObjectiveValues {d : ℕ} (U : Set (Ambient d)) : Set ℝ :=
+@[expose] def ObjectiveValues {d : ℕ} (U : Set (Ambient d)) : Set ℝ :=
   {r | ∃ f : Ambient d → ℂ, Admissible U f ∧ r = (∫ x, f x).re}
 
 /-- Real Turán objective, used for the paper's compact, nondegenerate domains. -/
-noncomputable def turanConstant {d : ℕ} (U : Set (Ambient d)) : ℝ :=
+@[expose] noncomputable def turanConstant {d : ℕ} (U : Set (Ambient d)) : ℝ :=
   sSup (ObjectiveValues U)
-end TuranConvex
+end TuranPublished
 
-namespace TuranConvex
+namespace TuranPublished
 open MeasureTheory
 open scoped ComplexOrder
 attribute [local instance 2000] four_atLeastTwo
 /-- The coefficient of the square in the scalar polar penalty. -/
-noncomputable def polarPenaltyCoefficient (d : ℕ) : ℝ :=
+@[expose] noncomputable def polarPenaltyCoefficient (d : ℕ) : ℝ :=
   (d : ℝ) * ((d : ℝ) + 4) / 4
 
 /-- The real cost corresponding to a trial odd moment, before minimization. -/
-noncomputable def polarPenaltyCost (d : ℕ) (s y : ℝ) : ℝ :=
+@[expose] noncomputable def polarPenaltyCost (d : ℕ) (s y : ℝ) : ℝ :=
   polarPenaltyCoefficient d * (s + y) ^ 2 + (d : ℝ) * y
 
 /-- The infimum of the polar penalty costs over nonnegative odd moments. -/
-noncomputable def polarPenalty (d : ℕ) (s : ℝ) : ℝ :=
+@[expose] noncomputable def polarPenalty (d : ℕ) (s : ℝ) : ℝ :=
   sInf (polarPenaltyCost d s '' Set.Ici 0)
-end TuranConvex
+end TuranPublished
 
-namespace TuranConvex
+namespace TuranPublished
 open MeasureTheory
 open scoped ComplexOrder
 theorem six_atLeastTwo : Nat.AtLeastTwo 6 := inferInstance
@@ -147,9 +149,9 @@ theorem twelve_atLeastTwo : Nat.AtLeastTwo 12 := inferInstance
 theorem three_atLeastTwo : Nat.AtLeastTwo 3 := inferInstance
 
 theorem two_atLeastTwo : Nat.AtLeastTwo 2 := inferInstance
-end TuranConvex
+end TuranPublished
 
-namespace TuranConvex
+namespace TuranPublished
 open MeasureTheory
 open scoped ComplexOrder Matrix RealInnerProductSpace
 theorem planeModuleFinite : Module.Finite ℝ (Ambient 2) := ambient_moduleFinite 2
@@ -159,40 +161,40 @@ theorem planeBorelSpace : BorelSpace (Ambient 2) := ambient_borelSpace 2
 theorem planeIndexNeZero : NeZero (1+1 : ℕ) := inferInstance
 
 theorem planeIndexAtLeastTwo : Nat.AtLeastTwo (1+1) := inferInstance
-end TuranConvex
+end TuranPublished
 
-namespace TuranConvex
+namespace TuranPublished
 open MeasureTheory
 open scoped ComplexOrder Matrix RealInnerProductSpace
 attribute [local instance 2000] four_atLeastTwo two_atLeastTwo
 attribute [local instance 3000] planeModuleFinite planeBorelSpace planeIndexNeZero planeIndexAtLeastTwo
 /-- The actual star body given by the inequality in the main manuscript. -/
-def planarStarBody : Set (Ambient 2) :=
+@[expose] def planarStarBody : Set (Ambient 2) :=
   {p | |p 1| + (p 0)^2 + |p 0| + max 0 (|p 0| - 1/4) ≤ 1}
-end TuranConvex
+end TuranPublished
 
-namespace TuranConvex
+namespace TuranPublished
 open MeasureTheory
 open scoped ComplexOrder Matrix RealInnerProductSpace FourierTransform
 attribute [local instance 3000] ambient_moduleFinite ambient_borelSpace four_atLeastTwo two_atLeastTwo planeModuleFinite planeBorelSpace planeIndexNeZero planeIndexAtLeastTwo
 /-- The paper's unnormalized physical Fourier transform with angular frequency. -/
 @[expose] noncomputable def angularFourier {d : ℕ} (f : Ambient d → ℂ) (ξ : Ambient d) : ℂ :=
   ∫ x : Ambient d, Complex.exp (-Complex.I * (inner ℝ x ξ : ℂ)) * f x
-end TuranConvex
+end TuranPublished
 
-namespace TuranConvex
+namespace TuranPublished
 open MeasureTheory Filter
 open scoped ComplexOrder Matrix RealInnerProductSpace FourierTransform Laplacian Pointwise Topology Convolution ENNReal
 /-- Named canonical scalar-tower witness for normalized Haar measures. -/
 theorem ennrealMeasureScalarTower : IsScalarTower ℝ≥0∞ ℝ≥0∞ ℝ≥0∞ := inferInstance
-end TuranConvex
+end TuranPublished
 
-namespace TuranConvex
+namespace TuranPublished
 open MeasureTheory Filter
 open scoped ComplexOrder Matrix RealInnerProductSpace FourierTransform Laplacian Pointwise Topology Convolution ENNReal
 attribute [local instance 2000] ambient_moduleFinite ambient_borelSpace
 /-- The closed Euclidean unit ball used in the physical moment identities. -/
-noncomputable def polarUnitBall (d : ℕ) : Set (Ambient d) :=
+@[expose] noncomputable def polarUnitBall (d : ℕ) : Set (Ambient d) :=
   Metric.closedBall 0 1
 
 /-- The actual unit-sphere subtype for Euclidean angular integration. -/
@@ -200,42 +202,42 @@ abbrev polarUnitSphere (d : ℕ) :=
   ↥(Metric.sphere (0 : Ambient d) 1)
 
 /-- The real Haar volume of the Euclidean unit ball. -/
-noncomputable def polarUnitBallVolume (d : ℕ) : ℝ :=
+@[expose] noncomputable def polarUnitBallVolume (d : ℕ) : ℝ :=
   (volume : Measure (Ambient d)).real (polarUnitBall d)
 
 /-- Haar-induced spherical measure divided by its total mass. -/
-noncomputable def unitSphereHaarProb (d : ℕ) : Measure (polarUnitSphere d) :=
+@[expose] noncomputable def unitSphereHaarProb (d : ℕ) : Measure (polarUnitSphere d) :=
   let σ := (volume : Measure (Ambient d)).toSphere
   @SMul.smul ℝ≥0∞ (Measure (polarUnitSphere d))
     (@MeasureTheory.Measure.instSMul (polarUnitSphere d) ℝ≥0∞ _ _ ennrealMeasureScalarTower)
     (σ Set.univ)⁻¹ σ
 
 /-- The positively oriented ray weight of the manuscript, dω = h⁻ᵈ dσ. -/
-noncomputable def polarRayWeight {d : ℕ} (h : polarUnitSphere d → ℝ) :
+@[expose] noncomputable def polarRayWeight {d : ℕ} (h : polarUnitSphere d → ℝ) :
     Measure (polarUnitSphere d) :=
   (unitSphereHaarProb d).withDensity (fun θ ↦ ENNReal.ofReal (((h θ)^d)⁻¹))
 
 /-- The body's support function is the supremum of the actual linear
 functional over the compact convex body. -/
-noncomputable def convexBodySupport {d : ℕ} (K : SymmetricBody d) (y : Ambient d) : ℝ :=
+@[expose] noncomputable def convexBodySupport {d : ℕ} (K : SymmetricBody d) (y : Ambient d) : ℝ :=
   sSup ((fun x : Ambient d ↦ inner ℝ x y) '' (K.val : Set (Ambient d)))
 
 /-- The manuscript's Euclidean polar body, with its actual support sublevel. -/
-noncomputable def euclideanPolarBody {d : ℕ} (K : SymmetricBody d) : Set (Ambient d) :=
+@[expose] noncomputable def euclideanPolarBody {d : ℕ} (K : SymmetricBody d) : Set (Ambient d) :=
   {y | convexBodySupport K y ≤ 1}
-end TuranConvex
+end TuranPublished
 
-namespace TuranConvex
+namespace TuranPublished
 open MeasureTheory Filter
 open scoped ComplexOrder Matrix RealInnerProductSpace FourierTransform Laplacian Pointwise Topology Convolution ENNReal
 attribute [local instance 2000] ambient_moduleFinite ambient_borelSpace two_atLeastTwo
 /-- The real quadratic form in ambient Euclidean coordinates, with no positivity restriction. -/
-noncomputable def polarQuadratic {d : ℕ} (A : Matrix (Fin d) (Fin d) ℝ)
+@[expose] noncomputable def polarQuadratic {d : ℕ} (A : Matrix (Fin d) (Fin d) ℝ)
     (x : Ambient d) : ℝ :=
   ∑ i, ∑ j, x i * A i j * x j
 
 /-- The literal normalized (h^{-d}d\sigma) average of the scalar line penalty. -/
-noncomputable def polarDefectObjective {d : ℕ} (K : SymmetricBody d)
+@[expose] noncomputable def polarDefectObjective {d : ℕ} (K : SymmetricBody d)
     (A : Matrix (Fin d) (Fin d) ℝ) : ℝ :=
   let h := fun θ : polarUnitSphere d ↦ convexBodySupport K (θ : Ambient d)
   let ω := polarRayWeight h
@@ -244,38 +246,38 @@ noncomputable def polarDefectObjective {d : ℕ} (K : SymmetricBody d)
     ω.real Set.univ
 
 /-- The infimum over all real symmetric matrices; attainment is a separate result. -/
-noncomputable def polarDelta {d : ℕ} (K : SymmetricBody d) : ℝ :=
+@[expose] noncomputable def polarDelta {d : ℕ} (K : SymmetricBody d) : ℝ :=
   sInf (polarDefectObjective K '' {A : Matrix (Fin d) (Fin d) ℝ | A.IsSymm})
 
 /-- An actual invertible linear image of the closed Euclidean unit ball, centered at zero. -/
-def IsCenteredEllipsoid {d : ℕ} (K : SymmetricBody d) : Prop :=
+@[expose] def IsCenteredEllipsoid {d : ℕ} (K : SymmetricBody d) : Prop :=
   ∃ L : Ambient d ≃ₗ[ℝ] Ambient d,
     (K.val : Set (Ambient d)) = (fun x ↦ L x) '' polarUnitBall d
-end TuranConvex
+end TuranPublished
 
-namespace TuranConvex
+namespace TuranPublished
 open Filter
 open scoped ContDiff Topology
 /-- The Euclidean gradient is the inverse Riesz image of the actual Fréchet
 derivative. This is the definition underlying Mathlib's gradient. -/
-noncomputable def levelRieszGradient {d : ℕ} (Φ : Ambient d → ℝ)
+@[expose] noncomputable def levelRieszGradient {d : ℕ} (Φ : Ambient d → ℝ)
     (x : Ambient d) : Ambient d :=
   (InnerProductSpace.toDual ℝ (Ambient d)).symm (fderiv ℝ Φ x)
 
 /-- The actual tangent directions of a regular level; no direction may be
 introduced by a derivative bound or by the choice of a chart. -/
-noncomputable def levelTangent {d : ℕ} (Φ : Ambient d → ℝ) (p : Ambient d) :
+@[expose] noncomputable def levelTangent {d : ℕ} (Φ : Ambient d → ℝ) (p : Ambient d) :
     Submodule ℝ (Ambient d) :=
   (fderiv ℝ Φ p).ker
 
 /-- The normalized gradient for the sublevel side, totalized at zero.
 At a nonzero gradient its sign is that of the outward Gauss normal. -/
-noncomputable def levelOutwardUnitNormal {d : ℕ} (Φ : Ambient d → ℝ)
+@[expose] noncomputable def levelOutwardUnitNormal {d : ℕ} (Φ : Ambient d → ℝ)
     (x : Ambient d) : Ambient d :=
   ‖levelRieszGradient Φ x‖⁻¹ • levelRieszGradient Φ x
-end TuranConvex
+end TuranPublished
 
-namespace TuranConvex
+namespace TuranPublished
 open Filter
 open scoped ContDiff RealInnerProductSpace Topology
 /-- A real smooth graph of the actual frontier at each point. A single
@@ -283,7 +285,7 @@ smooth defining function defines the physical body and frontier throughout
 the graph cylinder. Its own unit Gauss field is outward and supports the
 body at every point of the graph. The differentiated actual field has
 strictly positive quadratic form on nonzero tangent vectors at the center. -/
-def HasPhysicalPositiveCurvatureBoundary {d : ℕ} (K : SymmetricBody d) : Prop :=
+@[expose] def HasPhysicalPositiveCurvatureBoundary {d : ℕ} (K : SymmetricBody d) : Prop :=
   ∀ p ∈ frontier (K.1 : Set (Ambient d)),
     ∃ (Φ : Ambient d → ℝ)
       (A : (levelTangent Φ p × ℝ) ≃L[ℝ] Ambient d)
@@ -307,30 +309,31 @@ def HasPhysicalPositiveCurvatureBoundary {d : ℕ} (K : SymmetricBody d) : Prop 
       HasFDerivAt Γ (levelTangent Φ p).subtypeL 0 ∧
       ∀ v : levelTangent Φ p, v ≠ 0 →
         0 < inner ℝ ((fderiv ℝ (N ∘ Γ) 0) v) (v : Ambient d)
-end TuranConvex
+end TuranPublished
 
-namespace TuranConvex
+namespace TuranPublished
 open MeasureTheory
 open scoped Pointwise
 /-- A genuine finite V-representation with an origin-symmetric generator set. -/
-def IsSymmetricVPolytope {d : ℕ} (P : SymmetricBody d) : Prop :=
+@[expose] def IsSymmetricVPolytope {d : ℕ} (P : SymmetricBody d) : Prop :=
   ∃ A : Finset (Ambient d),
     (∀ x ∈ A, -x ∈ A) ∧
       (P.1 : Set (Ambient d)) = convexHull ℝ (A : Set (Ambient d))
 
 /-- The manuscript's actual strict Turán failure locus in body Hausdorff space. -/
-def turanStrictLocus (d : ℕ) : Set (SymmetricBody d) :=
+@[expose] def turanStrictLocus (d : ℕ) : Set (SymmetricBody d) :=
   {K | (volume (K.1 : Set (Ambient d))).toReal <
     turanConstant ((2 : ℝ) • (K.1 : Set (Ambient d)))}
-end TuranConvex
+end TuranPublished
 
-namespace TuranConvex
+namespace TuranPublished
 open MeasureTheory Filter
 open scoped ENNReal NNReal FourierTransform RealInnerProductSpace
+attribute [-instance] instCommCStarAlgebraComplex in
 /-- The ordinary volume L² functions that vanish almost everywhere off
 the literal carrier of K. This models exactly zero extension from L²(K),
 not topological support or a weakened signed condition. -/
-def SamplingL2On {d : ℕ} (K : SymmetricBody d) (g : Ambient d → ℂ) : Prop :=
+@[expose] def SamplingL2On {d : ℕ} (K : SymmetricBody d) (g : Ambient d → ℂ) : Prop :=
   MemLp g 2 volume ∧
     ∀ᵐ x ∂(volume : Measure (Ambient d)), x ∉ (K.1 : Set (Ambient d)) → g x = 0
 
@@ -338,36 +341,36 @@ def SamplingL2On {d : ℕ} (K : SymmetricBody d) (g : Ambient d → ℂ) : Prop 
 The nonnegative integrals are extended-real so divergent energies cannot
 silently satisfy a Bochner equality. Any Borel measure is admitted;
 no probability, finiteness, or prior dual witness is imposed. -/
-def ExactSampling {d : ℕ} (K : SymmetricBody d) (μ : Measure (Ambient d)) : Prop :=
+@[expose] def ExactSampling {d : ℕ} (K : SymmetricBody d) (μ : Measure (Ambient d)) : Prop :=
   ∀ g : Ambient d → ℂ, SamplingL2On K g →
     (∫⁻ ξ, ENNReal.ofReal (‖angularFourier g ξ‖ ^ (2 : ℕ)) ∂μ) =
       ∫⁻ x, ENNReal.ofReal (‖g x‖ ^ (2 : ℕ)) ∂(volume.restrict (K.1 : Set (Ambient d)))
-end TuranConvex
+end TuranPublished
 
-namespace TuranConvex
+namespace TuranPublished
 open MeasureTheory Filter
 open scoped ComplexConjugate ENNReal Pointwise RealInnerProductSpace
 /-- Positive-frequency angular exponential with unit L²(K) normalization;
 its conjugate is the kernel printed in the manuscript. -/
-noncomputable def angularSpectrumCharacter {d : ℕ} (K : SymmetricBody d)
+@[expose] noncomputable def angularSpectrumCharacter {d : ℕ} (K : SymmetricBody d)
     (ξ x : Ambient d) : ℂ :=
   ((Real.sqrt ((volume (K.1 : Set (Ambient d))).toReal))⁻¹ : ℝ) *
     Complex.exp (Complex.I * (inner ℝ x ξ : ℂ))
 
 /-- Spectral means an actual complete orthonormal family of the indicated
 exponentials in restricted Haar L², not a hypothesis about Fourier sampling. -/
-def IsAngularSpectrumFor {d : ℕ} (K : SymmetricBody d) (freqs : Set (Ambient d)) : Prop :=
+@[expose] def IsAngularSpectrumFor {d : ℕ} (K : SymmetricBody d) (freqs : Set (Ambient d)) : Prop :=
   freqs.Countable ∧
     ∃ b : HilbertBasis freqs ℂ (Lp ℂ 2 (volume.restrict (K.1 : Set (Ambient d)))),
       ∀ i : freqs, (b i : Ambient d → ℂ) =ᵐ[volume.restrict (K.1 : Set (Ambient d))]
         angularSpectrumCharacter K (i : Ambient d)
-end TuranConvex
+end TuranPublished
 
-namespace TuranConvex
+namespace TuranPublished
 open MeasureTheory
 open scoped BigOperators RealInnerProductSpace Pointwise ComplexOrder
 /-- The genuine first-block, second-block Euclidean join. -/
-noncomputable def turanProductJoin (m n : ℕ) :
+@[expose] noncomputable def turanProductJoin (m n : ℕ) :
     (Ambient m × Ambient n) ≃L[ℝ] Ambient (m + n) :=
   let A := (PiLp.continuousLinearEquiv 2 ℝ (fun _ : Fin m => ℝ)).prodCongr
     (PiLp.continuousLinearEquiv 2 ℝ (fun _ : Fin n => ℝ))
@@ -379,7 +382,7 @@ noncomputable def turanProductJoin (m n : ℕ) :
 
 /-- Actual product of origin-symmetric convex bodies in the named Euclidean
 join, with genuine compactness and nonempty interior. -/
-noncomputable def turanBodyProduct {m n : ℕ} (K : SymmetricBody m) (L : SymmetricBody n) :
+@[expose] noncomputable def turanBodyProduct {m n : ℕ} (K : SymmetricBody m) (L : SymmetricBody n) :
     SymmetricBody (m + n) := by
   let E := turanProductJoin m n
   let U : Set (Ambient m) := K.1
@@ -399,32 +402,32 @@ noncomputable def turanBodyProduct {m n : ℕ} (K : SymmetricBody m) (L : Symmet
     exact ((K.2.2.prod L.2.2).image E).mono hin
 
 /-- The doubled-body Turán constant divided by the actual Haar volume of the body. -/
-noncomputable def turanBodyRatio {d : ℕ} (K : SymmetricBody d) : ℝ :=
+@[expose] noncomputable def turanBodyRatio {d : ℕ} (K : SymmetricBody d) : ℝ :=
   turanConstant ((2 : ℝ) • (K.1 : Set (Ambient d))) /
     (volume (K.1 : Set (Ambient d))).toReal
 
 /-- Arity of a positive power; r=0 denotes one copy. -/
-def turanPositivePowerDim (d : ℕ) : ℕ → ℕ
+@[expose] def turanPositivePowerDim (d : ℕ) : ℕ → ℕ
   | 0 => d
   | r + 1 => turanPositivePowerDim d r + d
 
 /-- The recursively joined positive power of a symmetric body, with index zero denoting one copy. -/
-noncomputable def turanPositiveBodyPower {d : ℕ} (K : SymmetricBody d) :
+@[expose] noncomputable def turanPositiveBodyPower {d : ℕ} (K : SymmetricBody d) :
     (r : ℕ) → SymmetricBody (turanPositivePowerDim d r)
   | 0 => K
   | r + 1 => turanBodyProduct (turanPositiveBodyPower K r) K
-end TuranConvex
+end TuranPublished
 
-namespace TuranConvex
+namespace TuranPublished
 open MeasureTheory
 /-- The physical Fourier phase, with the manuscript's unscaled frequency.
 The sign and frequency convention are explicit; no stock Fourier wrapper. -/
 @[expose] noncomputable def compareShapeVariation_manuscriptLiteralFourier
     {d : ℕ} (f : EuclideanSpace ℝ (Fin d) → ℂ) (ξ : EuclideanSpace ℝ (Fin d)) : ℂ :=
   ∫ x, Complex.exp ((↑(-inner ℝ x ξ) : ℂ) * Complex.I) * f x
-end TuranConvex
+end TuranPublished
 
-namespace TuranConvex
+namespace TuranPublished
 open MeasureTheory
 open scoped ComplexConjugate
 /-- The actual correlation of the physical density, on its original
@@ -433,27 +436,27 @@ Lebesgue space. No Schwartz or Plancherel representative enters. -/
     {d : ℕ} (f : EuclideanSpace ℝ (Fin d) → ℂ) :
     EuclideanSpace ℝ (Fin d) → ℂ :=
   fun t => ∫ x, f (x+t) * conj (f x)
-end TuranConvex
+end TuranPublished
 
-namespace TuranConvex
+namespace TuranPublished
 open scoped BigOperators ComplexConjugate
 /-- The complex positive-definiteness condition: every finite complex Gram quadratic form is real and nonnegative. -/
 @[expose] public def ManuscriptComplexPositiveDefinite {E : Type*} [AddGroup E] (f : E → ℂ) : Prop :=
   ∀ (n : ℕ) (x : Fin n → E) (c : Fin n → ℂ),
     let Q := ∑ i : Fin n, ∑ j : Fin n, c i * conj (c j) * f (x i - x j)
     Q.im = 0 ∧ 0 ≤ Q.re
-end TuranConvex
+end TuranPublished
 
-namespace TuranConvex
+namespace TuranPublished
 open scoped BigOperators ComplexConjugate
 /-- The same finite complex Gram quadratic-form condition for a real-valued function. -/
-public def ManuscriptRealPositiveDefinite {E : Type*} [AddGroup E] (f : E → ℝ) : Prop :=
+@[expose] public def ManuscriptRealPositiveDefinite {E : Type*} [AddGroup E] (f : E → ℝ) : Prop :=
   ∀ (n : ℕ) (x : Fin n → E) (c : Fin n → ℂ),
     let Q := ∑ i : Fin n, ∑ j : Fin n, c i * conj (c j) * (f (x i - x j) : ℂ)
     Q.im = 0 ∧ 0 ≤ Q.re
-end TuranConvex
+end TuranPublished
 
-namespace TuranConvex
+namespace TuranPublished
 open MeasureTheory Set Metric
 open scoped BigOperators ComplexConjugate Pointwise ENNReal
 /-- A continuous, positive-definite real-valued function, normalized at zero and supported in the doubled body. -/
@@ -461,11 +464,12 @@ open scoped BigOperators ComplexConjugate Pointwise ENNReal
     (K : Set (EuclideanSpace ℝ (Fin d))) (f : EuclideanSpace ℝ (Fin d) → ℝ) : Prop :=
   Continuous f ∧ ManuscriptRealPositiveDefinite f ∧ f 0 = 1 ∧
     Function.support f ⊆ (2 : ℝ) • K
-end TuranConvex
+end TuranPublished
 
-namespace TuranConvex
+namespace TuranPublished
 open MeasureTheory Set
 open scoped Pointwise
+attribute [-instance] instCommCStarAlgebraComplex in
 /-- The corresponding continuous normalized complex-valued admissible function with literal support in the doubled body. -/
 @[expose] public def ManuscriptComplexTuranAdmissible {d : ℕ}
     (K : Set (EuclideanSpace ℝ (Fin d))) (f : EuclideanSpace ℝ (Fin d) → ℂ) : Prop :=
@@ -481,9 +485,9 @@ open scoped Pointwise
 @[expose] public noncomputable def manuscriptComplexTuranValue {d : ℕ}
     (K : Set (EuclideanSpace ℝ (Fin d))) : ℝ :=
   sSup (manuscriptComplexTuranMasses K)
-end TuranConvex
+end TuranPublished
 
-namespace TuranConvex
+namespace TuranPublished
 open Set Metric MeasureTheory Filter
 open scoped Topology
 /-- The relative Turán excess over the actual body volume, minus one. -/
@@ -491,9 +495,9 @@ open scoped Topology
     (K : Set (EuclideanSpace ℝ (Fin (d+1)))) : ℝ :=
   manuscriptComplexTuranValue K /
     (volume : Measure (EuclideanSpace ℝ (Fin (d+1)))).real K-1
-end TuranConvex
+end TuranPublished
 
-namespace TuranConvex
+namespace TuranPublished
 open Set Metric MeasureTheory
 open scoped BigOperators
 /-- Literal even polynomial inducing the fourfold angular deformation
@@ -502,9 +506,9 @@ on the Euclidean unit sphere. -/
     MvPolynomial (Fin 2) ℝ :=
   MvPolynomial.C 8 * MvPolynomial.X 0 ^ 4 -
     MvPolynomial.C 8 * MvPolynomial.X 0 ^ 2 + 1
-end TuranConvex
+end TuranPublished
 
-namespace TuranConvex
+namespace TuranPublished
 open Filter
 open scoped ContDiff Topology
 theorem isOpen_dense_turanStrictLocus {d : ℕ} (hd : 2 ≤ d) :
@@ -515,23 +519,23 @@ theorem dense_strict_regular_subclasses {d : ℕ} (hd : 2 ≤ d) :
     Dense (turanStrictLocus d ∩ {K | HasPhysicalPositiveCurvatureBoundary K}) ∧
       Dense (turanStrictLocus d ∩ {K | IsSymmetricVPolytope K}) := by
   sorry
-end TuranConvex
+end TuranPublished
 
-namespace TuranConvex
+namespace TuranPublished
 theorem planarStarBody_strictConvex : StrictConvex ℝ planarStarBody := by
   sorry
-end TuranConvex
+end TuranPublished
 
-namespace TuranConvex
+namespace TuranPublished
 open MeasureTheory
 open scoped Pointwise ENNReal
 theorem planarStar_explicit_ratio_interval :
     let R := turanConstant ((2 : ℝ) • planarStarBody) / (volume planarStarBody).toReal
     1 + 5 / 10^45 < R ∧ R < 1.02081 := by
   sorry
-end TuranConvex
+end TuranPublished
 
-namespace TuranConvex
+namespace TuranPublished
 open MeasureTheory Set Metric
 open scoped ENNReal Pointwise ComplexConjugate
 public theorem manuscript_actual_original_C1_shape
@@ -571,9 +575,9 @@ public theorem manuscript_actual_original_C1_shape
       ∀ f : E → ℝ, ManuscriptRealTuranAdmissible (K s) f → μ.real (K s) ≤ ∫ x, f x →
         D_K s f ≤ ε* |s| := by
   sorry
-end TuranConvex
+end TuranPublished
 
-namespace TuranConvex
+namespace TuranPublished
 open Set
 public theorem manuscript_actual_original_C2_max_norm_near_gain
     {d : ℕ} :
@@ -603,9 +607,9 @@ public theorem manuscript_actual_original_C2_max_norm_near_gain
           G ((z:E)+Real.sqrt (1-‖(z:E)‖^2) • x)) (A x) 0) →
       |manuscriptActualBodyGain K| ≤ ε*s^2 := by
   sorry
-end TuranConvex
+end TuranPublished
 
-namespace TuranConvex
+namespace TuranPublished
 open MeasureTheory Set Metric
 open scoped ENNReal BigOperators Pointwise
 public theorem manuscript_actual_polynomial_all_order_gain_and_competitive_discrepancy
@@ -632,9 +636,9 @@ public theorem manuscript_actual_polynomial_all_order_gain_and_competitive_discr
             ((κ)*∫ ξ : E, ‖F ξ-compareShapeVariation_manuscriptLiteralFourier CK ξ‖ ∂μ)≤
               Cdist*|s|^(k+1) := by
   sorry
-end TuranConvex
+end TuranPublished
 
-namespace TuranConvex
+namespace TuranPublished
 open MeasureTheory Set Metric
 public theorem manuscript_actual_original_ellipsoid_turan_value_and_real_uniqueness
     {d : ℕ} (L : EuclideanSpace ℝ (Fin (d+1)) ≃L[ℝ] EuclideanSpace ℝ (Fin (d+1))) :
@@ -648,9 +652,9 @@ public theorem manuscript_actual_original_ellipsoid_turan_value_and_real_uniquen
       ∀ f : E → ℝ, ManuscriptRealTuranAdmissible K f → μ.real K ≤ ∫ x, f x →
         ∀ x : E, (f x : ℂ) = CK x := by
   sorry
-end TuranConvex
+end TuranPublished
 
-namespace TuranConvex
+namespace TuranPublished
 open MeasureTheory Set Metric
 open scoped Pointwise
 public theorem manuscript_actual_original_global_stability
@@ -672,9 +676,9 @@ public theorem manuscript_actual_original_global_stability
     sSup (range (fun x : E => ‖(f x : ℂ)-CK x‖)) ≤ dK ∧
       dK ≤ 4 * Real.sqrt (1-p) := by
   sorry
-end TuranConvex
+end TuranPublished
 
-namespace TuranConvex
+namespace TuranPublished
 open MeasureTheory
 open scoped Pointwise ComplexOrder ENNReal
 theorem turan_polar_volume_bounds {d : ℕ} (hd : 0 < d) (K : SymmetricBody d) :
@@ -684,18 +688,18 @@ theorem turan_polar_volume_bounds {d : ℕ} (hd : 0 < d) (K : SymmetricBody d) :
     (volume S).toReal ≤ T ∧
       T ≤ b^2 / (((volume : Measure (Ambient d)).real (euclideanPolarBody K)) * (1 + polarDelta K)) := by
   sorry
-end TuranConvex
+end TuranPublished
 
-namespace TuranConvex
+namespace TuranPublished
 open MeasureTheory
 open scoped BigOperators ENNReal Matrix.Norms.Elementwise MatrixOrder
 theorem polarDelta_eq_zero_iff_centeredEllipsoid {d : ℕ} (hd : 0 < d)
     (K : SymmetricBody d) :
     polarDelta K = 0 ↔ IsCenteredEllipsoid K := by
   sorry
-end TuranConvex
+end TuranPublished
 
-namespace TuranConvex
+namespace TuranPublished
 open MeasureTheory
 open scoped Pointwise
 theorem turan_polar_volume_bounds_eq_of_centeredEllipsoid {d : ℕ} (hd : 0 < d)
@@ -714,9 +718,9 @@ theorem santalo_deficit_with_polarDelta {d : ℕ} (hd : 0 < d) (K : SymmetricBod
       (volume : Measure (Ambient d)).real (euclideanPolarBody K)
     P * polarDelta K ≤ (polarUnitBallVolume d)^2 - P := by
   sorry
-end TuranConvex
+end TuranPublished
 
-namespace TuranConvex
+namespace TuranPublished
 open MeasureTheory Filter
 open scoped BigOperators ComplexOrder ENNReal Pointwise RealInnerProductSpace Topology
 theorem exactSampling_atom_le_inv_turanConstant {d : ℕ} (K : SymmetricBody d)
@@ -724,9 +728,9 @@ theorem exactSampling_atom_le_inv_turanConstant {d : ℕ} (K : SymmetricBody d)
     μ ({ω} : Set (Ambient d)) ≤
       ENNReal.ofReal ((turanConstant ((2 : ℝ) • (K.1 : Set (Ambient d))))⁻¹) := by
   sorry
-end TuranConvex
+end TuranPublished
 
-namespace TuranConvex
+namespace TuranPublished
 open MeasureTheory Filter
 open scoped ComplexConjugate ENNReal Pointwise RealInnerProductSpace
 theorem turanConstant_eq_volume_of_angularSpectrum {d : ℕ} (K : SymmetricBody d)
@@ -734,9 +738,9 @@ theorem turanConstant_eq_volume_of_angularSpectrum {d : ℕ} (K : SymmetricBody 
     turanConstant ((2 : ℝ) • (K.1 : Set (Ambient d))) =
       (volume (K.1 : Set (Ambient d))).toReal := by
   sorry
-end TuranConvex
+end TuranPublished
 
-namespace TuranConvex
+namespace TuranPublished
 open MeasureTheory
 open scoped ENNReal Pointwise
 theorem exactSampling_atom_lt_inv_volume_of_mem_turanStrictLocus {d : ℕ}
@@ -745,9 +749,9 @@ theorem exactSampling_atom_lt_inv_volume_of_mem_turanStrictLocus {d : ℕ}
     μ ({ω} : Set (Ambient d)) <
       ENNReal.ofReal (((volume (K.1 : Set (Ambient d))).toReal)⁻¹) := by
   sorry
-end TuranConvex
+end TuranPublished
 
-namespace TuranConvex
+namespace TuranPublished
 open MeasureTheory
 open scoped BigOperators RealInnerProductSpace Pointwise ComplexOrder
 theorem turanConstant_bodyProduct {m n : ℕ} (K : SymmetricBody m) (L : SymmetricBody n) :
@@ -761,9 +765,9 @@ theorem planarStar_product_ratios_unbounded (M : ℝ) :
       (K.1 : Set (Ambient 2)) = planarStarBody ∧
       M < turanBodyRatio (turanPositiveBodyPower K r) := by
   sorry
-end TuranConvex
+end TuranPublished
 
-namespace TuranConvex
+namespace TuranPublished
 open Set Metric MeasureTheory
 public theorem manuscript_actual_fourfold_oval_support_area
     (s : ℝ) (hs : |s|<1/15) :
@@ -779,9 +783,9 @@ public theorem manuscript_actual_fourfold_oval_support_area
       (∀ t : ℝ, sSup ((fun z : ℝ×ℝ => z.1*Real.cos t+z.2*Real.sin t) '' K)=h t) ∧
       (volume : Measure (ℝ×ℝ)).real K=Real.pi*(1-15*s^2/2) := by
   sorry
-end TuranConvex
+end TuranPublished
 
-namespace TuranConvex
+namespace TuranPublished
 open MeasureTheory Set Metric
 open scoped BigOperators
 public theorem manuscript_actual_fourfold_oval_all_order_flatness (j : ℕ) :
@@ -796,4 +800,4 @@ public theorem manuscript_actual_fourfold_oval_all_order_flatness (j : ℕ) :
         0≤manuscriptComplexTuranValue (K s)-Real.pi*(1-15*s^2/2) ∧
         manuscriptComplexTuranValue (K s)-Real.pi*(1-15*s^2/2)≤C*|s|^j := by
   sorry
-end TuranConvex
+end TuranPublished

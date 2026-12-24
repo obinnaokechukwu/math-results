@@ -41,12 +41,14 @@ status:
     proof owners, with independent source-fidelity and named-axiom review.
     Twenty exact representative final declarations are advertised in the
     revised Comparator; the full source preserves the supporting results.
-    All four integrated release roots passed direct native Lean checks. A fresh
-    named-axiom audit in 29 source partitions checked 1,588 distinct library
-    declarations and 65 manuscript declarations, using only standard axioms.
-    Standalone stock-only Challenge elaboration passed with twenty intentional
-    proof-placeholder warnings and no errors. Clean hosted Lake build, single-file
-    audit recheck and official stock Comparator are pending.
+    The underlying library proof modules are unchanged. A fresh named audit in
+    29 source partitions checked 1,588 library declarations and 65 manuscript
+    declarations, using only standard axioms. The revised ordinary published
+    interface TuranPublished exposes twenty proved wrappers. Direct native
+    Lean elaboration and fresh named audits of all twenty passed, and independent
+    comparison confirmed exact theorem heads modulo namespace and matching
+    supporting declarations. A new clean hosted Lake build and official stock
+    Comparator for this revised interface are pending.
   sorry_count: 0
   sorry_in_definitions: 0
   axioms: ["propext", "Classical.choice", "Quot.sound"]
@@ -69,90 +71,92 @@ review:
   notes: >-
     Independent review checked the native theorem interfaces against the
     published manuscript and exact source proofs. No external human peer
-    review of the formalization is claimed. Direct integrated Lean checks and the
-    full partitioned named audit passed; the clean hosted build and official
-    stock Comparator remain pending.
+    review of the formalization is claimed. The initial hosted build passed but
+    Comparator rejected the original public interface. Independent local checks
+    of the revised ordinary public namespace confirmed the exact theorem-head
+    correspondence and the fresh named audit. Revised hosted verification remains
+    pending.
 alignment:
-  namespace: "TuranConvex"
+  namespace: "TuranPublished"
   statements:
     - source: "theorem generic"
-      lean: "TuranConvex.isOpen_dense_turanStrictLocus"
-      module: "TuranConvex.CreasedGenericDensity"
+      lean: "TuranPublished.isOpen_dense_turanStrictLocus"
+      module: "TuranConvex.PublishedEndpoint01"
       status: "proved"
     - source: "theorem generic"
-      lean: "TuranConvex.dense_strict_regular_subclasses"
-      module: "TuranConvex.CreasedGenericDensity"
+      lean: "TuranPublished.dense_strict_regular_subclasses"
+      module: "TuranConvex.PublishedEndpoint01"
       status: "proved"
     - source: "theorem example"
-      lean: "TuranConvex.planarStarBody_strictConvex"
-      module: "TuranConvex.PlanarStarStrictConvex"
+      lean: "TuranPublished.planarStarBody_strictConvex"
+      module: "TuranConvex.PublishedEndpoint02"
       status: "proved"
     - source: "theorem example"
-      lean: "TuranConvex.planarStar_explicit_ratio_interval"
-      module: "TuranConvex.PlanarUpperCertificate"
+      lean: "TuranPublished.planarStar_explicit_ratio_interval"
+      module: "TuranConvex.PublishedEndpoint03"
       status: "proved"
     - source: "theorem flat; theorem shape; lemma variation"
-      lean: "TuranConvex.manuscript_actual_original_C1_shape"
-      module: "TuranConvex.ManuscriptActualOriginalC1Shape"
+      lean: "TuranPublished.manuscript_actual_original_C1_shape"
+      module: "TuranConvex.PublishedEndpoint04"
       status: "proved"
     - source: "theorem flat"
-      lean: "TuranConvex.manuscript_actual_original_C2_max_norm_near_gain"
-      module: "TuranConvex.ManuscriptActualOriginalC2MaxNormNearGain"
+      lean: "TuranPublished.manuscript_actual_original_C2_max_norm_near_gain"
+      module: "TuranConvex.PublishedEndpoint05"
       status: "proved"
     - source: "theorem flat; theorem shape"
-      lean: "TuranConvex.manuscript_actual_polynomial_all_order_gain_and_competitive_discrepancy"
-      module: "TuranConvex.ManuscriptActualPolynomialAllOrderGainAndCompetitiveDiscrepancy"
+      lean: "TuranPublished.manuscript_actual_polynomial_all_order_gain_and_competitive_discrepancy"
+      module: "TuranConvex.PublishedEndpoint06"
       status: "proved"
     - source: "theorem flat"
-      lean: "TuranConvex.manuscript_actual_original_ellipsoid_turan_value_and_real_uniqueness"
-      module: "TuranConvex.ManuscriptActualOriginalEllipsoidTuranValueAndRealUniqueness"
+      lean: "TuranPublished.manuscript_actual_original_ellipsoid_turan_value_and_real_uniqueness"
+      module: "TuranConvex.PublishedEndpoint07"
       status: "proved"
     - source: "theorem shape"
-      lean: "TuranConvex.manuscript_actual_original_global_stability"
-      module: "TuranConvex.ManuscriptActualOriginalGlobalStability"
+      lean: "TuranPublished.manuscript_actual_original_global_stability"
+      module: "TuranConvex.PublishedEndpoint08"
       status: "proved"
     - source: "theorem polar; lemma bkline"
-      lean: "TuranConvex.turan_polar_volume_bounds"
-      module: "TuranConvex.ActualPolarUpper"
+      lean: "TuranPublished.turan_polar_volume_bounds"
+      module: "TuranConvex.PublishedEndpoint09"
       status: "proved"
     - source: "theorem polar"
-      lean: "TuranConvex.polarDelta_eq_zero_iff_centeredEllipsoid"
-      module: "TuranConvex.PolarDefect"
+      lean: "TuranPublished.polarDelta_eq_zero_iff_centeredEllipsoid"
+      module: "TuranConvex.PublishedEndpoint10"
       status: "proved"
     - source: "theorem polar"
-      lean: "TuranConvex.turan_polar_volume_bounds_eq_of_centeredEllipsoid"
-      module: "TuranConvex.PolarVolumeEquality"
+      lean: "TuranPublished.turan_polar_volume_bounds_eq_of_centeredEllipsoid"
+      module: "TuranConvex.PublishedEndpoint11"
       status: "proved"
     - source: "corollary stab"
-      lean: "TuranConvex.santalo_deficit_with_polarDelta"
-      module: "TuranConvex.PolarVolumeEquality"
+      lean: "TuranPublished.santalo_deficit_with_polarDelta"
+      module: "TuranConvex.PublishedEndpoint11"
       status: "proved"
     - source: "proposition sampling"
-      lean: "TuranConvex.exactSampling_atom_le_inv_turanConstant"
-      module: "TuranConvex.SamplingAtomBound"
+      lean: "TuranPublished.exactSampling_atom_le_inv_turanConstant"
+      module: "TuranConvex.PublishedEndpoint12"
       status: "proved"
     - source: "corollary (spectral sampling corollary)"
-      lean: "TuranConvex.turanConstant_eq_volume_of_angularSpectrum"
-      module: "TuranConvex.SpectralSampling"
+      lean: "TuranPublished.turanConstant_eq_volume_of_angularSpectrum"
+      module: "TuranConvex.PublishedEndpoint13"
       status: "proved"
     - source: "corollary (spectral sampling corollary)"
-      lean: "TuranConvex.exactSampling_atom_lt_inv_volume_of_mem_turanStrictLocus"
-      module: "TuranConvex.SamplingSaturation"
+      lean: "TuranPublished.exactSampling_atom_lt_inv_volume_of_mem_turanStrictLocus"
+      module: "TuranConvex.PublishedEndpoint14"
       status: "proved"
     - source: "proposition products"
-      lean: "TuranConvex.turanConstant_bodyProduct"
-      module: "TuranConvex.TuranProducts"
+      lean: "TuranPublished.turanConstant_bodyProduct"
+      module: "TuranConvex.PublishedEndpoint15"
       status: "proved"
     - source: "proposition products"
-      lean: "TuranConvex.planarStar_product_ratios_unbounded"
-      module: "TuranConvex.TuranProducts"
+      lean: "TuranPublished.planarStar_product_ratios_unbounded"
+      module: "TuranConvex.PublishedEndpoint15"
       status: "proved"
     - source: "Section 8, fourfold smooth oval example"
-      lean: "TuranConvex.manuscript_actual_fourfold_oval_support_area"
-      module: "TuranConvex.ManuscriptActualFourfoldOvalSupportArea"
+      lean: "TuranPublished.manuscript_actual_fourfold_oval_support_area"
+      module: "TuranConvex.PublishedEndpoint16"
       status: "proved"
     - source: "Section 8, fourfold smooth oval example"
-      lean: "TuranConvex.manuscript_actual_fourfold_oval_all_order_flatness"
-      module: "TuranConvex.ManuscriptActualFourfoldOvalAllOrderFlatness"
+      lean: "TuranPublished.manuscript_actual_fourfold_oval_all_order_flatness"
+      module: "TuranConvex.PublishedEndpoint17"
       status: "proved"
 acknowledgements: "Lean, Mathlib, and the Palomar template."

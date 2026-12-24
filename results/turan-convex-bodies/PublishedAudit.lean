@@ -1,0 +1,24 @@
+module
+import Solution
+
+/-! The twenty published interface theorems and their original checked proofs. -/
+#print axioms TuranPublished.isOpen_dense_turanStrictLocus
+#print axioms TuranPublished.dense_strict_regular_subclasses
+#print axioms TuranPublished.planarStarBody_strictConvex
+#print axioms TuranPublished.planarStar_explicit_ratio_interval
+#print axioms TuranPublished.manuscript_actual_original_C1_shape
+#print axioms TuranPublished.manuscript_actual_original_C2_max_norm_near_gain
+#print axioms TuranPublished.manuscript_actual_polynomial_all_order_gain_and_competitive_discrepancy
+#print axioms TuranPublished.manuscript_actual_original_ellipsoid_turan_value_and_real_uniqueness
+#print axioms TuranPublished.manuscript_actual_original_global_stability
+#print axioms TuranPublished.turan_polar_volume_bounds
+#print axioms TuranPublished.polarDelta_eq_zero_iff_centeredEllipsoid
+#print axioms TuranPublished.turan_polar_volume_bounds_eq_of_centeredEllipsoid
+#print axioms TuranPublished.santalo_deficit_with_polarDelta
+#print axioms TuranPublished.exactSampling_atom_le_inv_turanConstant
+#print axioms TuranPublished.turanConstant_eq_volume_of_angularSpectrum
+#print axioms TuranPublished.exactSampling_atom_lt_inv_volume_of_mem_turanStrictLocus
+#print axioms TuranPublished.turanConstant_bodyProduct
+#print axioms TuranPublished.planarStar_product_ratios_unbounded
+#print axioms TuranPublished.manuscript_actual_fourfold_oval_support_area
+#print axioms TuranPublished.manuscript_actual_fourfold_oval_all_order_flatness

@@ -1,5 +1,22 @@
 module
 
 public import TuranConvex
+public import TuranConvex.PublishedEndpoint01
+public import TuranConvex.PublishedEndpoint02
+public import TuranConvex.PublishedEndpoint03
+public import TuranConvex.PublishedEndpoint04
+public import TuranConvex.PublishedEndpoint05
+public import TuranConvex.PublishedEndpoint06
+public import TuranConvex.PublishedEndpoint07
+public import TuranConvex.PublishedEndpoint08
+public import TuranConvex.PublishedEndpoint09
+public import TuranConvex.PublishedEndpoint10
+public import TuranConvex.PublishedEndpoint11
+public import TuranConvex.PublishedEndpoint12
+public import TuranConvex.PublishedEndpoint13
+public import TuranConvex.PublishedEndpoint14
+public import TuranConvex.PublishedEndpoint15
+public import TuranConvex.PublishedEndpoint16
+public import TuranConvex.PublishedEndpoint17
 
 /-! The completed manuscript mathematical proofs. -/
