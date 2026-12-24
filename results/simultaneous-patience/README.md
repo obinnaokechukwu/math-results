@@ -6,7 +6,7 @@ How small a probability can a matrix game force both players to use? For payoffs
 
 More generally, forcing $k$ rare actions on each side changes the effective dimension from $n$ to $n-k$. Using Kolpakov's bound on gaps between Hadamard orders, we determine the logarithm of the extremal cost to within $O(\log^2 n)$, uniformly in $k$ and for polynomially bounded $q$. A different construction gives one game for both players and every rank, with a uniform additive error of $200(C+1)N\log\log N$ in the logarithmic rank costs for $N\ge 2^{128}$ and $1\le q\le N^C$. This error can exceed the main term near full rank (for instance, within about $\sqrt N$ of $N$), and is distinct from the $O(\log^2 N)$ additive error for the separately optimized rank extrema. In fair reachability games with one nonabsorbing state that admit exact optimal stationary play, one determinant bound controls the product of the denominators of a suitable pair of optimal strategies. The corresponding root scale is $\sqrt q\,n^{1/4}$.
 
-**Lean:** [Code](./) · **Paper:** [Hexagon](https://hexagonmath.org/2612.05818v1)
+**Lean:** [Code](./), [Palomar](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-24-000279&version=1) · **Paper:** [Hexagon](https://hexagonmath.org/2612.05818v1)
 
 ## Original problem sources
 
@@ -15,7 +15,7 @@ More generally, forcing $k$ rare actions on each side changes the effective dime
 
 ## Palomar status
 
-Verified source-only release. The integrated proof snapshot passed local stock Lean and the 27-target stock Comparator: 13 original unconditional mathematical targets, seven historical conditional compatibility targets, and seven new unconditional sharp-rate targets. These statements remain byte-identical. Registry registration is pending; no Registry entry is claimed.
+Verified source-only release. The integrated proof snapshot passed local stock Lean and the 27-target stock Comparator: 13 original unconditional mathematical targets, seven historical conditional compatibility targets, and seven new unconditional sharp-rate targets. These statements remain byte-identical. Registered on 2026-12-24 as [PALOMAR-2026-12-24-000279, version 1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-24-000279&version=1), with the exact verified source commit `286da85b2ec3e2fd1fb152b0959b96952b8bd450` preserved by Palomar.
 
 The library covers all 14 numbered mathematical statements and three independently source-audited ordinary bit-runtime guarantees, not additional Comparator targets:
 
