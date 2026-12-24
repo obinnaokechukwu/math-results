@@ -1,0 +1,31 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "TuranConvex.isOpen_dense_turanStrictLocus",
+    "TuranConvex.dense_strict_regular_subclasses",
+    "TuranConvex.planarStarBody_strictConvex",
+    "TuranConvex.planarStar_explicit_ratio_interval",
+    "TuranConvex.manuscript_actual_original_C1_shape",
+    "TuranConvex.manuscript_actual_original_C2_max_norm_near_gain",
+    "TuranConvex.manuscript_actual_polynomial_all_order_gain_and_competitive_discrepancy",
+    "TuranConvex.manuscript_actual_original_ellipsoid_turan_value_and_real_uniqueness",
+    "TuranConvex.manuscript_actual_original_global_stability",
+    "TuranConvex.turan_polar_volume_bounds",
+    "TuranConvex.polarDelta_eq_zero_iff_centeredEllipsoid",
+    "TuranConvex.turan_polar_volume_bounds_eq_of_centeredEllipsoid",
+    "TuranConvex.santalo_deficit_with_polarDelta",
+    "TuranConvex.exactSampling_atom_le_inv_turanConstant",
+    "TuranConvex.turanConstant_eq_volume_of_angularSpectrum",
+    "TuranConvex.exactSampling_atom_lt_inv_volume_of_mem_turanStrictLocus",
+    "TuranConvex.turanConstant_bodyProduct",
+    "TuranConvex.planarStar_product_ratios_unbounded",
+    "TuranConvex.manuscript_actual_fourfold_oval_support_area",
+    "TuranConvex.manuscript_actual_fourfold_oval_all_order_flatness"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}
