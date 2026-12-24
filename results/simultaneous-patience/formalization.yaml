@@ -46,7 +46,7 @@ status:
     compatibility statements and seven unconditional sharp projections. The
     three ordinary-machine polynomial bit-runtime guarantees are in the
     proved library and independently source-audited, not Comparator targets.
-    The exact release proof source passed local warning-strict build, named audit and all 27 stock Comparator targets; Registry registration is pending.
+    The exact release proof source passed local warning-strict build, named audit and all 27 stock Comparator targets. Registered on Palomar as PALOMAR-2026-12-24-000279 version 1, pinned to source commit 286da85b2ec3e2fd1fb152b0959b96952b8bd450.
   sorry_count: 0
   sorry_in_definitions: 0
   axioms: ["propext", "Classical.choice", "Quot.sound"]
@@ -54,8 +54,8 @@ automation:
   methods:
     - method: "agent"
       models: []
-      framework: "ChatGPT Dot"
-      tool_setup: "Lean/Lake builds, named axiom audits and stock statement comparison."
+      framework: "AI"
+      tool_setup: "AI-assisted Lean statement formalization and proof development; Lean/Lake builds, named axiom audits and stock statement comparison."
       cost:
         wall_time: "not tracked"
         spend_usd: "not tracked"
