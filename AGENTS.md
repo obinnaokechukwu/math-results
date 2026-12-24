@@ -40,6 +40,17 @@ relationship. Use Palomar’s official agent procedure. Do not add workflows to
 this repository; obtain separate approval for any external CI preflight.
 The owner makes the final, permanent Palomar registration decision.
 
+## AI attribution in result narratives and metadata
+
+When describing AI assistance in public provenance, result narratives, or
+Palomar metadata, use the generic term “AI”. Do not name specific AI
+products, systems, models, agents, or tools in those statements unless a
+venue explicitly requires it. Describe the actual contribution accurately,
+including statement formalization or proof development when applicable, and
+distinguish a separate automated review from that work and from human peer
+review. Do not attribute work to AI when that is not accurate. This rule
+does not restrict legitimate technical instructions or tool requirements.
+
 ## Result contents
 
 Use [RESULT-TEMPLATE.md](RESULT-TEMPLATE.md) for every new result. Reuse its
