@@ -5,9 +5,18 @@ project:
     Lean formalization of the Hausdorff open-dense strict Turán excess locus,
     the explicit strictly convex planar example, the corrected polar-volume
     and Blaschke–Santaló deficit bounds, ellipsoid equality, near-ball C²
-    flatness and all-order even-polynomial flatness, and uniform competitive
-    Fourier-distance stability. It also includes the exact sampling bound,
-    product formula and a distinct smooth fourfold-oval calculation.
+    flatness and all-order even-polynomial flatness. In dimensions at least two,
+    on C¹ support paths h_{K_s}=1+sF_s of origin-symmetric convex bodies
+    with uniform convergence of F_s and its spherical gradient,
+    the relative excess is o(s²) and the angular Fourier L¹ distance from the
+    normalized autocorrelation is o(|s|), uniformly over real admissible
+    competitors with integral at least |K_s|. Every atom of an exact Fourier
+    sampling measure has mass at most 1/T(2K), strictly below 1/|K| if
+    T(2K)>|K|; a complete orthonormal basis of normalized angular exponentials
+    implies T(2K)=|K|. The exact Cartesian product identity
+    T(2(K×L))=T(2K)T(2L) and positive powers of the explicit planar witness
+    give a Turán-to-volume ratio exceeding any prescribed real threshold.
+    A distinct smooth fourfold-oval calculation is also included.
   authors: ["Obinna Okechukwu"]
   license: "Apache-2.0"
   responsible_maintainers: ["Obinna Okechukwu"]
@@ -47,8 +56,14 @@ status:
     interface TuranPublished exposes twenty proved wrappers. Direct native
     Lean elaboration and fresh named audits of all twenty passed, and independent
     comparison confirmed exact theorem heads modulo namespace and matching
-    supporting declarations. A new clean hosted Lake build and official stock
-    Comparator for this revised interface are pending.
+    supporting declarations. The pending status was historical, before official
+    hosted verification. On 2026-12-25, official Palomar run 51825103255
+    (https://github.com/PalomarRegistry/PalomarSubmission/actions/runs/51825103255)
+    passed mechanical verification and Comparator for exact source commit
+    a4f8f3a023f15e8cfc387cedfb0d08dbfdfcd26c and
+    results/turan-convex-bodies/comparator.json; Challenge rendering passed.
+    The current documentation-only snapshot has unchanged Lean source and
+    Comparator, but has not itself undergone hosted verification or registration.
   sorry_count: 0
   sorry_in_definitions: 0
   axioms: ["propext", "Classical.choice", "Quot.sound"]
@@ -74,8 +89,14 @@ review:
     review of the formalization is claimed. The initial hosted build passed but
     Comparator rejected the original public interface. Independent local checks
     of the revised ordinary public namespace confirmed the exact theorem-head
-    correspondence and the fresh named audit. Revised hosted verification remains
-    pending.
+    correspondence and the fresh named audit. The revised interface subsequently
+    passed the official mechanical verification on the exact source commit
+    identified in status.scope; this documentation-only snapshot has not been
+    separately verified. Section 4 of Bianchi and Kelly (2015), also available
+    at https://arxiv.org/pdf/1312.0244v3, credits Jeff Vaaler and Michael Kelly
+    with the factorization conjecture and states the reciprocal conjecture
+    eta(U)=2^d/|U|. This is the cited primary source for the attribution in
+    the published abstract.
 alignment:
   namespace: "TuranPublished"
   statements:
