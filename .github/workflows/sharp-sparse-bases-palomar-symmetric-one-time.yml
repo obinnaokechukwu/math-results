@@ -1,0 +1,19 @@
+name: Sharp sparse bases full symmetric diagnostic
+on:
+  push:
+    branches:
+      - sharp-sparse-bases-diagnostic-sharpcheck06
+permissions:
+  contents: read
+jobs:
+  palomar-preflight:
+    if: github.event.created == true && github.event.deleted == false && github.ref == 'refs/heads/sharp-sparse-bases-diagnostic-sharpcheck06'
+    uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@e6254aed82dfc3bace3b4a7109c2c29a1cca56e8
+    with:
+      repository: obinnaokechukwu/math-results
+      commit: '79305e7f4b2644c2a843af14a3f00c0bcb4494fe'
+      pipeline_commit: e6254aed82dfc3bace3b4a7109c2c29a1cca56e8
+      request_id: sharpcheck06
+      mode: full
+      execution_profile: palomar-standard-v1
+      options: '{"comparator_config_path":"results/sharp-sparse-bases/comparator.json","project_path":"results/sharp-sparse-bases","authorization_relationship":"I am a responsible author or maintainer"}'
