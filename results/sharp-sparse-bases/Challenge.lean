@@ -953,8 +953,9 @@ def crossedPosition {N:ℕ} (a c:ZMod N) (hne:a≠c) : {x // x∈(crossedTargets
 def crossedWitnessFirst {N:ℕ} (a c:ZMod N) (hne:a≠c) : UnweightedWitness (ZMod N) 1 2 2 :=
   ⟨crossedTargets a c hne,fun _=>crossedPosition a c hne⟩
 def crossedWitnessSecond {N:ℕ} (a c:ZMod N) (hne:a≠c) : UnweightedWitness (ZMod N) 1 2 2 :=
-  ⟨crossedTargets a c hne,fun i=>if i=0 then (crossedPosition a c hne).trans (Equiv.swap (0:Fin 2) 1).toEmbedding
-    else crossedPosition a c hne⟩
+  ⟨crossedTargets a c hne, fun i => @ite _ (i = (0 : Fin (1+1))) (instDecidableEqFin (1+1) i 0)
+    ((crossedPosition a c hne).trans (@Equiv.swap (Fin 2) (instDecidableEqFin 2) 0 1).toEmbedding)
+    (crossedPosition a c hne)⟩
 theorem crossedWitness_bound_attained {N:ℕ} [NeZero N] (a c:ZMod N) (hne:a≠c) : uniformProb (fun s=>witnessSuccess (crossedAdditionTable N) 0 (crossedWitnessFirst a c hne) s ∧ witnessSuccess (crossedAdditionTable N) 0 (crossedWitnessSecond a c hne) s)*(N:ℝ)^4 = ((1:ℝ)^2*(N:ℝ)^(1/(2*(2:ℝ))))^4 := by sorry
 end SharpSparseBases
 end
