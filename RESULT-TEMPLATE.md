@@ -39,8 +39,11 @@ results/<result-slug>/
 - Give every Lean source the required `module` header, except Lakefiles
   exempted by Palomar. Keep files within Palomar's current limits. The
   Challenge must be a small, auditable statement surface using only permitted
-  imports; the Solution must prove the same declarations without depending on
-  Challenge placeholders. The proof modules belong under their Lean namespace.
+  imports. Explicitly list any dedicated Challenge-only imported modules or
+  original-module-path fixtures with intentional proof holes; each hole must
+  match an advertised Comparator target. The Solution must prove the same
+  declarations without depending on Challenge placeholders. The proof modules
+  belong under their Lean namespace.
 - Name the advertised declarations explicitly in `comparator.json`. Fill
   `formalization.yaml` with accurate scope, sources, provenance, automation,
   and review. Consult the [official starter](https://github.com/PalomarRegistry/PalomarTemplate)

@@ -1,0 +1,2199 @@
+{
+  "scope": "Initial exact import of verified Sharp proof sources and historical math53 ChallengeData fixture bytes at explicit relocated paths only. Canonical Challenge is a separate source-only adapter, no diagnostics permitted. Predicted exact relocated report; actual staged check required before commit.",
+  "plain_check_exit": 2,
+  "plain_check_report_sha256": "50f401ac976c8c40d0301653745dc889915d2cca01bb3a7574207c72de9210ec",
+  "diagnostic_count": 169,
+  "path_count": 167,
+  "pin_manifests": {
+    "proof": {
+      "path": "results/sharp-sparse-bases/scripts/runtime-comparator/INTEGRATED-SOURCE.sha256",
+      "sha256": "f32fbaa616c5cc9ea1fb9bf111cc6933c27d48aef01d62da1da8a28d2c8dc55d"
+    },
+    "challenge": {
+      "path": "results/sharp-sparse-bases/scripts/runtime-comparator/math53-accepted-challenge.sha256",
+      "sha256": "b44536c647d5a971903d63c5dd4917fe0c5525459a1bce9343027f7573313337"
+    }
+  },
+  "paths": [
+    {
+      "path": "results/sharp-sparse-bases/SharpSparseBases/AlgorithmAuxiliaryProgram.lean",
+      "sha256": "fe34e425cbf4d413af2c5d3f345600fdb66df4343b2eee91fdacd4a9e05fcbcc",
+      "bytes": 10800,
+      "basis": "proof",
+      "diagnostics": [
+        {
+          "line": 223,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "SharpSparseBases/AlgorithmAuxiliaryProgram.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/SharpSparseBases/AlgorithmAuxiliaryWeight.lean",
+      "sha256": "652b2cfb153382372f984e8dd67363d415b4c93037dbeccbfb0ea8a7d41f26ae",
+      "bytes": 13121,
+      "basis": "proof",
+      "diagnostics": [
+        {
+          "line": 283,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "SharpSparseBases/AlgorithmAuxiliaryWeight.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/SharpSparseBases/AlgorithmMachineAdaptiveCanonicalAuxTM2.lean",
+      "sha256": "c640c8cbf6b9089db652424927a5283eb635598490fb19195c2e76ed77432d3f",
+      "bytes": 6601,
+      "basis": "proof",
+      "diagnostics": [
+        {
+          "line": 10,
+          "diagnostic": "trailing whitespace."
+        }
+      ],
+      "original_pin_path": "SharpSparseBases/AlgorithmMachineAdaptiveCanonicalAuxTM2.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/SharpSparseBases/AlgorithmMachineAdaptiveCanonicalSource.lean",
+      "sha256": "25414865a549fc96e276b3fd08717988ecacf1ae4f05180eb32f6d8f3dea09a8",
+      "bytes": 7269,
+      "basis": "proof",
+      "diagnostics": [
+        {
+          "line": 10,
+          "diagnostic": "trailing whitespace."
+        }
+      ],
+      "original_pin_path": "SharpSparseBases/AlgorithmMachineAdaptiveCanonicalSource.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/SharpSparseBases/AlgorithmMachineAdaptiveCanonicalTM2.lean",
+      "sha256": "cd96a10da306a87ef0c2dd40f069493b060d4830a8c7db4f15523e202387a931",
+      "bytes": 5844,
+      "basis": "proof",
+      "diagnostics": [
+        {
+          "line": 10,
+          "diagnostic": "trailing whitespace."
+        }
+      ],
+      "original_pin_path": "SharpSparseBases/AlgorithmMachineAdaptiveCanonicalTM2.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/SharpSparseBases/AlgorithmMachineCompactWeightedOrdinary.lean",
+      "sha256": "edb18595003e34b45af173fc285da5ef95369c563667c9dc8db66a7a8ab220b1",
+      "bytes": 4054,
+      "basis": "proof",
+      "diagnostics": [
+        {
+          "line": 12,
+          "diagnostic": "trailing whitespace."
+        }
+      ],
+      "original_pin_path": "SharpSparseBases/AlgorithmMachineCompactWeightedOrdinary.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/SharpSparseBases/AlgorithmMachineCompactWeightedSource.lean",
+      "sha256": "b3ee4b01ce516779d00b95793fecbc26ed297fd371e55f9daf86e88ad0ba87ab",
+      "bytes": 4830,
+      "basis": "proof",
+      "diagnostics": [
+        {
+          "line": 9,
+          "diagnostic": "trailing whitespace."
+        }
+      ],
+      "original_pin_path": "SharpSparseBases/AlgorithmMachineCompactWeightedSource.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/SharpSparseBases/AlgorithmMachineDescriptorContextProvision.lean",
+      "sha256": "a126e17a724348de907d3f2b8b4e6f7704b67bac291959115e29d0b6ec2c6009",
+      "bytes": 20594,
+      "basis": "proof",
+      "diagnostics": [
+        {
+          "line": 84,
+          "diagnostic": "trailing whitespace."
+        }
+      ],
+      "original_pin_path": "SharpSparseBases/AlgorithmMachineDescriptorContextProvision.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/SharpSparseBases/AlgorithmMachineDirectBinaryRankMachine.lean",
+      "sha256": "b62d4a1b903caf1b9eaef3a010fce8f226c19b374b79a48905a211fa17a224e4",
+      "bytes": 3993,
+      "basis": "proof",
+      "diagnostics": [
+        {
+          "line": 34,
+          "diagnostic": "trailing whitespace."
+        }
+      ],
+      "original_pin_path": "SharpSparseBases/AlgorithmMachineDirectBinaryRankMachine.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/SharpSparseBases/AlgorithmMachineGridChooseLimits.lean",
+      "sha256": "337af9f3af593d0d206c089f5dc1ebfa2efb6b43e33c872ed54d0c10f32cf4af",
+      "bytes": 3720,
+      "basis": "proof",
+      "diagnostics": [
+        {
+          "line": 56,
+          "diagnostic": "trailing whitespace."
+        }
+      ],
+      "original_pin_path": "SharpSparseBases/AlgorithmMachineGridChooseLimits.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/SharpSparseBases/AlgorithmMachineGridChosenProjectionSource.lean",
+      "sha256": "84c3d9746e8fb33c7a768810b6b63c64256e29289c473d0c65dd37ba88604084",
+      "bytes": 4499,
+      "basis": "proof",
+      "diagnostics": [
+        {
+          "line": 60,
+          "diagnostic": "trailing whitespace."
+        }
+      ],
+      "original_pin_path": "SharpSparseBases/AlgorithmMachineGridChosenProjectionSource.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/SharpSparseBases/AlgorithmMachineGridDynamicAllTape.lean",
+      "sha256": "b656ad79ac94f78e7de7600160a0fb0590b4f5eb729f5e47111553d5c5597b5b",
+      "bytes": 11100,
+      "basis": "proof",
+      "diagnostics": [
+        {
+          "line": 79,
+          "diagnostic": "trailing whitespace."
+        },
+        {
+          "line": 152,
+          "diagnostic": "trailing whitespace."
+        }
+      ],
+      "original_pin_path": "SharpSparseBases/AlgorithmMachineGridDynamicAllTape.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/SharpSparseBases/AlgorithmMachineGridMasterInitBank.lean",
+      "sha256": "607cbfaae1c229254851129a81ff76b8f120774f7f2b936f3eb5c79788863a71",
+      "bytes": 5636,
+      "basis": "proof",
+      "diagnostics": [
+        {
+          "line": 21,
+          "diagnostic": "trailing whitespace."
+        }
+      ],
+      "original_pin_path": "SharpSparseBases/AlgorithmMachineGridMasterInitBank.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/SharpSparseBases/AlgorithmMachineLocalAddressChain.lean",
+      "sha256": "72d53362124e26b541da595bb813992e69ac50f2ce00372a5a4c51b2f62a71d5",
+      "bytes": 7297,
+      "basis": "proof",
+      "diagnostics": [
+        {
+          "line": 63,
+          "diagnostic": "trailing whitespace."
+        }
+      ],
+      "original_pin_path": "SharpSparseBases/AlgorithmMachineLocalAddressChain.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/SharpSparseBases/AlgorithmMachinePivotAtomicCore.lean",
+      "sha256": "66d1dfcb9aed096636951d1d2173f539d4f02f38889e4ecff9a4aec4e7858a89",
+      "bytes": 13744,
+      "basis": "proof",
+      "diagnostics": [
+        {
+          "line": 79,
+          "diagnostic": "trailing whitespace."
+        }
+      ],
+      "original_pin_path": "SharpSparseBases/AlgorithmMachinePivotAtomicCore.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/SharpSparseBases/AlgorithmMachinePivotQuotaWords.lean",
+      "sha256": "a9ec69bbd622c18563fa678b133761a5c60809d2fb0bb29daafc53626793ed65",
+      "bytes": 6986,
+      "basis": "proof",
+      "diagnostics": [
+        {
+          "line": 121,
+          "diagnostic": "trailing whitespace."
+        }
+      ],
+      "original_pin_path": "SharpSparseBases/AlgorithmMachinePivotQuotaWords.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/SharpSparseBases/AlgorithmMachinePivotRestrictRequests.lean",
+      "sha256": "f52ec736bd5ceaba7ef8eb7e32322c3c4bc5053ea98c4f7359593ba69103ba70",
+      "bytes": 13692,
+      "basis": "proof",
+      "diagnostics": [
+        {
+          "line": 186,
+          "diagnostic": "trailing whitespace."
+        }
+      ],
+      "original_pin_path": "SharpSparseBases/AlgorithmMachinePivotRestrictRequests.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/SharpSparseBases/AlgorithmMachineResidualUnary.lean",
+      "sha256": "44e8e96a5ea7cc540a4f26788fec17772308b59f7027c0775b1a4d947e0804ae",
+      "bytes": 4780,
+      "basis": "proof",
+      "diagnostics": [
+        {
+          "line": 51,
+          "diagnostic": "trailing whitespace."
+        }
+      ],
+      "original_pin_path": "SharpSparseBases/AlgorithmMachineResidualUnary.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/SharpSparseBases/AlgorithmMachineSampleOuterSource.lean",
+      "sha256": "7b244ffb6a1074fbb5c214d817f2bca794194e6f6f4e727e8787bbaa4e0331a2",
+      "bytes": 5137,
+      "basis": "proof",
+      "diagnostics": [
+        {
+          "line": 86,
+          "diagnostic": "trailing whitespace."
+        }
+      ],
+      "original_pin_path": "SharpSparseBases/AlgorithmMachineSampleOuterSource.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/SharpSparseBases/AlgorithmMachineSampleOuterStart.lean",
+      "sha256": "5a88954a698d98e0b380c253bfdef066ec74a3a2c840ddfe01638f7441a3197d",
+      "bytes": 5064,
+      "basis": "proof",
+      "diagnostics": [
+        {
+          "line": 81,
+          "diagnostic": "trailing whitespace."
+        }
+      ],
+      "original_pin_path": "SharpSparseBases/AlgorithmMachineSampleOuterStart.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/SharpSparseBases/AlgorithmMachineStaticFrameRefresh.lean",
+      "sha256": "a19c1219db42acede9bb92852af67081513913e832a2c669cda674e5d44de79d",
+      "bytes": 7937,
+      "basis": "proof",
+      "diagnostics": [
+        {
+          "line": 109,
+          "diagnostic": "trailing whitespace."
+        }
+      ],
+      "original_pin_path": "SharpSparseBases/AlgorithmMachineStaticFrameRefresh.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/SharpSparseBases/AlgorithmMachineThinScan.lean",
+      "sha256": "836ef3be469a6884f1ae0b71c5492e8589bb535f7d1e2a3d999b440eb33fa0e0",
+      "bytes": 28352,
+      "basis": "proof",
+      "diagnostics": [
+        {
+          "line": 487,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "SharpSparseBases/AlgorithmMachineThinScan.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/SharpSparseBases/AlgorithmMachineTwoWidthMajorant.lean",
+      "sha256": "944d519924649ef3e6adcd367cc60e7904a87a412da700a4802bdac676fb000d",
+      "bytes": 9245,
+      "basis": "proof",
+      "diagnostics": [
+        {
+          "line": 83,
+          "diagnostic": "trailing whitespace."
+        }
+      ],
+      "original_pin_path": "SharpSparseBases/AlgorithmMachineTwoWidthMajorant.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/SharpSparseBases/AlgorithmMachineWeightedMask.lean",
+      "sha256": "9a468aa88cac49f1b5a5e678e63761ede42426fef8ff0057f152175f1b0027a0",
+      "bytes": 7463,
+      "basis": "proof",
+      "diagnostics": [
+        {
+          "line": 116,
+          "diagnostic": "trailing whitespace."
+        }
+      ],
+      "original_pin_path": "SharpSparseBases/AlgorithmMachineWeightedMask.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/SharpSparseBases/AlgorithmSourceMoment.lean",
+      "sha256": "b2ae784eb331e1c1e4babbef8cbbc6b0ee4a0990378b1ed2b311bcd1da22d977",
+      "bytes": 4975,
+      "basis": "proof",
+      "diagnostics": [
+        {
+          "line": 16,
+          "diagnostic": "trailing whitespace."
+        }
+      ],
+      "original_pin_path": "SharpSparseBases/AlgorithmSourceMoment.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/SharpSparseBases/AlgorithmSourceUpper.lean",
+      "sha256": "46bbeeb73386172ff8d8745cd89bec83ab63c75f2770f96d31f5593a40f47f57",
+      "bytes": 10126,
+      "basis": "proof",
+      "diagnostics": [
+        {
+          "line": 122,
+          "diagnostic": "trailing whitespace."
+        }
+      ],
+      "original_pin_path": "SharpSparseBases/AlgorithmSourceUpper.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/SharpSparseBases/AlgorithmTwoDirectAsymptotic.lean",
+      "sha256": "52d39dd47dfadabff0248fd23391611356c7d10af4a82b17cb39fa7a572594ad",
+      "bytes": 11686,
+      "basis": "proof",
+      "diagnostics": [
+        {
+          "line": 223,
+          "diagnostic": "trailing whitespace."
+        }
+      ],
+      "original_pin_path": "SharpSparseBases/AlgorithmTwoDirectAsymptotic.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/SharpSparseBases/AlgorithmTwoDirectOuter.lean",
+      "sha256": "a5b24461d96f902971ebb98dc7949e4dea6cce763834a1a33257c6bbb7a37be2",
+      "bytes": 13355,
+      "basis": "proof",
+      "diagnostics": [
+        {
+          "line": 195,
+          "diagnostic": "trailing whitespace."
+        }
+      ],
+      "original_pin_path": "SharpSparseBases/AlgorithmTwoDirectOuter.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/SharpSparseBases/AlgorithmTwoDirectTrials.lean",
+      "sha256": "f3507983c8419e1f26872783c03f32d1c7b34084a8b955bc7ff749bf3c44d098",
+      "bytes": 17856,
+      "basis": "proof",
+      "diagnostics": [
+        {
+          "line": 363,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "SharpSparseBases/AlgorithmTwoDirectTrials.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/SharpSparseBases/AlgorithmWeightedIntegerScore.lean",
+      "sha256": "6f15cf5c705a95707c4a19e8e24a29dbdce15d18001b5a47b4a438c036ec5aeb",
+      "bytes": 9691,
+      "basis": "proof",
+      "diagnostics": [
+        {
+          "line": 143,
+          "diagnostic": "trailing whitespace."
+        }
+      ],
+      "original_pin_path": "SharpSparseBases/AlgorithmWeightedIntegerScore.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/SharpSparseBases/PrimeConsumers.lean",
+      "sha256": "cfc6bad9928b49e48b15f4fc1c5f7d933691730bfba512c449d123567e2e2b44",
+      "bytes": 23129,
+      "basis": "proof",
+      "diagnostics": [
+        {
+          "line": 97,
+          "diagnostic": "trailing whitespace."
+        }
+      ],
+      "original_pin_path": "SharpSparseBases/PrimeConsumers.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/SharpSparseBases/WeightedGreedy.lean",
+      "sha256": "d2a3a3539746bc4448325bcdcc094e350b7aad2278b2d5bdad4916df347b2d16",
+      "bytes": 24228,
+      "basis": "proof",
+      "diagnostics": [
+        {
+          "line": 421,
+          "diagnostic": "trailing whitespace."
+        }
+      ],
+      "original_pin_path": "SharpSparseBases/WeightedGreedy.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/SharpSparseBases/WeightedGrid.lean",
+      "sha256": "a2482b47cb1fb1f04c3b12841f401620d78a31ff33f7199a75484aa1475ea193",
+      "bytes": 27848,
+      "basis": "proof",
+      "diagnostics": [
+        {
+          "line": 555,
+          "diagnostic": "trailing whitespace."
+        }
+      ],
+      "original_pin_path": "SharpSparseBases/WeightedGrid.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/SharpSparseBases/WeightedSourceStep.lean",
+      "sha256": "7a6566799c8d0a74b2a21b39fc87f0301d27d77e1ea04536aa41c8c13bb341b8",
+      "bytes": 3953,
+      "basis": "proof",
+      "diagnostics": [
+        {
+          "line": 20,
+          "diagnostic": "trailing whitespace."
+        }
+      ],
+      "original_pin_path": "SharpSparseBases/WeightedSourceStep.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/scripts/math53-original/ChallengeData/CountingAsymptotics.lean",
+      "sha256": "ccc65dc52f044cf1886d2c62879cf9d66a8757a0746793cf978e3eddca563de6",
+      "bytes": 2838,
+      "basis": "challenge",
+      "diagnostics": [
+        {
+          "line": 70,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "ChallengeData/CountingAsymptotics.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/scripts/math53-original/ChallengeData/CountingLower.lean",
+      "sha256": "749eef6f392fba87a4a32efdd36806974b02e211ae7a8759163effc21c5b1936",
+      "bytes": 1837,
+      "basis": "challenge",
+      "diagnostics": [
+        {
+          "line": 48,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "ChallengeData/CountingLower.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/scripts/math53-original/ChallengeData/DeletedGroupApplications.lean",
+      "sha256": "11b59d22316f6d961398ec5a52543f4420714f5037be36b20d035e3b165abdbc",
+      "bytes": 1077,
+      "basis": "challenge",
+      "diagnostics": [
+        {
+          "line": 28,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "ChallengeData/DeletedGroupApplications.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/scripts/math53-original/ChallengeData/FiniteFiftyAssembly.lean",
+      "sha256": "23e57bb34db739e1afa5704e00ce4ee346baabfe4dc8288dd2c24e427395c092",
+      "bytes": 439,
+      "basis": "challenge",
+      "diagnostics": [
+        {
+          "line": 23,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "ChallengeData/FiniteFiftyAssembly.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/scripts/math53-original/ChallengeData/FiniteFiftyConclusions.lean",
+      "sha256": "82ce5b0f843162d1afc5204fcb3209270524a9af01296b74e3b92416dc7ed2e4",
+      "bytes": 323,
+      "basis": "challenge",
+      "diagnostics": [
+        {
+          "line": 22,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "ChallengeData/FiniteFiftyConclusions.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/scripts/math53-original/ChallengeData/FiniteFiftyMomentBridge.lean",
+      "sha256": "436901097a2646911f0e4186d6393dda5622f439e359ea425e1e163ead2a7a92",
+      "bytes": 390,
+      "basis": "challenge",
+      "diagnostics": [
+        {
+          "line": 21,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "ChallengeData/FiniteFiftyMomentBridge.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/scripts/math53-original/ChallengeData/FiniteFiftyParameters.lean",
+      "sha256": "fd4cc10ecaba0f0c9fb02d8bf2050ba2332ce1a32084ab10b0d3949843dfddc7",
+      "bytes": 400,
+      "basis": "challenge",
+      "diagnostics": [
+        {
+          "line": 19,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "ChallengeData/FiniteFiftyParameters.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/scripts/math53-original/ChallengeData/FiniteFiftyVerified.lean",
+      "sha256": "887b11139d35934d9802aeac0d2ff17f2defb7506a7a774640a8d2d8e81a49f6",
+      "bytes": 1211,
+      "basis": "challenge",
+      "diagnostics": [
+        {
+          "line": 38,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "ChallengeData/FiniteFiftyVerified.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/scripts/math53-original/ChallengeData/IntegerApplications.lean",
+      "sha256": "40f58c2f6dede3ddd082fdd0c01293395569d6f3bf362a7bf610a607b3456941",
+      "bytes": 3060,
+      "basis": "challenge",
+      "diagnostics": [
+        {
+          "line": 69,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "ChallengeData/IntegerApplications.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/scripts/math53-original/ChallengeData/IntegerCritical.lean",
+      "sha256": "0f802b9b1dccd106b7a8b404b6df3039cd4d3e78369b1fb4f11d57e487bd1eec",
+      "bytes": 263,
+      "basis": "challenge",
+      "diagnostics": [
+        {
+          "line": 14,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "ChallengeData/IntegerCritical.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/scripts/math53-original/ChallengeData/IntegerLower.lean",
+      "sha256": "98ddc81c1720904b4e0a979446dc2f066e5435c6a3916927e57a28a38418ee25",
+      "bytes": 368,
+      "basis": "challenge",
+      "diagnostics": [
+        {
+          "line": 18,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "ChallengeData/IntegerLower.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/scripts/math53-original/ChallengeData/IntegerUpper.lean",
+      "sha256": "d20105696b6c0d7bbf9a761393cc0be262c37654ec129d36d786d4cd4dd319f3",
+      "bytes": 221,
+      "basis": "challenge",
+      "diagnostics": [
+        {
+          "line": 14,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "ChallengeData/IntegerUpper.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/scripts/math53-original/ChallengeData/LatinRainbow.lean",
+      "sha256": "ec8fb5f0fa0ceb8fb19b119c24a38c90c389243fd3a86c0b116b6af87d400731",
+      "bytes": 1523,
+      "basis": "challenge",
+      "diagnostics": [
+        {
+          "line": 40,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "ChallengeData/LatinRainbow.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/scripts/math53-original/ChallengeData/PositiveIntegerApplications.lean",
+      "sha256": "de26e90483c5d7d0fa3594695d823341f52224907b91745e17b7bf6292e66a2e",
+      "bytes": 786,
+      "basis": "challenge",
+      "diagnostics": [
+        {
+          "line": 24,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "ChallengeData/PositiveIntegerApplications.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/scripts/math53-original/ChallengeData/PrescribedBudget.lean",
+      "sha256": "1f7e979249213265beb2da9a14e5a1ec7333d9b07af326594963c9ae8478a5c9",
+      "bytes": 414,
+      "basis": "challenge",
+      "diagnostics": [
+        {
+          "line": 20,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "ChallengeData/PrescribedBudget.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/scripts/math53-original/ChallengeData/PrescribedBudgetLower.lean",
+      "sha256": "1fd9bf7888a3d39ad51972e0e34e2277a26e8e409ac1865a551af34f70a181e6",
+      "bytes": 199,
+      "basis": "challenge",
+      "diagnostics": [
+        {
+          "line": 14,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "ChallengeData/PrescribedBudgetLower.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/scripts/math53-original/ChallengeData/PrescribedBudgetLowerLimit.lean",
+      "sha256": "f3f78e500614f757ddc52f4851fb8511d564813bf043d01ec0c2c882f482aec8",
+      "bytes": 1754,
+      "basis": "challenge",
+      "diagnostics": [
+        {
+          "line": 43,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "ChallengeData/PrescribedBudgetLowerLimit.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/scripts/math53-original/ChallengeData/PrescribedBudgetScale.lean",
+      "sha256": "24527bcdef5d81045ca626e1c853b406470e2d59f9c47b80e141b98d6f7fb37c",
+      "bytes": 706,
+      "basis": "challenge",
+      "diagnostics": [
+        {
+          "line": 23,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "ChallengeData/PrescribedBudgetScale.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/scripts/math53-original/ChallengeData/PrescribedBudgetUpper.lean",
+      "sha256": "fa71db0a182d012ca91e37466e6f68586eea0d360bd8f57d3553b96c669e3a96",
+      "bytes": 1883,
+      "basis": "challenge",
+      "diagnostics": [
+        {
+          "line": 42,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "ChallengeData/PrescribedBudgetUpper.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/scripts/math53-original/ChallengeData/PrescribedSquareActual.lean",
+      "sha256": "2f31fb7a9251d640480c434b98df645dbe5befce44f7cc4c9e3f9cf3ed997646",
+      "bytes": 843,
+      "basis": "challenge",
+      "diagnostics": [
+        {
+          "line": 28,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "ChallengeData/PrescribedSquareActual.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/scripts/math53-original/ChallengeData/PrescribedSquareExample.lean",
+      "sha256": "e8c771ad9d96be71769a8ceaee5a809ef5ad3b4588dbc0b1954e33ab5beec84c",
+      "bytes": 490,
+      "basis": "challenge",
+      "diagnostics": [
+        {
+          "line": 19,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "ChallengeData/PrescribedSquareExample.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/scripts/math53-original/ChallengeData/PrescribedSquareLower.lean",
+      "sha256": "a5b0f8f998c4bc52e40beba6fe9106226ee7fb4b733b0b7e63d47823732c87bb",
+      "bytes": 1257,
+      "basis": "challenge",
+      "diagnostics": [
+        {
+          "line": 34,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "ChallengeData/PrescribedSquareLower.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/scripts/math53-original/ChallengeData/PrimeBases.lean",
+      "sha256": "cbe1730cfaa29285bedc2c16dc8d82923a2c27746340d5d3d99350cb42145c8e",
+      "bytes": 626,
+      "basis": "challenge",
+      "diagnostics": [
+        {
+          "line": 22,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "ChallengeData/PrimeBases.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/scripts/math53-original/ChallengeData/PrimeConsumers.lean",
+      "sha256": "43f695b9ee292b3fd5141a666ca86b92691f8a2b95cf888e4613ed6a2ad2f5cd",
+      "bytes": 1441,
+      "basis": "challenge",
+      "diagnostics": [
+        {
+          "line": 31,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "ChallengeData/PrimeConsumers.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/scripts/math53-original/ChallengeData/PrimeCounts.lean",
+      "sha256": "7b56e94bef2a9da77930dead3f37b8665fb507b81db517fd81024de29bc5bb3b",
+      "bytes": 255,
+      "basis": "challenge",
+      "diagnostics": [
+        {
+          "line": 13,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "ChallengeData/PrimeCounts.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/scripts/math53-original/ChallengeData/PrimeInitial.lean",
+      "sha256": "62514216b8ddb7123dbe95e69896a99e6ae7bfdbe6c70dfdd953adeac54e79cd",
+      "bytes": 211,
+      "basis": "challenge",
+      "diagnostics": [
+        {
+          "line": 14,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "ChallengeData/PrimeInitial.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/scripts/math53-original/ChallengeData/PrimeParameters.lean",
+      "sha256": "429f2626aeeaa330aec2f0dea19d78deac02fcf53e3b8832831935d4be2a3240",
+      "bytes": 439,
+      "basis": "challenge",
+      "diagnostics": [
+        {
+          "line": 19,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "ChallengeData/PrimeParameters.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/scripts/math53-original/ChallengeData/PrimeSampling.lean",
+      "sha256": "619e6e0e140d7564ceb1c07284beca3738489da6dd41974512780246ff20c7e6",
+      "bytes": 324,
+      "basis": "challenge",
+      "diagnostics": [
+        {
+          "line": 17,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "ChallengeData/PrimeSampling.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/scripts/math53-original/ChallengeData/PrimeSmallBlocks.lean",
+      "sha256": "ce98f1662a2457eaaa78febaa5b26644f0ad4bfede51062412ec6a19025b4568",
+      "bytes": 248,
+      "basis": "challenge",
+      "diagnostics": [
+        {
+          "line": 13,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "ChallengeData/PrimeSmallBlocks.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/scripts/math53-original/ChallengeData/SolvedBoxTail.lean",
+      "sha256": "fe79d7a0cff445a0e65a5aa501f4e7a3afcd30a2823c9bd650d94463d2f5fc2d",
+      "bytes": 181,
+      "basis": "challenge",
+      "diagnostics": [
+        {
+          "line": 13,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "ChallengeData/SolvedBoxTail.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/scripts/math53-original/ChallengeData/SolvedGridBridge.lean",
+      "sha256": "21dcd3bd77572fce707caebc50bb4dda71e3e0bf897cfed42dea80fe2c67d179",
+      "bytes": 443,
+      "basis": "challenge",
+      "diagnostics": [
+        {
+          "line": 20,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "ChallengeData/SolvedGridBridge.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/scripts/math53-original/ChallengeData/SolvedGridParameters.lean",
+      "sha256": "ad2b53207c4afaa51f489483208ae0a285f0ec73677bf0d5feb1248a63dbed70",
+      "bytes": 254,
+      "basis": "challenge",
+      "diagnostics": [
+        {
+          "line": 16,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "ChallengeData/SolvedGridParameters.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/scripts/math53-original/ChallengeData/SolvedGridUpper.lean",
+      "sha256": "091adb3a8f188b05b08b8ddb211e16892f7b9ad3267def2c8faa408fe051b250",
+      "bytes": 232,
+      "basis": "challenge",
+      "diagnostics": [
+        {
+          "line": 14,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "ChallengeData/SolvedGridUpper.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/scripts/math53-original/ChallengeData/SparseBalanced.lean",
+      "sha256": "53b2d753980099fdffaa3c3359b438476db6961c60f51c05e6ec89546038d22a",
+      "bytes": 178,
+      "basis": "challenge",
+      "diagnostics": [
+        {
+          "line": 13,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "ChallengeData/SparseBalanced.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/scripts/math53-original/ChallengeData/SparseBalancedScale.lean",
+      "sha256": "fe1e178e7cb0a11dbfca54e0524f0b59329f99400a1881dc794ba95d2bbf2c5b",
+      "bytes": 166,
+      "basis": "challenge",
+      "diagnostics": [
+        {
+          "line": 13,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "ChallengeData/SparseBalancedScale.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/scripts/math53-original/ChallengeData/SparseBoxConsequences.lean",
+      "sha256": "a8899d130ff3063f72750d8e68a114373f5a0c9bb7f0a4c1b7d2331be0b232d9",
+      "bytes": 585,
+      "basis": "challenge",
+      "diagnostics": [
+        {
+          "line": 25,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "ChallengeData/SparseBoxConsequences.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/scripts/math53-original/ChallengeData/SparseCritical.lean",
+      "sha256": "a5943edc276ead54e97047a6f5918c27f6a86f1868e83fd3b87550e0a9f431a8",
+      "bytes": 474,
+      "basis": "challenge",
+      "diagnostics": [
+        {
+          "line": 22,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "ChallengeData/SparseCritical.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/scripts/math53-original/ChallengeData/SparseFinalCorollaries.lean",
+      "sha256": "7fce78305d0747dc40aa945a3e994aee1a6e1fb8a2cda8567e5b864668eabf4f",
+      "bytes": 1420,
+      "basis": "challenge",
+      "diagnostics": [
+        {
+          "line": 33,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "ChallengeData/SparseFinalCorollaries.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/scripts/math53-original/ChallengeData/SparseFullActual.lean",
+      "sha256": "d4520c09e4ae42b830e14f061b37e875fb012c10d2e86c085d1fdf54213b668f",
+      "bytes": 2623,
+      "basis": "challenge",
+      "diagnostics": [
+        {
+          "line": 55,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "ChallengeData/SparseFullActual.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/scripts/math53-original/ChallengeData/SparseFullTableConclusions.lean",
+      "sha256": "3fc4a31b0ab5aa11053565e0f77021fec797be81ead407a2d818313dc5914e96",
+      "bytes": 824,
+      "basis": "challenge",
+      "diagnostics": [
+        {
+          "line": 26,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "ChallengeData/SparseFullTableConclusions.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/scripts/math53-original/ChallengeData/SparseFullUpperBridge.lean",
+      "sha256": "cf9d2cc58dff4bc2d21239ca13425aca497d80af5c0688b496c3987b7ea39db4",
+      "bytes": 223,
+      "basis": "challenge",
+      "diagnostics": [
+        {
+          "line": 14,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "ChallengeData/SparseFullUpperBridge.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/scripts/math53-original/ChallengeData/SparseOptimalCosts.lean",
+      "sha256": "3a7f727ade92b2421c9777f38352da8c25c12143c09d5e6827af3d19e5c1225f",
+      "bytes": 844,
+      "basis": "challenge",
+      "diagnostics": [
+        {
+          "line": 30,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "ChallengeData/SparseOptimalCosts.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/scripts/math53-original/ChallengeData/SparsePermutations.lean",
+      "sha256": "0f89551ab13d1a09ad66db3ce5bb4ad1769cdbafb704788c14a54df6780f7b10",
+      "bytes": 663,
+      "basis": "challenge",
+      "diagnostics": [
+        {
+          "line": 23,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "ChallengeData/SparsePermutations.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/scripts/math53-original/ChallengeData/SparseSharpConclusions.lean",
+      "sha256": "95bae327bac6697601aa0261c8aaa982de60f36e20dd213fc25dd0eccac55e28",
+      "bytes": 206,
+      "basis": "challenge",
+      "diagnostics": [
+        {
+          "line": 15,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "ChallengeData/SparseSharpConclusions.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/scripts/math53-original/ChallengeData/SparseTwoFactorFinal.lean",
+      "sha256": "7a3b89b42df45b816221c1a65d4e086f6569633425537264065a36fbdeb1c459",
+      "bytes": 1723,
+      "basis": "challenge",
+      "diagnostics": [
+        {
+          "line": 42,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "ChallengeData/SparseTwoFactorFinal.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/scripts/math53-original/ChallengeData/Tables.lean",
+      "sha256": "59876239e310235cc0a5791b882cae32391c0c53bf32bbaff2f4ec713c18a421",
+      "bytes": 1954,
+      "basis": "challenge",
+      "diagnostics": [
+        {
+          "line": 59,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "ChallengeData/Tables.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/scripts/math53-original/ChallengeData/ThinBases.lean",
+      "sha256": "65465fd99f140d3384dd439c66fd6f5f2c2340854011e60cca22b2d2c953f5ac",
+      "bytes": 866,
+      "basis": "challenge",
+      "diagnostics": [
+        {
+          "line": 30,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "ChallengeData/ThinBases.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/scripts/math53-original/ChallengeData/UnweightedClosed.lean",
+      "sha256": "436e37e28dcb6ae38c42d4da4dec0dd92b4a39c3cbf705d5d58d718447456060",
+      "bytes": 725,
+      "basis": "challenge",
+      "diagnostics": [
+        {
+          "line": 24,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "ChallengeData/UnweightedClosed.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/scripts/math53-original/ChallengeData/UnweightedColoredEdges.lean",
+      "sha256": "5f842760f332f50882ed1d3de3ec61a15b3ee6abe2037b519c3bfa6dbc248854",
+      "bytes": 316,
+      "basis": "challenge",
+      "diagnostics": [
+        {
+          "line": 18,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "ChallengeData/UnweightedColoredEdges.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/scripts/math53-original/ChallengeData/UnweightedComponentBound.lean",
+      "sha256": "4c091d537471612bc7c1071bdb0978c78df3c54a9b2e65699c9e95c0974ad313",
+      "bytes": 384,
+      "basis": "challenge",
+      "diagnostics": [
+        {
+          "line": 17,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "ChallengeData/UnweightedComponentBound.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/scripts/math53-original/ChallengeData/UnweightedComponents.lean",
+      "sha256": "f10709e09d4400a048c9fefb249155fd48eb6d09e72ff3488e465e4e62a2e336",
+      "bytes": 1426,
+      "basis": "challenge",
+      "diagnostics": [
+        {
+          "line": 43,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "ChallengeData/UnweightedComponents.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/scripts/math53-original/ChallengeData/UnweightedCrossedExample.lean",
+      "sha256": "26fcfc82069dc5cf96139f1adcb07cbf9b4c199ec211057b31e884e8ba935f99",
+      "bytes": 2269,
+      "basis": "challenge",
+      "diagnostics": [
+        {
+          "line": 57,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "ChallengeData/UnweightedCrossedExample.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/scripts/math53-original/ChallengeData/UnweightedDiagonal.lean",
+      "sha256": "cf44e6cbf313fa4765dd27bb45b35232dd841d915f56812d929a0edf924f6712",
+      "bytes": 1189,
+      "basis": "challenge",
+      "diagnostics": [
+        {
+          "line": 33,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "ChallengeData/UnweightedDiagonal.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/scripts/math53-original/ChallengeData/UnweightedDiagonalFixed.lean",
+      "sha256": "5b4299a245ca6bb35e052ebfa21f9acc35047d73a270d9e6aef68d6aa83531c6",
+      "bytes": 413,
+      "basis": "challenge",
+      "diagnostics": [
+        {
+          "line": 18,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "ChallengeData/UnweightedDiagonalFixed.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/scripts/math53-original/ChallengeData/UnweightedDiagonalLabels.lean",
+      "sha256": "17b221337c206f4a96206bcc2fb6b3d5f508b2833b0636f116b5c2640f170566",
+      "bytes": 277,
+      "basis": "challenge",
+      "diagnostics": [
+        {
+          "line": 16,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "ChallengeData/UnweightedDiagonalLabels.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/scripts/math53-original/ChallengeData/UnweightedDiagonalPatterns.lean",
+      "sha256": "a212c70f6ae743ba639854c0105c204ee77c4fb77aca0240212a11db57d66515",
+      "bytes": 386,
+      "basis": "challenge",
+      "diagnostics": [
+        {
+          "line": 18,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "ChallengeData/UnweightedDiagonalPatterns.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/scripts/math53-original/ChallengeData/UnweightedDiagonalScalar.lean",
+      "sha256": "6499a78bf559288a2c7c29bb65f203b2d95f5421ef268fb5eea77bf941fb4016",
+      "bytes": 127,
+      "basis": "challenge",
+      "diagnostics": [
+        {
+          "line": 9,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "ChallengeData/UnweightedDiagonalScalar.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/scripts/math53-original/ChallengeData/UnweightedFullMatching.lean",
+      "sha256": "be76db361ddee2ec18f319032c52d97f7a6316da7278f76b6ed17659c1e916c6",
+      "bytes": 582,
+      "basis": "challenge",
+      "diagnostics": [
+        {
+          "line": 22,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "ChallengeData/UnweightedFullMatching.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/scripts/math53-original/ChallengeData/UnweightedFullPair.lean",
+      "sha256": "130d26665c827b4313bfaaaca235282456e848e04bd1b5dce26f7f08e67feb07",
+      "bytes": 516,
+      "basis": "challenge",
+      "diagnostics": [
+        {
+          "line": 21,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "ChallengeData/UnweightedFullPair.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/scripts/math53-original/ChallengeData/UnweightedInjectionAverage.lean",
+      "sha256": "6317da0bcbb629a1501a41bfa2212202cdf6926e0de62f585f04cf2624ad78ef",
+      "bytes": 1271,
+      "basis": "challenge",
+      "diagnostics": [
+        {
+          "line": 30,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "ChallengeData/UnweightedInjectionAverage.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/scripts/math53-original/ChallengeData/UnweightedJointBound.lean",
+      "sha256": "847d37fc7f19ed99f87b6464411aab4ecc1f11b8fb7d52bb5b5a2b39b9da6aca",
+      "bytes": 1325,
+      "basis": "challenge",
+      "diagnostics": [
+        {
+          "line": 35,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "ChallengeData/UnweightedJointBound.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/scripts/math53-original/ChallengeData/UnweightedMarkedInclusion.lean",
+      "sha256": "020ec92105721fb24989d5c54a19dec9c882ca64fb0882f711b58cd4c8d7e4b1",
+      "bytes": 279,
+      "basis": "challenge",
+      "diagnostics": [
+        {
+          "line": 15,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "ChallengeData/UnweightedMarkedInclusion.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/scripts/math53-original/ChallengeData/UnweightedMarkedMatching.lean",
+      "sha256": "6c3f712bc55963754c34ed337794371554d8959dc44de53119c6a1138f6e6f46",
+      "bytes": 421,
+      "basis": "challenge",
+      "diagnostics": [
+        {
+          "line": 19,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "ChallengeData/UnweightedMarkedMatching.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/scripts/math53-original/ChallengeData/UnweightedMomentAssembly.lean",
+      "sha256": "1a9dc488960f1b84711e359241821d9874d2826c6199b2c14192570a8b5100e0",
+      "bytes": 1031,
+      "basis": "challenge",
+      "diagnostics": [
+        {
+          "line": 34,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "ChallengeData/UnweightedMomentAssembly.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/scripts/math53-original/ChallengeData/UnweightedMomentVerified.lean",
+      "sha256": "c0c7f065f1fc3ae8b4e8008e7a0cc6a5da860242878edeec15f65b432a2ad41f",
+      "bytes": 1418,
+      "basis": "challenge",
+      "diagnostics": [
+        {
+          "line": 34,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "ChallengeData/UnweightedMomentVerified.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/scripts/math53-original/ChallengeData/UnweightedOrdinaryPair.lean",
+      "sha256": "3824f8cb70830c6b5c372663efc7a0ed2d94cd6c527a70404f9f14d14009e2df",
+      "bytes": 1217,
+      "basis": "challenge",
+      "diagnostics": [
+        {
+          "line": 34,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "ChallengeData/UnweightedOrdinaryPair.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/scripts/math53-original/ChallengeData/UnweightedOverlap.lean",
+      "sha256": "e3bd325f2702bd34ccaa3408c6fd228891950ae001dd00503ef15fe0f08ad65b",
+      "bytes": 786,
+      "basis": "challenge",
+      "diagnostics": [
+        {
+          "line": 26,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "ChallengeData/UnweightedOverlap.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/scripts/math53-original/ChallengeData/UnweightedPivot.lean",
+      "sha256": "bd19308191c82ddde9e9fcc2b8785a90e1bc3e391444e56ecda89148b0cb7220",
+      "bytes": 2206,
+      "basis": "challenge",
+      "diagnostics": [
+        {
+          "line": 47,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "ChallengeData/UnweightedPivot.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/scripts/math53-original/ChallengeData/UnweightedWitness.lean",
+      "sha256": "cc49a38cae56a10c96bc75be37513315a6c627159339c837fb1f22657d41d906",
+      "bytes": 1695,
+      "basis": "challenge",
+      "diagnostics": [
+        {
+          "line": 44,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "ChallengeData/UnweightedWitness.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/scripts/math53-original/ChallengeData/WeightedActualOrdinary.lean",
+      "sha256": "99d34600017527dcc968817fd9ddeecbe719b23cca2cd7c65138ea943cd5b682",
+      "bytes": 466,
+      "basis": "challenge",
+      "diagnostics": [
+        {
+          "line": 20,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "ChallengeData/WeightedActualOrdinary.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/scripts/math53-original/ChallengeData/WeightedCollisionExamples.lean",
+      "sha256": "d1b123ba12f99608a9735bb7b17ad77ded7023e92845685102decf13d201b984",
+      "bytes": 293,
+      "basis": "challenge",
+      "diagnostics": [
+        {
+          "line": 18,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "ChallengeData/WeightedCollisionExamples.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/scripts/math53-original/ChallengeData/WeightedCompleteStep.lean",
+      "sha256": "26b4b8fcba01bc4e460ffb1eec3081e4194e3116f3f0ac7b7c66f46a51cd5616",
+      "bytes": 512,
+      "basis": "challenge",
+      "diagnostics": [
+        {
+          "line": 19,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "ChallengeData/WeightedCompleteStep.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/scripts/math53-original/ChallengeData/WeightedCost.lean",
+      "sha256": "47935e57072f47465599bc97b1882319b605e4e8cee13c010fc538ab3539676a",
+      "bytes": 351,
+      "basis": "challenge",
+      "diagnostics": [
+        {
+          "line": 20,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "ChallengeData/WeightedCost.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/scripts/math53-original/ChallengeData/WeightedCostEnvelope.lean",
+      "sha256": "2a60d15f8085d6dd260048bbd0afcfe0a0febb46228ae5c3830e3a476b6d6486",
+      "bytes": 321,
+      "basis": "challenge",
+      "diagnostics": [
+        {
+          "line": 16,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "ChallengeData/WeightedCostEnvelope.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/scripts/math53-original/ChallengeData/WeightedCoverAssembly.lean",
+      "sha256": "57f138fe59d931c557109db37326b1f58b647899ae955bbe6ef939b05c56ebb1",
+      "bytes": 961,
+      "basis": "challenge",
+      "diagnostics": [
+        {
+          "line": 35,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "ChallengeData/WeightedCoverAssembly.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/scripts/math53-original/ChallengeData/WeightedCoverClass.lean",
+      "sha256": "1b791e0dbe43e447b953c37449022108535e6539a4c93b71a6047d2795230ca8",
+      "bytes": 417,
+      "basis": "challenge",
+      "diagnostics": [
+        {
+          "line": 19,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "ChallengeData/WeightedCoverClass.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/scripts/math53-original/ChallengeData/WeightedCoverDispatch.lean",
+      "sha256": "ede65ed6864e22c1120c30f7f5e1769268776e245443d5714d6dfdde6cc680da",
+      "bytes": 531,
+      "basis": "challenge",
+      "diagnostics": [
+        {
+          "line": 21,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "ChallengeData/WeightedCoverDispatch.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/scripts/math53-original/ChallengeData/WeightedCoverRestriction.lean",
+      "sha256": "2c7d041330a9de6355e82826e4ba961ddf79072de4e19562608bbb33fbb69d93",
+      "bytes": 302,
+      "basis": "challenge",
+      "diagnostics": [
+        {
+          "line": 15,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "ChallengeData/WeightedCoverRestriction.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/scripts/math53-original/ChallengeData/WeightedFiniteGreedy.lean",
+      "sha256": "915dd0fbf5673fc4e462c1078ce17bcd7a83065fa3da28ea21e21d4fa68292fe",
+      "bytes": 1235,
+      "basis": "challenge",
+      "diagnostics": [
+        {
+          "line": 33,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "ChallengeData/WeightedFiniteGreedy.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/scripts/math53-original/ChallengeData/WeightedGreedy.lean",
+      "sha256": "10d49fb0c301e7077db87915fe3e4da512bfa2e230ef57575ced52fa79eb0d04",
+      "bytes": 880,
+      "basis": "challenge",
+      "diagnostics": [
+        {
+          "line": 28,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "ChallengeData/WeightedGreedy.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/scripts/math53-original/ChallengeData/WeightedGrid.lean",
+      "sha256": "07ad6b458da820e5eb733d1506ad6106df9ef7804b2a31f14f5c75f122969f67",
+      "bytes": 2758,
+      "basis": "challenge",
+      "diagnostics": [
+        {
+          "line": 86,
+          "diagnostic": "trailing whitespace."
+        },
+        {
+          "line": 92,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "ChallengeData/WeightedGrid.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/scripts/math53-original/ChallengeData/WeightedGridAsymptotic.lean",
+      "sha256": "70986a8ac682438574c710485055faa0aead5820f2f5512e4ab045659881099d",
+      "bytes": 257,
+      "basis": "challenge",
+      "diagnostics": [
+        {
+          "line": 13,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "ChallengeData/WeightedGridAsymptotic.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/scripts/math53-original/ChallengeData/WeightedGridBridge.lean",
+      "sha256": "e358be8ce9f96f67144d33889550f196970011ecf4af8c9c1ce9fab73ab3e5b2",
+      "bytes": 418,
+      "basis": "challenge",
+      "diagnostics": [
+        {
+          "line": 22,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "ChallengeData/WeightedGridBridge.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/scripts/math53-original/ChallengeData/WeightedGridCoincidences.lean",
+      "sha256": "0316a8ac95c5ead27b0c173bb176c5b8432ae84800590e2e422ee7c8864c133c",
+      "bytes": 918,
+      "basis": "challenge",
+      "diagnostics": [
+        {
+          "line": 33,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "ChallengeData/WeightedGridCoincidences.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/scripts/math53-original/ChallengeData/WeightedGridMatching.lean",
+      "sha256": "40d1e20161cf55e988659564491b9bcd82c82c17b879e579af37f5a3d95d1d52",
+      "bytes": 1092,
+      "basis": "challenge",
+      "diagnostics": [
+        {
+          "line": 41,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "ChallengeData/WeightedGridMatching.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/scripts/math53-original/ChallengeData/WeightedGridMoments.lean",
+      "sha256": "811121cefe4576047849045d5971864868b36b79fd6b706db9f540e0fa56bf4a",
+      "bytes": 662,
+      "basis": "challenge",
+      "diagnostics": [
+        {
+          "line": 29,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "ChallengeData/WeightedGridMoments.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/scripts/math53-original/ChallengeData/WeightedGridScale.lean",
+      "sha256": "14a39a9560422ce7d07842bb2a73004eaf450938a3056d0c94ec1614c73ef0ea",
+      "bytes": 1683,
+      "basis": "challenge",
+      "diagnostics": [
+        {
+          "line": 43,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "ChallengeData/WeightedGridScale.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/scripts/math53-original/ChallengeData/WeightedGridSelection.lean",
+      "sha256": "18bf878a6135d7721ff1c99c737cbf8e776f1bff0e7288501278fa69644826cd",
+      "bytes": 456,
+      "basis": "challenge",
+      "diagnostics": [
+        {
+          "line": 19,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "ChallengeData/WeightedGridSelection.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/scripts/math53-original/ChallengeData/WeightedGridThinning.lean",
+      "sha256": "96c46ef2eeb62525fdff8f26e16dafc50bd1744b3ac1661f2ac1b5c4ee347fb0",
+      "bytes": 571,
+      "basis": "challenge",
+      "diagnostics": [
+        {
+          "line": 22,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "ChallengeData/WeightedGridThinning.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/scripts/math53-original/ChallengeData/WeightedHitScale.lean",
+      "sha256": "31b52b04d1dcebb399d9f5f4bee9694b8a2ce1b8ae0a15b4099b6438aa3a2709",
+      "bytes": 290,
+      "basis": "challenge",
+      "diagnostics": [
+        {
+          "line": 19,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "ChallengeData/WeightedHitScale.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/scripts/math53-original/ChallengeData/WeightedLeading.lean",
+      "sha256": "a6a3eca55b17dae352d643f4df6651ca3c7bcee9d6c4f9b29a7c674c43b3743d",
+      "bytes": 293,
+      "basis": "challenge",
+      "diagnostics": [
+        {
+          "line": 19,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "ChallengeData/WeightedLeading.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/scripts/math53-original/ChallengeData/WeightedLogScale.lean",
+      "sha256": "32711266ea67234d032b16146816c4a53827bd28b55d47c0ba0f996562899c27",
+      "bytes": 409,
+      "basis": "challenge",
+      "diagnostics": [
+        {
+          "line": 17,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "ChallengeData/WeightedLogScale.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/scripts/math53-original/ChallengeData/WeightedMarked.lean",
+      "sha256": "e7bd6fd89923c35d0500bc9aaf1430df605ab966e05b919d0548f5e7ed74912b",
+      "bytes": 1342,
+      "basis": "challenge",
+      "diagnostics": [
+        {
+          "line": 41,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "ChallengeData/WeightedMarked.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/scripts/math53-original/ChallengeData/WeightedMarkedError.lean",
+      "sha256": "3bac732fd7b1bb6b3e2653220bdd72d147c75e27d74adf751b435164ab788c0f",
+      "bytes": 291,
+      "basis": "challenge",
+      "diagnostics": [
+        {
+          "line": 19,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "ChallengeData/WeightedMarkedError.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/scripts/math53-original/ChallengeData/WeightedMarkedScale.lean",
+      "sha256": "826b2ed266e75328e82c1ff69a272841d858d3387159179c137cfa35372b64ef",
+      "bytes": 288,
+      "basis": "challenge",
+      "diagnostics": [
+        {
+          "line": 19,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "ChallengeData/WeightedMarkedScale.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/scripts/math53-original/ChallengeData/WeightedMatchLaw.lean",
+      "sha256": "fe4a7fb0a19771bed5728de99f4b048605202b5aec26b8d6beaaa014d7b2df2d",
+      "bytes": 233,
+      "basis": "challenge",
+      "diagnostics": [
+        {
+          "line": 12,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "ChallengeData/WeightedMatchLaw.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/scripts/math53-original/ChallengeData/WeightedMatchNormalize.lean",
+      "sha256": "26b48f62f6f2fefededb8d3957eb3fc1be2a9dc6c0a88602be9dfbed9fe60c71",
+      "bytes": 185,
+      "basis": "challenge",
+      "diagnostics": [
+        {
+          "line": 11,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "ChallengeData/WeightedMatchNormalize.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/scripts/math53-original/ChallengeData/WeightedMatchPolynomial.lean",
+      "sha256": "6f1ff2b48f93b04eaafaa3dc221f34536a370dadf50be6d11d5266537ec2b91b",
+      "bytes": 335,
+      "basis": "challenge",
+      "diagnostics": [
+        {
+          "line": 15,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "ChallengeData/WeightedMatchPolynomial.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/scripts/math53-original/ChallengeData/WeightedMoment.lean",
+      "sha256": "3b49f436da8284db12ee39a3f93b5e65beff656f4d1688daac892705d1848993",
+      "bytes": 1088,
+      "basis": "challenge",
+      "diagnostics": [
+        {
+          "line": 28,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "ChallengeData/WeightedMoment.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/scripts/math53-original/ChallengeData/WeightedOrdering.lean",
+      "sha256": "d566ad7d60aeb934226d0443d55bc7c38e7f7c7af2d0c1a711464d44a63ca7d9",
+      "bytes": 192,
+      "basis": "challenge",
+      "diagnostics": [
+        {
+          "line": 11,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "ChallengeData/WeightedOrdering.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/scripts/math53-original/ChallengeData/WeightedOrdinaryBox.lean",
+      "sha256": "3a1da5611aaa6c983222b3bd01e1893104ef2cda3d41f6f20f68937f9a3dbd6e",
+      "bytes": 652,
+      "basis": "challenge",
+      "diagnostics": [
+        {
+          "line": 29,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "ChallengeData/WeightedOrdinaryBox.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/scripts/math53-original/ChallengeData/WeightedOrdinaryEnvelope.lean",
+      "sha256": "0f757a703413fa5f97ab750b2e4e044865ae4966649262ce3566b1ee8790110e",
+      "bytes": 249,
+      "basis": "challenge",
+      "diagnostics": [
+        {
+          "line": 13,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "ChallengeData/WeightedOrdinaryEnvelope.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/scripts/math53-original/ChallengeData/WeightedOrdinaryPair.lean",
+      "sha256": "61d33cd3fb010ec335a302edffdf6516e8ed9837516b43be7c8e1a7655da1602",
+      "bytes": 366,
+      "basis": "challenge",
+      "diagnostics": [
+        {
+          "line": 16,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "ChallengeData/WeightedOrdinaryPair.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/scripts/math53-original/ChallengeData/WeightedParameters.lean",
+      "sha256": "463d03a548a76c9a9c507832c8edeccb4adb8837f9d7fba51dfec5b51dea4018",
+      "bytes": 617,
+      "basis": "challenge",
+      "diagnostics": [
+        {
+          "line": 34,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "ChallengeData/WeightedParameters.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/scripts/math53-original/ChallengeData/WeightedPivot.lean",
+      "sha256": "c8c5c602b51dc4ff995901a00c12f41bb5f93876e4c4bd6e3d6ba87a47da1a1d",
+      "bytes": 623,
+      "basis": "challenge",
+      "diagnostics": [
+        {
+          "line": 31,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "ChallengeData/WeightedPivot.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/scripts/math53-original/ChallengeData/WeightedPivotAsymptotic.lean",
+      "sha256": "380be88699a361335fec161b53002bc0595e8247d912477dbae451513a4f013c",
+      "bytes": 265,
+      "basis": "challenge",
+      "diagnostics": [
+        {
+          "line": 13,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "ChallengeData/WeightedPivotAsymptotic.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/scripts/math53-original/ChallengeData/WeightedPivotBridge.lean",
+      "sha256": "190ed87887b7b2160cc47e5b2b57d8f95310b0794d4734fe7162894426d39ca0",
+      "bytes": 401,
+      "basis": "challenge",
+      "diagnostics": [
+        {
+          "line": 19,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "ChallengeData/WeightedPivotBridge.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/scripts/math53-original/ChallengeData/WeightedRobustApplications.lean",
+      "sha256": "54a4e31a6135a747e83d355a6875a38237e9502d9ea0e028ac24ec2cd5ccdfdb",
+      "bytes": 1405,
+      "basis": "challenge",
+      "diagnostics": [
+        {
+          "line": 35,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "ChallengeData/WeightedRobustApplications.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/scripts/math53-original/ChallengeData/WeightedSourceGrid.lean",
+      "sha256": "da10c9639fbe5a23122546e34f303e41f4167962c97c94613fdebae56a0b9d44",
+      "bytes": 554,
+      "basis": "challenge",
+      "diagnostics": [
+        {
+          "line": 23,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "ChallengeData/WeightedSourceGrid.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/scripts/math53-original/ChallengeData/WeightedSourcePivot.lean",
+      "sha256": "245c36f9630eea6b85053184c41cd17a2ebe4d945df6efda96f2d3aca686e0fa",
+      "bytes": 526,
+      "basis": "challenge",
+      "diagnostics": [
+        {
+          "line": 27,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "ChallengeData/WeightedSourcePivot.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/scripts/math53-original/ChallengeData/WeightedSourceRange.lean",
+      "sha256": "dda368e199055b635a56e4a9e87772f0cb784a11030c0d1f663198ab60df4d52",
+      "bytes": 1887,
+      "basis": "challenge",
+      "diagnostics": [
+        {
+          "line": 44,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "ChallengeData/WeightedSourceRange.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/scripts/math53-original/ChallengeData/WeightedSourceStep.lean",
+      "sha256": "e0947f53ae73c503fae41cfb359218bfd9d64265a3c22bd46d35cce02ae72a08",
+      "bytes": 516,
+      "basis": "challenge",
+      "diagnostics": [
+        {
+          "line": 19,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "ChallengeData/WeightedSourceStep.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/scripts/math53-original/ChallengeData/WeightedTelescope.lean",
+      "sha256": "11f7683954163c7b00c6e4b80768d1d4842e49f3e7aefd55db5ba2ab919333ba",
+      "bytes": 261,
+      "basis": "challenge",
+      "diagnostics": [
+        {
+          "line": 14,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "ChallengeData/WeightedTelescope.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/scripts/math53-original/ChallengeData/WeightedThinning.lean",
+      "sha256": "c8cc468bd549584a9e6d3600748afcc61e5263b6adbe9a10800a400e0aaad22f",
+      "bytes": 2148,
+      "basis": "challenge",
+      "diagnostics": [
+        {
+          "line": 59,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "ChallengeData/WeightedThinning.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/scripts/math53-original/ChallengeData/WeightedUniformSource.lean",
+      "sha256": "b430c7bc38c299b6e9f23abddaec0acd6e54b26bebec377ae4e54da5467282e2",
+      "bytes": 359,
+      "basis": "challenge",
+      "diagnostics": [
+        {
+          "line": 19,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "ChallengeData/WeightedUniformSource.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/scripts/math53-original/ChallengeData/WeightedUniformity.lean",
+      "sha256": "dd8c9b7c6d3ac14427d8c5b07e4b1076cc9952e8eae8159eaaa4260df75b70ec",
+      "bytes": 191,
+      "basis": "challenge",
+      "diagnostics": [
+        {
+          "line": 11,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "ChallengeData/WeightedUniformity.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/scripts/math53-original/ChallengeData/WeightedUpper.lean",
+      "sha256": "0dd7b0a422fdc7e8e29baedb1a1701e03df33b45999be4ac7e0c3ea1f5916f4e",
+      "bytes": 423,
+      "basis": "challenge",
+      "diagnostics": [
+        {
+          "line": 22,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "ChallengeData/WeightedUpper.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/scripts/math53-original/ChallengeData/WitnessAxisPattern.lean",
+      "sha256": "79bf2894a39485ea6553fb5dba12f205ce4ad89afcf3e9d0d815430fb599f14a",
+      "bytes": 467,
+      "basis": "challenge",
+      "diagnostics": [
+        {
+          "line": 21,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "ChallengeData/WitnessAxisPattern.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/scripts/math53-original/ChallengeData/WitnessComponentsPartition.lean",
+      "sha256": "18bc40616f7a6cc0ba2b23fc94659ac8be890b607779bdf566d2b1090474b9e7",
+      "bytes": 344,
+      "basis": "challenge",
+      "diagnostics": [
+        {
+          "line": 16,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "ChallengeData/WitnessComponentsPartition.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/scripts/math53-original/ChallengeData/WitnessDiagonalCount.lean",
+      "sha256": "1d4789afc06341b1f5651159fcdb6f6ad1681be539b0362ab1c44ca9ebc43b91",
+      "bytes": 282,
+      "basis": "challenge",
+      "diagnostics": [
+        {
+          "line": 17,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "ChallengeData/WitnessDiagonalCount.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/scripts/math53-original/ChallengeData/WitnessDiagonalPatterns.lean",
+      "sha256": "5d7a6e6495606036ff5f998c5099f70e10e26f63cf6e1ebb1e5aa0c861a06449",
+      "bytes": 335,
+      "basis": "challenge",
+      "diagnostics": [
+        {
+          "line": 18,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "ChallengeData/WitnessDiagonalPatterns.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/scripts/math53-original/ChallengeData/WitnessEdgeCount.lean",
+      "sha256": "5585b57090777b628cdf5550a643ce245854a68e3b522ddac372ecfe93801aa3",
+      "bytes": 464,
+      "basis": "challenge",
+      "diagnostics": [
+        {
+          "line": 19,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "ChallengeData/WitnessEdgeCount.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/scripts/math53-original/ChallengeData/WitnessGreedy.lean",
+      "sha256": "c690f6df61a036a09ed6130fdf46ab12adc3d7b45125f45a82ff9da8f5e883a1",
+      "bytes": 1743,
+      "basis": "challenge",
+      "diagnostics": [
+        {
+          "line": 42,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "ChallengeData/WitnessGreedy.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/scripts/math53-original/ChallengeData/WitnessIndependence.lean",
+      "sha256": "4d1e949a9c11d93cb2b540628dfb03532b37b3b43f989c78998b3c65b3594ecd",
+      "bytes": 346,
+      "basis": "challenge",
+      "diagnostics": [
+        {
+          "line": 16,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "ChallengeData/WitnessIndependence.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/scripts/math53-original/ChallengeData/WitnessMatchPartition.lean",
+      "sha256": "acf7b0890991902aba59b4620e7cb99bee440c90a1cf73a557e027be1a37c0a4",
+      "bytes": 142,
+      "basis": "challenge",
+      "diagnostics": [
+        {
+          "line": 11,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "ChallengeData/WitnessMatchPartition.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/scripts/math53-original/ChallengeData/WitnessMatching.lean",
+      "sha256": "33d39158b52dd15b4a987fdbda278f5d578db384f03374d8b0514b5d552e4d21",
+      "bytes": 162,
+      "basis": "challenge",
+      "diagnostics": [
+        {
+          "line": 7,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "ChallengeData/WitnessMatching.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/scripts/math53-original/ChallengeData/WitnessMatchingEnumeration.lean",
+      "sha256": "30a0aee34a6acce777c2558d66687bd818abc90f8a6eade031bf55f27f26407c",
+      "bytes": 474,
+      "basis": "challenge",
+      "diagnostics": [
+        {
+          "line": 21,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "ChallengeData/WitnessMatchingEnumeration.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/scripts/math53-original/ChallengeData/WitnessPeeling.lean",
+      "sha256": "8706f3c729b66175373be8999d726aa97b41e8c1995f06d85176ef4fcca4f6ea",
+      "bytes": 328,
+      "basis": "challenge",
+      "diagnostics": [
+        {
+          "line": 17,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "ChallengeData/WitnessPeeling.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/scripts/math53-original/ChallengeData/WitnessPositionAverage.lean",
+      "sha256": "76a209951e82180ba2c1cef794419938bf27f0452cfb1a758c873125cc9cda7b",
+      "bytes": 469,
+      "basis": "challenge",
+      "diagnostics": [
+        {
+          "line": 21,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "ChallengeData/WitnessPositionAverage.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/scripts/math53-original/ChallengeData/WitnessPrivateDraw.lean",
+      "sha256": "fc9679b89860616bcbb270f605e690527a5e8af52eb65e1b6150010a9a79acae",
+      "bytes": 272,
+      "basis": "challenge",
+      "diagnostics": [
+        {
+          "line": 15,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "ChallengeData/WitnessPrivateDraw.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/scripts/math53-original/ChallengeData/WitnessProbability.lean",
+      "sha256": "bfce61b1bfffa12b4c4299fda911aa2d1135ef68e07a47b198dff5f97c9efbe0",
+      "bytes": 382,
+      "basis": "challenge",
+      "diagnostics": [
+        {
+          "line": 16,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "ChallengeData/WitnessProbability.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/scripts/math53-original/ChallengeData/WitnessRetention.lean",
+      "sha256": "0d77db13c34ffcc97cee9ce115a6e5c7577a6fcf802533f017dcbe176acc116f",
+      "bytes": 277,
+      "basis": "challenge",
+      "diagnostics": [
+        {
+          "line": 15,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "ChallengeData/WitnessRetention.lean"
+    },
+    {
+      "path": "results/sharp-sparse-bases/scripts/math53-original/ChallengeData/WordGridBridge.lean",
+      "sha256": "0e06280e38f57b1fbc3769ea722c801f2c28655c8002d8515ac3541ed5e230a4",
+      "bytes": 236,
+      "basis": "challenge",
+      "diagnostics": [
+        {
+          "line": 14,
+          "diagnostic": "new blank line at EOF."
+        }
+      ],
+      "original_pin_path": "ChallengeData/WordGridBridge.lean"
+    }
+  ],
+  "prior_plain_check_report_sha256": "a4497210540c7d075f9f30dfc8cc87e6b9e4542e3521e2cbec39fbd6390e1843"
+}

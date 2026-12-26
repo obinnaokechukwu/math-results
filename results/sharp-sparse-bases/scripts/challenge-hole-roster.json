@@ -1,0 +1,603 @@
+{
+  "math53": [
+    {
+      "path": "Challenge.lean",
+      "line": 78,
+      "target": "SharpSparseBases.weighted_box_probability_bound"
+    },
+    {
+      "path": "Challenge.lean",
+      "line": 79,
+      "target": "SharpSparseBases.common_list_probability_bound"
+    },
+    {
+      "path": "Challenge.lean",
+      "line": 103,
+      "target": "SharpSparseBases.lower_count_log_limit"
+    },
+    {
+      "path": "Challenge.lean",
+      "line": 104,
+      "target": "SharpSparseBases.weighted_box_probability_tendsto_zero"
+    },
+    {
+      "path": "Challenge.lean",
+      "line": 105,
+      "target": "SharpSparseBases.common_list_probability_tendsto_zero"
+    },
+    {
+      "path": "Challenge.lean",
+      "line": 153,
+      "target": "SharpSparseBases.greedy_selection"
+    },
+    {
+      "path": "Challenge.lean",
+      "line": 212,
+      "target": "SharpSparseBases.maximalLinePacking_thinning"
+    },
+    {
+      "path": "Challenge.lean",
+      "line": 216,
+      "target": "SharpSparseBases.linePackingNumber_spread_bound"
+    },
+    {
+      "path": "Challenge.lean",
+      "line": 218,
+      "target": "SharpSparseBases.linePackingNumber_uniform_spread"
+    },
+    {
+      "path": "Challenge.lean",
+      "line": 325,
+      "target": "SharpSparseBases.commonRow_pivot"
+    },
+    {
+      "path": "Challenge.lean",
+      "line": 326,
+      "target": "SharpSparseBases.commonRow_pivot_no_intermediate"
+    },
+    {
+      "path": "Challenge.lean",
+      "line": 367,
+      "target": "SharpSparseBases.grid_trimmed_from_power_envelopes"
+    },
+    {
+      "path": "Challenge.lean",
+      "line": 423,
+      "target": "SharpSparseBases.WeightedMarked.marked_second_moment"
+    },
+    {
+      "path": "Challenge.lean",
+      "line": 443,
+      "target": "SharpSparseBases.WeightedGreedy.marked_greedy_finite"
+    },
+    {
+      "path": "Challenge.lean",
+      "line": 506,
+      "target": "SharpSparseBases.bounded_word_families_upper"
+    },
+    {
+      "path": "Challenge.lean",
+      "line": 513,
+      "target": "SharpSparseBases.deleted_group_pairs_upper"
+    },
+    {
+      "path": "Challenge.lean",
+      "line": 628,
+      "target": "SharpSparseBases.closed_nonfull_edges_ge"
+    },
+    {
+      "path": "Challenge.lean",
+      "line": 651,
+      "target": "SharpSparseBases.joint_witness_component_bound"
+    },
+    {
+      "path": "Challenge.lean",
+      "line": 660,
+      "target": "SharpSparseBases.injection_mean_bound"
+    },
+    {
+      "path": "Challenge.lean",
+      "line": 679,
+      "target": "SharpSparseBases.unweighted_ordinary_pair"
+    },
+    {
+      "path": "Challenge.lean",
+      "line": 692,
+      "target": "SharpSparseBases.unweighted_diagonal_bound"
+    },
+    {
+      "path": "Challenge.lean",
+      "line": 702,
+      "target": "SharpSparseBases.FiniteFifty.latin_finite_fifty_verified"
+    },
+    {
+      "path": "Challenge.lean",
+      "line": 703,
+      "target": "SharpSparseBases.FiniteFifty.group_finite_fifty_verified"
+    },
+    {
+      "path": "Challenge.lean",
+      "line": 727,
+      "target": "SharpSparseBases.solvedBoxUpper_actual"
+    },
+    {
+      "path": "Challenge.lean",
+      "line": 728,
+      "target": "SharpSparseBases.prime_application"
+    },
+    {
+      "path": "Challenge.lean",
+      "line": 729,
+      "target": "SharpSparseBases.thin_envelope_iff"
+    },
+    {
+      "path": "Challenge.lean",
+      "line": 730,
+      "target": "SharpSparseBases.thin_envelope_sufficient"
+    },
+    {
+      "path": "Challenge.lean",
+      "line": 731,
+      "target": "SharpSparseBases.critical_integer_constant"
+    },
+    {
+      "path": "Challenge.lean",
+      "line": 732,
+      "target": "SharpSparseBases.prime_application_typical_lower"
+    },
+    {
+      "path": "Challenge.lean",
+      "line": 743,
+      "target": "SharpSparseBases.latin_colour_perfect_matching"
+    },
+    {
+      "path": "Challenge.lean",
+      "line": 744,
+      "target": "SharpSparseBases.latin_rainbow_pair_iff"
+    },
+    {
+      "path": "Challenge.lean",
+      "line": 745,
+      "target": "SharpSparseBases.latin_exact_one_edge_per_colour"
+    },
+    {
+      "path": "Challenge.lean",
+      "line": 752,
+      "target": "SharpSparseBases.positive_integer_two_upper"
+    },
+    {
+      "path": "Challenge.lean",
+      "line": 786,
+      "target": "SharpSparseBases.WeightedAsymptotic.prescribed_budget_probability_tendsto_zero"
+    },
+    {
+      "path": "Challenge.lean",
+      "line": 787,
+      "target": "SharpSparseBases.WeightedAsymptotic.prescribed_budget_exists_hard"
+    },
+    {
+      "path": "Challenge.lean",
+      "line": 799,
+      "target": "SharpSparseBases.WeightedAsymptotic.Parameters.weighted_cover_upper_of_source"
+    },
+    {
+      "path": "Challenge.lean",
+      "line": 813,
+      "target": "SharpSparseBases.WeightedAsymptotic.prescribed_budget_upper"
+    },
+    {
+      "path": "Challenge.lean",
+      "line": 858,
+      "target": "SharpSparseBases.prescribed_square_upper_uniform"
+    },
+    {
+      "path": "Challenge.lean",
+      "line": 866,
+      "target": "SharpSparseBases.prescribed_square_probability_tendsto_zero"
+    },
+    {
+      "path": "Challenge.lean",
+      "line": 867,
+      "target": "SharpSparseBases.prescribed_square_exists_hard"
+    },
+    {
+      "path": "Challenge.lean",
+      "line": 884,
+      "target": "SharpSparseBases.fullLatin_upper_actual"
+    },
+    {
+      "path": "Challenge.lean",
+      "line": 895,
+      "target": "SharpSparseBases.fullLatin_sharp_actual"
+    },
+    {
+      "path": "Challenge.lean",
+      "line": 897,
+      "target": "SharpSparseBases.group_critical_worst_actual"
+    },
+    {
+      "path": "Challenge.lean",
+      "line": 898,
+      "target": "SharpSparseBases.fullLatin_balanced_actual"
+    },
+    {
+      "path": "Challenge.lean",
+      "line": 905,
+      "target": "SharpSparseBases.group_critical_typical_actual"
+    },
+    {
+      "path": "Challenge.lean",
+      "line": 906,
+      "target": "SharpSparseBases.balanced_sides_lower_probability"
+    },
+    {
+      "path": "Challenge.lean",
+      "line": 913,
+      "target": "SharpSparseBases.permutations_critical_upper"
+    },
+    {
+      "path": "Challenge.lean",
+      "line": 922,
+      "target": "SharpSparseBases.group_two_worst_actual"
+    },
+    {
+      "path": "Challenge.lean",
+      "line": 923,
+      "target": "SharpSparseBases.group_two_typical_actual"
+    },
+    {
+      "path": "Challenge.lean",
+      "line": 924,
+      "target": "SharpSparseBases.permutations_hard_leading"
+    },
+    {
+      "path": "Challenge.lean",
+      "line": 934,
+      "target": "SharpSparseBases.crossedEquations_probability"
+    },
+    {
+      "path": "Challenge.lean",
+      "line": 958,
+      "target": "SharpSparseBases.crossedWitness_bound_attained"
+    },
+    {
+      "path": "Challenge.lean",
+      "line": 979,
+      "target": "SharpSparseBases.markedSecondMoment_verified"
+    }
+  ],
+  "runtime11": [
+    {
+      "path": "scripts/runtime-comparator/challenge-holes/SharpSparseBases/AlgorithmMachineAuxiliaryCompactClock.lean",
+      "line": 20,
+      "target": "SharpSparseBases.Algorithm.Binary.AuxiliaryCompact.main_finite_support"
+    },
+    {
+      "path": "scripts/runtime-comparator/challenge-holes/SharpSparseBases/AlgorithmMachineAuxiliaryCompactCost.lean",
+      "line": 53,
+      "target": "SharpSparseBases.Algorithm.Binary.AuxiliaryCompact.encoded_compact_auxiliary_small_sides"
+    },
+    {
+      "path": "scripts/runtime-comparator/challenge-holes/SharpSparseBases/AlgorithmMachineAuxiliaryCompactOrdinary.lean",
+      "line": 52,
+      "target": "SharpSparseBases.Algorithm.Binary.AuxiliaryCompact.encoded_compact_auxiliary_polynomial"
+    },
+    {
+      "path": "scripts/runtime-comparator/challenge-holes/SharpSparseBases/AlgorithmMachineCompactWeightedPolynomial.lean",
+      "line": 57,
+      "target": "SharpSparseBases.Algorithm.Binary.CompactWeightedHost.encoded_compact_weighted_polynomial"
+    },
+    {
+      "path": "scripts/runtime-comparator/challenge-holes/SharpSparseBases/AlgorithmMachineCompactWeightedTape.lean",
+      "line": 22,
+      "target": "SharpSparseBases.Algorithm.Binary.CompactWeightedHost.finite_support"
+    },
+    {
+      "path": "scripts/runtime-comparator/challenge-holes/SharpSparseBases/AlgorithmMachineCompactWeightedUpperActual.lean",
+      "line": 58,
+      "target": "SharpSparseBases.Algorithm.Binary.CompactWeightedHost.encoded_compact_weighted_upper"
+    },
+    {
+      "path": "scripts/runtime-comparator/challenge-holes/SharpSparseBases/AlgorithmMachineDirectBinaryActual.lean",
+      "line": 16,
+      "target": "SharpSparseBases.Algorithm.Binary.DirectBinaryActual.finite_support"
+    },
+    {
+      "path": "scripts/runtime-comparator/challenge-holes/SharpSparseBases/AlgorithmMachineDirectBinaryActual.lean",
+      "line": 35,
+      "target": "SharpSparseBases.Algorithm.Binary.DirectBinaryActual.encoded_compact_polynomial"
+    },
+    {
+      "path": "scripts/runtime-comparator/challenge-holes/SharpSparseBases/AlgorithmMachineDirectBinaryActual.lean",
+      "line": 61,
+      "target": "SharpSparseBases.Algorithm.Binary.DirectBinaryActual.encoded_compact_finite_fifty"
+    },
+    {
+      "path": "scripts/runtime-comparator/challenge-holes/SharpSparseBases/AlgorithmMachineDirectBinaryActual.lean",
+      "line": 82,
+      "target": "SharpSparseBases.Algorithm.Binary.DirectBinaryActual.encoded_compact_asymptotic"
+    },
+    {
+      "path": "scripts/runtime-comparator/challenge-holes/SharpSparseBases/AlgorithmMachineGuardedSourceUpper.lean",
+      "line": 57,
+      "target": "SharpSparseBases.Algorithm.guardedProgram_weighted_upper"
+    }
+  ],
+  "solution_leak_check": {
+    "math_challenge_project_module_count": 1,
+    "math_solution_project_module_count": 1617,
+    "runtime_challenge_project_module_count": 1527,
+    "runtime_solution_project_module_count": 1527,
+    "no_solution_import_in_challenge": true,
+    "no_challenge_import_in_solution": true,
+    "canonical_challenge_stock_only": true,
+    "legacy_fixture_only_not_active": true
+  },
+  "historical_math53_fixture": [
+    {
+      "path": "scripts/math53-original/ChallengeData/CountingAsymptotics.lean",
+      "line": 42,
+      "target": "SharpSparseBases.lower_count_log_limit"
+    },
+    {
+      "path": "scripts/math53-original/ChallengeData/CountingAsymptotics.lean",
+      "line": 54,
+      "target": "SharpSparseBases.weighted_box_probability_tendsto_zero"
+    },
+    {
+      "path": "scripts/math53-original/ChallengeData/CountingAsymptotics.lean",
+      "line": 64,
+      "target": "SharpSparseBases.common_list_probability_tendsto_zero"
+    },
+    {
+      "path": "scripts/math53-original/ChallengeData/CountingLower.lean",
+      "line": 38,
+      "target": "SharpSparseBases.weighted_box_probability_bound"
+    },
+    {
+      "path": "scripts/math53-original/ChallengeData/CountingLower.lean",
+      "line": 45,
+      "target": "SharpSparseBases.common_list_probability_bound"
+    },
+    {
+      "path": "scripts/math53-original/ChallengeData/DeletedGroupApplications.lean",
+      "line": 25,
+      "target": "SharpSparseBases.deleted_group_pairs_upper"
+    },
+    {
+      "path": "scripts/math53-original/ChallengeData/FiniteFiftyVerified.lean",
+      "line": 27,
+      "target": "SharpSparseBases.FiniteFifty.latin_finite_fifty_verified"
+    },
+    {
+      "path": "scripts/math53-original/ChallengeData/FiniteFiftyVerified.lean",
+      "line": 33,
+      "target": "SharpSparseBases.FiniteFifty.group_finite_fifty_verified"
+    },
+    {
+      "path": "scripts/math53-original/ChallengeData/IntegerApplications.lean",
+      "line": 17,
+      "target": "SharpSparseBases.solvedBoxUpper_actual"
+    },
+    {
+      "path": "scripts/math53-original/ChallengeData/IntegerApplications.lean",
+      "line": 29,
+      "target": "SharpSparseBases.prime_application"
+    },
+    {
+      "path": "scripts/math53-original/ChallengeData/IntegerApplications.lean",
+      "line": 35,
+      "target": "SharpSparseBases.thin_envelope_iff"
+    },
+    {
+      "path": "scripts/math53-original/ChallengeData/IntegerApplications.lean",
+      "line": 43,
+      "target": "SharpSparseBases.thin_envelope_sufficient"
+    },
+    {
+      "path": "scripts/math53-original/ChallengeData/IntegerApplications.lean",
+      "line": 53,
+      "target": "SharpSparseBases.critical_integer_constant"
+    },
+    {
+      "path": "scripts/math53-original/ChallengeData/IntegerApplications.lean",
+      "line": 66,
+      "target": "SharpSparseBases.prime_application_typical_lower"
+    },
+    {
+      "path": "scripts/math53-original/ChallengeData/LatinRainbow.lean",
+      "line": 23,
+      "target": "SharpSparseBases.latin_colour_perfect_matching"
+    },
+    {
+      "path": "scripts/math53-original/ChallengeData/LatinRainbow.lean",
+      "line": 29,
+      "target": "SharpSparseBases.latin_rainbow_pair_iff"
+    },
+    {
+      "path": "scripts/math53-original/ChallengeData/LatinRainbow.lean",
+      "line": 37,
+      "target": "SharpSparseBases.latin_exact_one_edge_per_colour"
+    },
+    {
+      "path": "scripts/math53-original/ChallengeData/PositiveIntegerApplications.lean",
+      "line": 21,
+      "target": "SharpSparseBases.positive_integer_two_upper"
+    },
+    {
+      "path": "scripts/math53-original/ChallengeData/PrescribedBudgetLowerLimit.lean",
+      "line": 30,
+      "target": "SharpSparseBases.WeightedAsymptotic.prescribed_budget_probability_tendsto_zero"
+    },
+    {
+      "path": "scripts/math53-original/ChallengeData/PrescribedBudgetLowerLimit.lean",
+      "line": 40,
+      "target": "SharpSparseBases.WeightedAsymptotic.prescribed_budget_exists_hard"
+    },
+    {
+      "path": "scripts/math53-original/ChallengeData/PrescribedBudgetUpper.lean",
+      "line": 39,
+      "target": "SharpSparseBases.WeightedAsymptotic.prescribed_budget_upper"
+    },
+    {
+      "path": "scripts/math53-original/ChallengeData/PrescribedSquareActual.lean",
+      "line": 25,
+      "target": "SharpSparseBases.prescribed_square_upper_uniform"
+    },
+    {
+      "path": "scripts/math53-original/ChallengeData/PrescribedSquareLower.lean",
+      "line": 22,
+      "target": "SharpSparseBases.prescribed_square_probability_tendsto_zero"
+    },
+    {
+      "path": "scripts/math53-original/ChallengeData/PrescribedSquareLower.lean",
+      "line": 31,
+      "target": "SharpSparseBases.prescribed_square_exists_hard"
+    },
+    {
+      "path": "scripts/math53-original/ChallengeData/SparseFinalCorollaries.lean",
+      "line": 20,
+      "target": "SharpSparseBases.group_critical_typical_actual"
+    },
+    {
+      "path": "scripts/math53-original/ChallengeData/SparseFinalCorollaries.lean",
+      "line": 30,
+      "target": "SharpSparseBases.balanced_sides_lower_probability"
+    },
+    {
+      "path": "scripts/math53-original/ChallengeData/SparseFullActual.lean",
+      "line": 21,
+      "target": "SharpSparseBases.fullLatin_upper_actual"
+    },
+    {
+      "path": "scripts/math53-original/ChallengeData/SparseFullActual.lean",
+      "line": 34,
+      "target": "SharpSparseBases.fullLatin_sharp_actual"
+    },
+    {
+      "path": "scripts/math53-original/ChallengeData/SparseFullActual.lean",
+      "line": 42,
+      "target": "SharpSparseBases.group_critical_worst_actual"
+    },
+    {
+      "path": "scripts/math53-original/ChallengeData/SparseFullActual.lean",
+      "line": 52,
+      "target": "SharpSparseBases.fullLatin_balanced_actual"
+    },
+    {
+      "path": "scripts/math53-original/ChallengeData/SparsePermutations.lean",
+      "line": 20,
+      "target": "SharpSparseBases.permutations_critical_upper"
+    },
+    {
+      "path": "scripts/math53-original/ChallengeData/SparseTwoFactorFinal.lean",
+      "line": 21,
+      "target": "SharpSparseBases.group_two_worst_actual"
+    },
+    {
+      "path": "scripts/math53-original/ChallengeData/SparseTwoFactorFinal.lean",
+      "line": 31,
+      "target": "SharpSparseBases.group_two_typical_actual"
+    },
+    {
+      "path": "scripts/math53-original/ChallengeData/SparseTwoFactorFinal.lean",
+      "line": 39,
+      "target": "SharpSparseBases.permutations_hard_leading"
+    },
+    {
+      "path": "scripts/math53-original/ChallengeData/UnweightedClosed.lean",
+      "line": 21,
+      "target": "SharpSparseBases.closed_nonfull_edges_ge"
+    },
+    {
+      "path": "scripts/math53-original/ChallengeData/UnweightedCrossedExample.lean",
+      "line": 20,
+      "target": "SharpSparseBases.crossedEquations_probability"
+    },
+    {
+      "path": "scripts/math53-original/ChallengeData/UnweightedCrossedExample.lean",
+      "line": 54,
+      "target": "SharpSparseBases.crossedWitness_bound_attained"
+    },
+    {
+      "path": "scripts/math53-original/ChallengeData/UnweightedDiagonal.lean",
+      "line": 30,
+      "target": "SharpSparseBases.unweighted_diagonal_bound"
+    },
+    {
+      "path": "scripts/math53-original/ChallengeData/UnweightedInjectionAverage.lean",
+      "line": 27,
+      "target": "SharpSparseBases.injection_mean_bound"
+    },
+    {
+      "path": "scripts/math53-original/ChallengeData/UnweightedJointBound.lean",
+      "line": 32,
+      "target": "SharpSparseBases.joint_witness_component_bound"
+    },
+    {
+      "path": "scripts/math53-original/ChallengeData/UnweightedMomentVerified.lean",
+      "line": 31,
+      "target": "SharpSparseBases.markedSecondMoment_verified"
+    },
+    {
+      "path": "scripts/math53-original/ChallengeData/UnweightedOrdinaryPair.lean",
+      "line": 31,
+      "target": "SharpSparseBases.unweighted_ordinary_pair"
+    },
+    {
+      "path": "scripts/math53-original/ChallengeData/UnweightedPivot.lean",
+      "line": 33,
+      "target": "SharpSparseBases.commonRow_pivot"
+    },
+    {
+      "path": "scripts/math53-original/ChallengeData/UnweightedPivot.lean",
+      "line": 44,
+      "target": "SharpSparseBases.commonRow_pivot_no_intermediate"
+    },
+    {
+      "path": "scripts/math53-original/ChallengeData/WeightedFiniteGreedy.lean",
+      "line": 30,
+      "target": "SharpSparseBases.WeightedGreedy.marked_greedy_finite"
+    },
+    {
+      "path": "scripts/math53-original/ChallengeData/WeightedGridScale.lean",
+      "line": 38,
+      "target": "SharpSparseBases.grid_trimmed_from_power_envelopes"
+    },
+    {
+      "path": "scripts/math53-original/ChallengeData/WeightedMoment.lean",
+      "line": 25,
+      "target": "SharpSparseBases.WeightedMarked.marked_second_moment"
+    },
+    {
+      "path": "scripts/math53-original/ChallengeData/WeightedRobustApplications.lean",
+      "line": 32,
+      "target": "SharpSparseBases.bounded_word_families_upper"
+    },
+    {
+      "path": "scripts/math53-original/ChallengeData/WeightedSourceRange.lean",
+      "line": 41,
+      "target": "SharpSparseBases.WeightedAsymptotic.Parameters.weighted_cover_upper_of_source"
+    },
+    {
+      "path": "scripts/math53-original/ChallengeData/WeightedThinning.lean",
+      "line": 39,
+      "target": "SharpSparseBases.maximalLinePacking_thinning"
+    },
+    {
+      "path": "scripts/math53-original/ChallengeData/WeightedThinning.lean",
+      "line": 49,
+      "target": "SharpSparseBases.linePackingNumber_spread_bound"
+    },
+    {
+      "path": "scripts/math53-original/ChallengeData/WeightedThinning.lean",
+      "line": 56,
+      "target": "SharpSparseBases.linePackingNumber_uniform_spread"
+    },
+    {
+      "path": "scripts/math53-original/ChallengeData/WitnessGreedy.lean",
+      "line": 39,
+      "target": "SharpSparseBases.greedy_selection"
+    }
+  ]
+}

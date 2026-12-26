@@ -14,6 +14,7 @@ One self-contained Lean project per paper or result.
 | 8 | 2026-12-24 | Embeddings and edge colourings of ordinal product graphs<br>Lean: [Code](results/ordinal-graph-embeddings/), [Palomar](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-25-000181&version=1) · Paper: [Hexagon](https://hexagonmath.org/2612.05042v1) | [Erdős–Hajnal (1970)](https://www.renyi.hu/~p_erdos/1970-16.pdf#page=7) |
 | 9 | 2026-12-24 | Most convex bodies are not Turán domains<br>Lean: [Code](results/turan-convex-bodies/) · Paper: [Hexagon](https://hexagonmath.org/2612.05361v1) | [Kolountzakis–Révész (2003)](https://doi.org/10.1090/S0002-9939-03-07023-0) |
 | 10 | 2026-12-25 | Online two-tape simulation of multitape Turing machines in $\Theta(T\log T/\log\log T)$ time<br>Lean: [Code](results/two-tapes/) · Paper: [Hexagon](https://hexagonmath.org/2612.04975v1) | [Hennie–Stearns (1966)](https://doi.org/10.1145/321356.321362) |
+| 11 | 2026-12-26 | Sharp sparse bases in finite groups and Latin hypercubes<br>Lean: [Code](results/sharp-sparse-bases/) · Paper: [Hexagon](https://hexagonmath.org/2612.06158v1) | [Alon–Bukh–Sudakov (2009)](https://doi.org/10.1007/s11856-009-0115-9) |
 
 Use the [result template](RESULT-TEMPLATE.md) for every project, and the
 [pre-commit checklist](PRE-COMMIT.md) before every commit.

@@ -1,0 +1,112 @@
+[
+  {
+    "target": "SharpSparseBases.Algorithm.Binary.AuxiliaryCompact.main_finite_support",
+    "module": "AlgorithmMachineAuxiliaryCompactClock",
+    "line": 20,
+    "proof_sha256": "b74adac40165b516c555e738c2f6102f125a675ef39582ff9ba5ede756df5400",
+    "body_bytes": 146,
+    "body_lines": 3,
+    "proof_byte_start": 1125,
+    "proof_byte_end": 1279
+  },
+  {
+    "target": "SharpSparseBases.Algorithm.Binary.AuxiliaryCompact.encoded_compact_auxiliary_polynomial",
+    "module": "AlgorithmMachineAuxiliaryCompactOrdinary",
+    "line": 52,
+    "proof_sha256": "ed3b8b3c6fd9b6f26358d6212329eaf38bf7cdf17816604fd437bc55865e078d",
+    "body_bytes": 1434,
+    "body_lines": 26,
+    "proof_byte_start": 3114,
+    "proof_byte_end": 4578
+  },
+  {
+    "target": "SharpSparseBases.Algorithm.Binary.AuxiliaryCompact.encoded_compact_auxiliary_small_sides",
+    "module": "AlgorithmMachineAuxiliaryCompactCost",
+    "line": 53,
+    "proof_sha256": "644cb5ebfd1467a083f41d147d4c883cccbbf2bb7fcbc82173cea1e3c7194d24",
+    "body_bytes": 1869,
+    "body_lines": 36,
+    "proof_byte_start": 3343,
+    "proof_byte_end": 5280
+  },
+  {
+    "target": "SharpSparseBases.Algorithm.Binary.CompactWeightedHost.finite_support",
+    "module": "AlgorithmMachineCompactWeightedTape",
+    "line": 22,
+    "proof_sha256": "4d3b10d1bde15ab89cf2bc09f539d390fc481837dd6145dfeeda1d9215d211a0",
+    "body_bytes": 129,
+    "body_lines": 3,
+    "proof_byte_start": 955,
+    "proof_byte_end": 1092
+  },
+  {
+    "target": "SharpSparseBases.Algorithm.guardedProgram_weighted_upper",
+    "module": "AlgorithmMachineGuardedSourceUpper",
+    "line": 57,
+    "proof_sha256": "eb77d1429fa32a0a8c3c665ddc933829ff0c055071c516d4ac00aed3c0fb84c2",
+    "body_bytes": 408,
+    "body_lines": 8,
+    "proof_byte_start": 3087,
+    "proof_byte_end": 3507
+  },
+  {
+    "target": "SharpSparseBases.Algorithm.Binary.CompactWeightedHost.encoded_compact_weighted_polynomial",
+    "module": "AlgorithmMachineCompactWeightedPolynomial",
+    "line": 57,
+    "proof_sha256": "693e0d405e546f506d0b05274de1a2eaadf9c916de2d1f961416ec365f9d00f7",
+    "body_bytes": 770,
+    "body_lines": 10,
+    "proof_byte_start": 3525,
+    "proof_byte_end": 4317
+  },
+  {
+    "target": "SharpSparseBases.Algorithm.Binary.CompactWeightedHost.encoded_compact_weighted_upper",
+    "module": "AlgorithmMachineCompactWeightedUpperActual",
+    "line": 58,
+    "proof_sha256": "2c55301191f7f95f469e6ea5740e3f3bf965a83bdc56e48a0f16e7e65a1980b4",
+    "body_bytes": 2668,
+    "body_lines": 54,
+    "proof_byte_start": 3646,
+    "proof_byte_end": 6416
+  },
+  {
+    "target": "SharpSparseBases.Algorithm.Binary.DirectBinaryActual.encoded_compact_asymptotic",
+    "module": "AlgorithmMachineDirectBinaryActual",
+    "line": 82,
+    "proof_sha256": "5e846188597749bbec3e041e78f70b4a68921b9e4b2cfa513656a2daee19cee1",
+    "body_bytes": 225,
+    "body_lines": 6,
+    "proof_byte_start": 5353,
+    "proof_byte_end": 5598
+  },
+  {
+    "target": "SharpSparseBases.Algorithm.Binary.DirectBinaryActual.encoded_compact_finite_fifty",
+    "module": "AlgorithmMachineDirectBinaryActual",
+    "line": 61,
+    "proof_sha256": "0e7e09dd8716642622e823fdb6409d3650a2fb6404fc4d5131bc452688f040b1",
+    "body_bytes": 278,
+    "body_lines": 7,
+    "proof_byte_start": 4014,
+    "proof_byte_end": 4314
+  },
+  {
+    "target": "SharpSparseBases.Algorithm.Binary.DirectBinaryActual.encoded_compact_polynomial",
+    "module": "AlgorithmMachineDirectBinaryActual",
+    "line": 35,
+    "proof_sha256": "830e6e119b70c4171734f610d3b1128850fa6f10653efb94c361e5ba2ac500d6",
+    "body_bytes": 1061,
+    "body_lines": 17,
+    "proof_byte_start": 2169,
+    "proof_byte_end": 3264
+  },
+  {
+    "target": "SharpSparseBases.Algorithm.Binary.DirectBinaryActual.finite_support",
+    "module": "AlgorithmMachineDirectBinaryActual",
+    "line": 16,
+    "proof_sha256": "dcd72d4a8d6c34e8884c3ad93b9d4d4d656b45de8e0297dd913a5925fec69b18",
+    "body_bytes": 77,
+    "body_lines": 2,
+    "proof_byte_start": 727,
+    "proof_byte_end": 804
+  }
+]

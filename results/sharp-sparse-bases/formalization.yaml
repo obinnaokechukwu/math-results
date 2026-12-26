@@ -1,0 +1,35 @@
+version: v0.4
+project:
+  name: Sharp sparse bases in finite groups and Latin hypercubes
+  description: Finite-group, Latin-hypercube and weighted sparse covering results, including compact ordinary-machine algorithms.
+  authors: [Obinna Okechukwu]
+  license: Apache-2.0
+  responsible_maintainers: [Obinna Okechukwu]
+classification:
+  arxiv: [math.CO, math.GR, math.NT]
+  msc2020: ["11B13", "05B15", "05D40", "05B10"]
+sources:
+  - title: Sharp sparse bases in finite groups and Latin hypercubes
+    authors: [Obinna Okechukwu]
+    id: hexagon:2612.06158v1
+    type: paper
+    location: https://hexagonmath.org/2612.06158v1
+    relationship: formalizes
+status:
+  scope: Integrated proof verified locally with 10543 warning-strict build jobs and 15486 named standard-only or axiom-free audits. Earlier stock sandboxed Comparator accepted 53 mathematical selectors in the preserved multi-file Challenge fixture; separate original-path runtime Comparator accepted 11 runtime selectors using independent actual source builds and exports. The active standalone canonical Challenge preserves the original declaration tokens and 53 target heads but awaits official verification. No merged Comparator or Registry registration is claimed.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: [propext, Classical.choice, Quot.sound]
+automation:
+  methods:
+    - method: agent
+      models: []
+      tool_setup: AI-assisted statement formalization and proof development, with native proof checking and independent automated source-fidelity review.
+  notes: Formalization and proof development were assisted by AI; the separate automated checks are not external human peer review.
+fidelity:
+  divergences: The intermediate grid score uses conservative exact integer flooring of the denominator, with stronger penalty and the same proved asymptotic scale. No change to the manuscript theorem.
+review:
+  status: self-assessed
+  notes: Independent automated proof and source-fidelity checks; no external human peer review claimed. The separate runtime Challenge uses original module paths, and Challenge-only holes are excluded from Solution.
+repository:
+  role: substantive-development

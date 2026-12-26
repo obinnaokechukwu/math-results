@@ -1,0 +1,22 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "SharpSparseBases.Algorithm.Binary.CompactWeightedHost.encoded_compact_weighted_polynomial",
+    "SharpSparseBases.Algorithm.Binary.CompactWeightedHost.finite_support",
+    "SharpSparseBases.Algorithm.guardedProgram_weighted_upper",
+    "SharpSparseBases.Algorithm.Binary.AuxiliaryCompact.encoded_compact_auxiliary_polynomial",
+    "SharpSparseBases.Algorithm.Binary.AuxiliaryCompact.main_finite_support",
+    "SharpSparseBases.Algorithm.Binary.AuxiliaryCompact.encoded_compact_auxiliary_small_sides",
+    "SharpSparseBases.Algorithm.Binary.CompactWeightedHost.encoded_compact_weighted_upper",
+    "SharpSparseBases.Algorithm.Binary.DirectBinaryActual.finite_support",
+    "SharpSparseBases.Algorithm.Binary.DirectBinaryActual.encoded_compact_polynomial",
+    "SharpSparseBases.Algorithm.Binary.DirectBinaryActual.encoded_compact_finite_fifty",
+    "SharpSparseBases.Algorithm.Binary.DirectBinaryActual.encoded_compact_asymptotic"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

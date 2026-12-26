@@ -1,0 +1,118 @@
+module
+public import SharpSparseBases.AlgorithmMachineGridRawClassPrepare
+@[expose] public section
+namespace SharpSparseBases.Algorithm.Binary.GridRawClassProvisionLink
+open Turing Turing.TM2to1 ConditionalTM2 CountedStackCompiler StackLinker LocalOdometer
+open CountedTapeShuttle (TapeCfg)
+open GridClassProvisionLink (classP class_clock_bound)
+open SharpSparseBases.Algorithm WeightedGreedy GridChosenSource
+variable {d R N C:ℕ} {Z:Fin d→Type} {b z:Fin d→ℕ} [∀i,DecidableEq (Z i)] [∀i,Fintype (Z i)]
+set_option linter.unusedVariables false in
+theorem encoded_raw_class_source_ticks (rz:∀i,Z i≃Fin (z i)) (g:GridDraw Z b)
+    (hR:0<R) (hN:0<N) (hC:0<C) (hb:∀i,0<b i)
+    (E:Fin C→Finset (GridCell (Fin R) (Fin N) Z)) (incidence:Fin C→List (GridCell (Fin R) (Fin N) Z))
+    (hinc:∀m p,p∈incidence m↔p∈E m) (remaining:Finset (Fin C)) (target:ℕ) (w:ℕ) (hw:0<w) (hfit:C<2^w)
+    (hr:∀j,0<ClassGridDenseAxes.rad R N z j) (T W:ℕ)
+    (hR':R≤W) (hN':N≤W) (hC':C≤W) (hT:T≤W)
+    (hs:∀j,sizes rz (R:=R) (N:=N) j≤W) (ha:∀j,(chosen rz g (R:=R) (N:=N) j).length≤W)
+    (hi:(Recount.recountWire (rawRequests rz incidence)).length≤W) (hw':w≤W) (htarget:target≤W):
+    let F:=dyadicClass (restrictRemaining E remaining) target
+    let hH:0<d+2:=by omega
+    let axes:=chosen rz g (R:=R) (N:=N)
+    let ss:=sizes rz (R:=R) (N:=N)
+    let es:=rawRequests rz incidence
+    let P:=classPredicate rz F
+    let cap:=(sourceSites R N b).length
+    let raw:=(sourceSites R N b).map (fun p=>decide (actualCell g p∈F))
+    let marks:=(sourceSites R N b).flatMap (fun p=>List.ofFn (fun m=>decide (actualCell g p∈E m)))
+    let L:=(siteOrder b N).length
+    let M:=L*C
+    let rows:=GridProjectedLoop.sourceRows F g E T hb
+    let G:=GridProjectedLoop.sourceGrid F g T
+    let I:=DenseRowRead.dense (GridRowColumns G)
+    let D:=DenseRowRead.dense (fun z:Fin (R*N)=>let p:Fin R×Fin N:=finProdFinEquiv.symm z; retainedRowMarks E G p.1 p.2)
+    let D':=DenseRowRead.markedDense (GridRowColumns G) (retainedRowMarks E G)
+    let rad:=GridGlobalTranspose.rad R N C
+    let _gridIn:=GridSiteProjectionJoin.owners
+        (GridSiteLoop.owners hH (initialState (GridSiteLoop.radices axes)) ss axes es P [] [] [] [])
+        (GridProjectedLoop.owners (GridProjectedStage.owners N C T L M [] [] [] []) [] [])
+    let gridOut:=GridSiteProjectionJoin.result
+        (GridSiteLoop.owners hH (iterate (initialState (GridSiteLoop.radices axes)) cap) ss axes es P [] [] raw marks)
+        (GridProjectedLoop.owners (GridProjectedStage.owners N C T L M [] [] [] []) I D)
+    let prepPrice:=GridProvision.price ss (fun i=>(axes i).length) axes C T
+    let r:=ClassGridDenseAxes.rad R N z
+    let capC:=capacity (initialState r)
+    let width:=(List.ofFn r).sum
+    let residual:=Bitmap.mask remaining
+    let static:=TrialEvaluate.staticWords w 1 (CellClassify.zeroWeights width) es residual
+    let classIn:=ClassRawQuery.input r w target es residual
+    let a:=GridProvisionJoin.owners (GridProvision.inputOwners ss axes C T (Recount.recountWire es) (LocalDense.table P (List.ofFn ss)))
+    let initial:Cfg d:=⟨some (.classData (.prep (.copy (.read true)))),none,owners classIn.stk a⟩
+    let L0:=5*W+GridFinalProjection.inputP (d+2) W
+    let T0:=rawClassPrepP (d+2) W+classP (d+2) W+GridProvision.provisionP d W+GridFinalProjection.clockP (d+2) W+3
+    ∃ out:Cfg d,∃ t≤T0,Ticks (TM2.step (machine d)) t initial out ∧ Bounded initial.stk L0 ∧
+      out.l=none ∧ out.var=none ∧
+      project (GridProvisionJoin.gridLayout d) (project (provisionLayout d) out.stk)=GridFinalProjection.owners gridOut
+          (GridGlobalTranspose.owners (iterate (initialState (GridGlobalTranspose.odRad rad)) (R*C*N)) rad D [] D' []) :=by
+  intro F hH axes ss es P cap raw marks L M rows G I D D' rad gridIn gridOut prepPrice r capC width residual static classIn a initial L0 T0
+  have hU:∀i,GridSiteLoop.radices axes i≤W:=fun i=>ha i.rev
+  have hV:∀i,rad i≤W:=by intro i;fin_cases i <;> simp [rad,GridGlobalTranspose.rad,hR',hN',hC']
+  have hClass:∀i,r i≤W:=by
+    have he:r=(fun i=>ss i.rev):=class_rad_eq rz
+    rw [he];exact fun i=>hs i.rev
+  have hlr:∀x∈List.ofFn r,x≤W:=by intro x hx;obtain ⟨i,rfl⟩:=List.mem_ofFn.mp hx;exact hClass i
+  have hwidth:width≤(d+2)*W:=by simpa [width] using GridSiteClock.sum_bound (List.ofFn r) W hlr
+  have hcap:capC≤W^(d+2):=by
+    change capacity (initialState r)≤_
+    rw [initial_capacity _ hr]
+    simpa using GridSiteClock.prod_bound (List.ofFn r) W hlr
+  have hreq:es.length≤W:=by simpa [es,rawRequests,Recount.sourceRequests] using hC'
+  have hres:residual.length≤W:=by simpa [residual,Bitmap.mask_length] using hC'
+  have hfit':∀i,∀x∈axes i,x≤W:=fun i x hx=>(chosen_fits rz g i x hx).le.trans (hs i)
+  have hwidthEq:CellAddressRecount.width hH ss=width:=by
+    unfold CellAddressRecount.width
+    rw [CellAddressWriter.totalWidth]
+    simp only [List.drop_zero,Nat.zero_add]
+    change (List.ofFn ss).sum=(List.ofFn r).sum
+    have he:r=(fun j=>ss j.rev):=class_rad_eq rz
+    rw [he,ClassGridDenseAxes.ofFn_rev,List.sum_reverse]
+  have hvalid:∀q∈es,∀c∈q,∀i∈c,i<width:=by rw [←hwidthEq];exact rawRequests_valid rz incidence
+  have hresEq:es.length=residual.length:=by simp [es,residual,rawRequests,Recount.sourceRequests,Bitmap.mask_length]
+  have hbfit:residual.length<2^w:=by simpa [residual,Bitmap.mask_length] using hfit
+  obtain ⟨nc,hnc,s,hclass,hD,_,_,hS,_⟩:=ClassRawQuery.encoded_query r hr W w target hClass hH es residual hvalid hresEq hw hbfit
+  obtain ⟨ng,hng,out0,hgrid,hl0,hv0,hp0⟩:=GridProvisionJoin.encoded_source_provisioned rz g hR hN hC hb E incidence hinc F T W W hU hV
+  let B:GridProvisionJoin.Cfg d:=⟨some (provisionStart d),none,a⟩
+  have hd:B.stk (.prep .dense)=s denseOwner:=by
+    change LocalDense.table P (List.ofFn ss)=s (ClassRawQuery.denseKey (d+2))
+    rw [hD]
+    exact (class_dense_word rz hr E incidence hinc remaining target).symm
+  have hi':B.stk (.prep .incidence)=s incidenceOwner:=by
+    change Recount.recountWire es=s (.static .incidence)
+    rw [hS];rfl
+  obtain ⟨out,h,hl,hv,hp⟩:=joined classIn (.prep (.copy (.read true))) rfl s (some false) nc hclass B rfl rfl hd hi' out0 hl0 hv0 ng hgrid
+  have hp':project (GridProvisionJoin.gridLayout d) (project (provisionLayout d) out.stk)=GridFinalProjection.owners gridOut
+          (GridGlobalTranspose.owners (iterate (initialState (GridGlobalTranspose.odRad rad)) (R*C*N)) rad D [] D' []):=by rw [hp];exact hp0
+  have hc:=class_clock_bound (d+2) W w width target capC es residual hw' hwidth htarget hcap hreq hi hres
+  have hprep:=GridProvision.price_bound ss (fun i=>(axes i).length) axes C T W hs ha hfit' ha hC' hT
+  have hclock:=GridFinalProjection.clock_bound rz g hR hN hC hb E incidence F T W hR' hN' hC' hT hs ha hi
+  have hdata:(LocalDense.table P (List.ofFn ss)).length≤W^(d+2):=by
+    have h:=GridSiteClock.prod_bound (List.ofFn ss) W (by intro x hx;obtain ⟨i,rfl⟩:=List.mem_ofFn.mp hx;exact hs i)
+    simpa [LocalDense.table,LocalDense.keys_length] using h
+  have hclassInput:Bounded classIn.stk (5*W):=
+    bound_mono (ClassRawQuery.input_bound r W w target hClass es residual) (by
+      unfold ClassRawQuery.inputSize
+      have hwire:(Recount.recountWire es).length≤W:=hi
+      omega)
+  have hbound:Bounded initial.stk L0:=input_bound classIn.stk a _ _ hclassInput
+    (GridProvisionJoin.input_bound ss axes C T W (Recount.recountWire es) (LocalDense.table P (List.ofFn ss)) hs ha hfit' hC' hT hi hdata)
+  have hprice:nc+ng+2≤T0:=by
+    have hraw:=rawClassPrep_bound r W w hClass hw'
+    change nc≤ClassRawStatic.price r w+ClassRawQuery.copyPrice r 0+1+ClassDense.clock (d+2) W width capC w target es residual+1 at hnc
+    change GridSiteLoop.runPrice hH ss axes (chosen_pos rz g hR hN hb) es P W 0 cap+raw.length+marks.length+3+
+      GridProjectedLoop.loopPrice rows+I.length+D.length+4+GridGlobalTranspose.runPrice rad W 0 (R*C*N)+D'.length+3≤GridFinalProjection.clockP (d+2) W at hclock
+    change ng≤GridProvision.price ss (fun i=>(axes i).length) axes C T+GridSiteLoop.runPrice hH ss axes (chosen_pos rz g hR hN hb) es P W 0 cap+raw.length+marks.length+3+
+      GridProjectedLoop.loopPrice rows+I.length+D.length+4+GridGlobalTranspose.runPrice rad W 0 (R*C*N)+D'.length+4 at hng
+    change nc+ng+2≤rawClassPrepP (d+2) W+classP (d+2) W+GridProvision.provisionP d W+GridFinalProjection.clockP (d+2) W+3
+    omega
+  exact ⟨out,nc+ng+2,hprice,h,hbound,hl,hv,hp'⟩
+end SharpSparseBases.Algorithm.Binary.GridRawClassProvisionLink
