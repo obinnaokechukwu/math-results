@@ -1,18 +1,18 @@
 module
 
 public import Mathlib.Basic.Real.Basic
-import Mathlib.Analysis.SpecialFunctions.Log.Basic
+public import Mathlib.Analysis.SpecialFunctions.Log.Basic
 
 public section
 namespace TwoTapes.TrailingInput
 
-/-- Base two, with the actual real logarithm. The heavy logarithm
-implementation is private to this source owner. -/
-noncomputable def originalPaperRealBaseTwoLog (t : ℝ) : ℝ :=
+/-- Base two, with the actual real logarithm. The definition is exposed
+for shared statement checking. -/
+@[expose] noncomputable def originalPaperRealBaseTwoLog (t : ℝ) : ℝ :=
   Real.log t / Real.log 2
 
 /-- The exact manuscript rate, not an unshifted asymptotic proxy. -/
-noncomputable def originalPaperRealRoundRate (u : ℝ) : ℝ :=
+@[expose] noncomputable def originalPaperRealRoundRate (u : ℝ) : ℝ :=
   u * originalPaperRealBaseTwoLog (u+2) /
     originalPaperRealBaseTwoLog (originalPaperRealBaseTwoLog (u+4))
 

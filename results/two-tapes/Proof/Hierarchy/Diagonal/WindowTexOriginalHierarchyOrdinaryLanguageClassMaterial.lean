@@ -100,7 +100,7 @@ theorem texHierarchyOrdinaryFirstHaltFromVerdictMaterial (D : TexHierarchyOrdina
   cases eq : D.answer (texHierarchyPrimitiveRunMaterial step i cold).state with
   | none=>rfl
   | some a=>
-    have bad : t≤i:=Nat.find_min' existsHit ⟨a,eq⟩
+    have bad : t ≤ i :=Nat.find_min' existsHit ⟨a,eq⟩
     omega
 
 end TwoTapes.Physical.Preparation
