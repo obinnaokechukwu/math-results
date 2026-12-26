@@ -1,0 +1,117 @@
+version: v0.4
+project:
+  name: Online two-tape simulation of multitape Turing machines in Θ(T log T / log log T) time
+  description: Lean formalization of optimal cumulative deterministic online tape reduction using two
+    physical tapes and linear visited space, matching expected-time randomized lower bounds, and deterministic
+    time hierarchies over all finite tape counts.
+  authors:
+  - Obinna Okechukwu
+  license: Apache-2.0
+  responsible_maintainers:
+  - Obinna Okechukwu
+classification:
+  arxiv:
+  - cs.CC
+  - cs.LO
+  msc2020:
+  - 68Q04
+  - 68Q15
+sources:
+- title: Online two-tape simulation of multitape Turing machines in Θ(T log T / log log T) time
+  authors:
+  - Obinna Okechukwu
+  id: hexagon:2612.04975v1
+  type: paper
+  location: https://hexagonmath.org/2612.04975v1
+  relationship: formalizes
+  license: HEX 1.0
+status:
+  scope: Actual native finite-controller upper bound, physical recursive and arbitrary-source execution,
+    matching finite-alphabet expected-work randomized lower bounds with literal chronological fair coins,
+    and deterministic time hierarchy. Per-report success above one half and whole-transcript positive
+    success are distinguished; noncompletion has infinite work. Valid nonunderflowing binary-store commands
+    suffice for the lower theorem. The auxiliary total-store upper theorem is also native verified for
+    all commands including empty pop and test, using a fixed finite deterministic ordinary two-tape machine
+    from a single common blank and actual first-reply cost. It is exported as a supporting theorem, not
+    an additional Comparator target. The additive aggregate passed 16 named native axiom checks. Native
+    aggregate, statement and Solution were checked separately; all 52 whitespace-normalized proof owners
+    have fresh native checks with all five original compiled facets byte-identical. Clean package build
+    and official Comparator remain pending. No registry registration is claimed.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Classical.choice
+  - Quot.sound
+automation:
+  methods:
+  - method: agent
+    models: []
+    tool_setup: AI-assisted statement formalization and proof development; native Lean checking and independent
+      source-fidelity review.
+  notes: Mathematical proof development and statement formalization were assisted by AI, with independent
+    automated checks. No external human peer review of the formalization is claimed.
+fidelity:
+  divergences: The rate uses the manuscript shifted real logarithms. The physical simulator uses an enlarged
+    constant-size record arena and explicitly paid guide/control scans with the same asymptotic time,
+    two heads, and linear visited-cell bound. A terminal stationary command aligns finite-word indexing
+    with post-move store reports. The fair law is characterized by literal finite-prefix cylinder masses;
+    the proof uses equality to the constructed standard fair law. Separate source checks matched 95 model
+    declarations and eight theorem heads; official Comparator has not yet checked their elaborated dependency
+    graphs.
+review:
+  status: self-assessed
+  reviewers:
+  - Independent automated source-fidelity reviewer
+  notes: Independent automated source-fidelity and guarded native checks were performed. The native Solution
+    has 103 standard-axiom-only named audits, the integrated root has 15, and the independently checked
+    Challenge has exactly eight intentional statement holes. This is not human peer review or official
+    Comparator acceptance. The separately verified auxiliary ordinary common-blank theorem covers total
+    commands; its additive aggregate passed the 16-name native audit, not an official Comparator check.
+alignment:
+  namespace: TwoTapes
+  statements:
+  - source: Theorem 1.1 (online tape reduction), upper
+    lean: TwoTapes.Physical.Preparation.online_two_tape_reduction
+    module: Solution
+    status: proved
+    note: Actual finite deterministic controller with arbitrary input, physical work and linear visited
+      cells.
+  - source: Theorem 1.1 (online tape reduction), lower
+    lean: TwoTapes.TrailingInput.online_randomized_pointwise_lower
+    module: Solution
+    status: proved
+    note: Finite-alphabet pointwise expected lower bound under the literal fair law.
+  - source: Theorem 1.1 (online tape reduction), lower; whole-transcript strengthening
+    lean: TwoTapes.TrailingInput.online_randomized_whole_transcript_lower
+    module: Solution
+    status: proved
+    note: One same chronological fair stream, positive probability of the entire correct transcript.
+  - source: Theorem 8.1 (unrestricted tape count)
+    lean: TwoTapes.Physical.Preparation.unrestricted_tape_time_hierarchy
+    module: Solution
+    status: proved
+    note: Exact eventual unary-mark clock and real-log little-o condition.
+  - source: Section 8 explicit linear-time hierarchy
+    lean: TwoTapes.Physical.Preparation.explicit_real_tape_time_hierarchy
+    module: Solution
+    status: proved
+    note: Existential explicit real-time hierarchy witness from actual ordinary finite controller.
+  - source: Theorem 7.1 (binary stores), Appendix B trailing-input extension
+    lean: TwoTapes.TrailingInput.binary_stores_pointwise_lower
+    module: Solution
+    status: proved
+    note: Valid nonunderflowing binary-store words with chronological trailing observations.
+  - source: Theorem 7.1, whole-transcript trailing-input strengthening
+    lean: TwoTapes.TrailingInput.binary_stores_whole_transcript_lower
+    module: Solution
+    status: proved
+    note: Actual valid complete binary-store word, one common probability law and serial work.
+  - source: Section 7, standard fair-coin probability law
+    lean: TwoTapes.TrailingInput.fairCoinLaw_exists
+    module: Solution
+    status: proved
+    note: Constructed countably additive fair-coin measure with literal finite-prefix cylinder masses.
+acknowledgements: Lean, Mathlib, and the Palomar template.
+repository:
+  role: substantive-development

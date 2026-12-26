@@ -1,0 +1,19 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "TwoTapes.Physical.Preparation.online_two_tape_reduction",
+    "TwoTapes.TrailingInput.online_randomized_pointwise_lower",
+    "TwoTapes.TrailingInput.online_randomized_whole_transcript_lower",
+    "TwoTapes.Physical.Preparation.unrestricted_tape_time_hierarchy",
+    "TwoTapes.Physical.Preparation.explicit_real_tape_time_hierarchy",
+    "TwoTapes.TrailingInput.binary_stores_pointwise_lower",
+    "TwoTapes.TrailingInput.binary_stores_whole_transcript_lower",
+    "TwoTapes.TrailingInput.fairCoinLaw_exists"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

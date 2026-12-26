@@ -1,0 +1,136 @@
+module
+public import WindowTexActualSelectedLateZeroClockFromStageEnlargedCurrentSlotMaterial
+public import WindowTexActualR6LateZeroStageChoiceBranchMountMaterial
+public import WindowTexActualFixedOldQuietPhysicalPrefixMaterial
+import Lean.Elab.Tactic.Omega
+
+/- Current physical slot only: original native body consumes only local slot zero
+relative to the attained Aj, not an artificial new full 2^u allocation. -/
+@[expose] public section
+namespace TwoTapes.Physical.Preparation
+open TwoTapes.Physical.WindowReturnTransfer.CounterFallback
+open TwoTapes.TrailingInput TwoTapes.StagedDecoder
+
+/-- Actual subsequent stationary child staging, no first-direct
+mirror seek. The initial physical B pose is the reached arithmetic
+low from the real next-slot short author. Original 15+11n+1 modes;
+all required readers follow from the actual raw input charts. -/
+theorem texActualSelectedLateZeroMountedQuietEnlargedCurrentSlotMaterial {q Q uu vv kk gg p a b g gamma : Nat}
+    (W:TexActualR6CoreWidthsMaterial)
+    (hp : 0<p) (hN : 0<ConsumedPackedB a) (hw : 0<UnitRulerB (ConsumedPackedB a))
+    (ha : 0<ConsumedPackedA (UnitRulerB (ConsumedPackedB a)))
+    (hA : 0<ConsumedPackedA (ConsumedPackedA (UnitRulerB (ConsumedPackedB a))))
+    (h0 : 0<2*b) (hc : 0<TexFixedArithBase b)
+    (hb : 0<ConsumedPackedB (TexFixedArithBase b)) (hB : 0<TexFixedArithRaw b)
+    (hd : 0<2*(p*(UnitRulerB (TexFixedArithRaw b))))
+    (hh : 0<UnitRulerB (2*(p*(UnitRulerB (TexFixedArithRaw b)))))
+    (hr : 0<TexChildHeaderAlphabet (2*(p*(UnitRulerB (TexFixedArithRaw b)))))
+    (hg : 0<g) (kp : 0<W.lanes)
+    (E : Fin p≃TexOriginalLogicalRecord W.lanes gamma)
+    (c : Configuration 2 (2*TexSelectedAllocatorFullA p a)
+      (TexEpochRecordGuideSize g*TexFixedArithFullB p b))
+    (entry : c.state=0)
+    (Aj Bp Bc ALo B0 : Int) (m s L K u : Nat)
+    (mp : 0<m) (sp : 0<s) (up:0<u) (room : 8≤K)
+    (atA : c.headA=Aj) (atB : c.headB=ALo)
+    (layout : Bc=Bp+Int.ofNat s+Int.ofNat (4*L+1+(W.blocks+2)*m))
+    (arithEnd : ALo+Int.ofNat (u-1)=Bc-2)
+    (arithChart : let gr:=texEpochRecordGuidePos hg
+      let G:=texActualOuterGuideSlotCounterLens gr (texFixedAllocatorLensWithAncestors h0 hc hb hp hB hd hr)
+      ∀ i<u,G.hi (c.tapeB (ALo+Int.ofNat i))=decide (i+1=u))
+    (arithHigh : rulerHighBit (unitRulerBits (texFixedArithBRead hc hb hp hB hd hr
+      (stationarySlotOld (texEpochRecordGuidePos hg) (c.tapeB (Bc-2)))))=true)
+    (shortHigh : B0+Int.ofNat (m-1)=Bc-2)
+    (shortBChart : ∀ i<m,let w:=stationarySlotOld (texEpochRecordGuidePos hg) (c.tapeB (B0+Int.ofNat i))
+      rulerLowBit (unitRulerBits (texFixedSecondBRead hb hp hB hd hr w))=decide (i=0) ∧
+      rulerHighBit (unitRulerBits (texFixedSecondBRead hb hp hB hd hr w))=decide (i+1=m))
+    (center : Fin W.lanes→Nat) (left : ∀ j,2*m≤center j) (right : ∀ j,center j+2*m≤4*L)
+    (guide : ∀ z,Bp≤z → z≤Bc-1 →
+      texRefinedActualFullBpRead hg h0 hc hb hp hB hd hr (c.tapeB z)=
+        if z=Bp ∨ z=Bc-1 then 1 else 0)
+    (bSpan : Bp≤Bc-2)
+    (header : ∀ i<s,(texChildHeaderPackedWriter hd).last (unitRulerOld hr
+      (stationarySlotOld (texEpochRecordGuidePos hg) (c.tapeB (Bp+Int.ofNat i))))=decide (i+1=s))
+    (shortAChart : ∀ i<m,let w:=stationarySlotOld (by decide : 0<2) (c.tapeA (Aj+Int.ofNat i))
+      rulerLowBit (unitRulerBits (texFixedSecondARead ha hA hp w))=decide (i=0) ∧
+      rulerHighBit (unitRulerBits (texFixedSecondARead ha hA hp w))=decide (i+1=m))
+    (tileChart : ∀ t<K*m,
+      let w:=stationarySlotOld (by decide : 0<2) (c.tapeA (Aj+Int.ofNat t))
+      let nav:=texSelectedAllocatorNavRead hN hw ha hA hp w
+      rulerLowBit (unitRulerBits nav)=decide (t=0))
+    (marked : ∀ j i,i≤4*L → (texSharedWindowLaneWord hp hd hh hr E
+      (stationarySlotOld (texEpochRecordGuidePos hg)
+        (c.tapeB ((Bp+Int.ofNat s)+Int.ofNat i))) j).2=decide (i=center j))
+    (hm:m=1)
+    (ownsA ownsB writeA : Int→Prop)
+    (slot : ∀ i≤4*m,ownsA (Aj+Int.ofNat i) ∧ writeA (Aj+Int.ofNat i))
+    (arithLease : ∀ i<u,ownsB (ALo+Int.ofNat i))
+    (shortLease : ∀ i<m,ownsB (B0+Int.ofNat i))
+    (homeLease : ∀ z,Bp≤z → z≤Bc-2 → ownsB z)
+    (readLease : ∀ i≤s,ownsB (Bp+Int.ofNat i))
+    (bLease : ∀ i≤s+4*L,ownsB (Bp+Int.ofNat i))
+    (permitCode writeRecord writeHeader:Int→Prop)
+    (rightLease:∀ z,Bp+Int.ofNat s≤z → z≤Bc-1 → ownsB z)
+    (code:permitCode (Bc-1))
+    (recordB:∀ i≤4,ownsB (Bc+Int.ofNat i) ∧ writeRecord (Bc+Int.ofNat i))
+    (zeroGrant:writeHeader Bc)
+    (rest:Fin (texActualR6CoreExtraMaterial W)→Fin (2*TexSelectedAllocatorFullA p a)→Fin (TexEpochRecordGuideSize g*TexFixedArithFullB p b)→Instruction (q+texActualR6CoreExtraMaterial W) (2*TexSelectedAllocatorFullA p a) (TexEpochRecordGuideSize g*TexFixedArithFullB p b))
+    (lift:Fin (q+texActualR6CoreExtraMaterial W)→Fin Q) (S:Table Q (2*TexSelectedAllocatorFullA p a) (TexEpochRecordGuideSize g*TexFixedArithFullB p b)) (zero returned:Fin Q)
+    (nonzero:∀ loc:Fin (texActualR6CoreRangeWidthMaterial W 2),lift (texActualR6CoreModeMaterial q W 2 loc)≠zero)
+    (covered:let C:=texActualR6SelectedLateRangeTwoConcreteBanksMaterial W hp hN hw ha hA h0 hc hb hB hd hh hr hg kp E
+      ∀ (loc:Fin (texActualR6CoreRangeWidthMaterial W 2)) x y,
+      let cm:=texActualR6CoreModeMaterial q W 2 loc
+      let zz:=texActualR6RangeExtraIndexMaterial W 2 loc
+      let row:=texActualR6LateRangeTwoDirectMaterial W C rest zz x y
+      S (lift cm) x y=⟨lift row.state,row.writeA,row.writeB,row.moveA,row.moveB⟩)
+    (launch:Fin uu) (workHigh:Fin (2*TexSelectedAllocatorFullA p a)→Bool)
+    (unit:OriginalPaperPreWorkProgram 2 kk (TexUnitMountedControl uu vv kk gg) (TexTwoTapeOriginalWord (2*TexSelectedAllocatorFullA p a) (TexEpochRecordGuideSize g*TexFixedArithFullB p b)) (Fin gg))
+    (fixed:Fin vv) (source:CommandSchedule (OriginalPaperParallelAction kk (Fin gg))) (coins:CoinTable)
+    (ordinal coin cursor:Nat) (latch:Option (LatchedInput (OriginalPaperParallelAction kk (Fin gg)))) :
+    let _view:=texOriginalDirectActualAFieldOrder
+      (h:=TexChildHeaderAlphabet (ConsumedPackedA (ConsumedPackedA (UnitRulerB (ConsumedPackedB a))))) hp
+    let C:=texActualR6SelectedLateRangeTwoConcreteBanksMaterial W hp hN hw ha hA h0 hc hb hB hd hh hr hg kp E
+    let stageSeed:=phaseSpliceOldCfg (11*W.lanes+1) (phaseSpliceOldCfg 5 (phaseSpliceOldCfg 8 c))
+    let R:=run C.stages stageSeed
+    let cut:=(u+(4*m+2))+((4*m+1)+((Bc-2-Bp).toNat+1+s))
+    let n:=4*m+1
+    let bill:=fun j : Fin W.lanes=>center j+1+4*m+n+n+(s+center j+2*m+1+s)
+    let total:=(List.ofFn bill).sum
+    let out:=R (cut+total)
+    let _exit:Fin (texActualR6LateStageCountMaterial W):=phaseSpliceNewMode 15 (Fin.last (11*W.lanes))
+    let _gr:=texEpochRecordGuidePos hg
+    let _pickHigh:=fun w=>rulerHighBit (unitRulerBits (texFixedSecondARead ha hA hp
+      (stationarySlotOld (by decide : 0<2) w)))
+    let seed:=phaseSpliceView (0:Fin 2) out
+    let branchSeed:=phaseSpliceView (0:Fin 10) out
+    let branchPaid:=((Bc-1)-seed.headB).toNat+1+1+11
+    let z:=run C.zero branchSeed branchPaid
+    let stageOut:=fun i=>lift (texActualR6MovingRangeSubRetagMaterial q W 2 0 (texActualR6LateStageRoomMaterial W)
+      (texActualR6LateStageExitMaterial q W) i)
+    let branchOut:=fun i=>lift (texActualR6MovingRangeSubRetagMaterial q W 2 (texActualR6LateStageCountMaterial W+3+32)
+      (texActualR6LateZeroRoomMaterial W) (texActualR6LateZeroExitMaterial q W) i)
+    let initial:=texActualMovingRetagCfgMaterial stageOut stageSeed
+    let paid:=cut+total+1+branchPaid
+    let finish:=run S initial paid
+    let P:=texUnitSplitOriginalProgram S zero returned launch workHigh unit
+    let wrap (x:Configuration Q (2*TexSelectedAllocatorFullA p a) (TexEpochRecordGuideSize g*TexFixedArithFullB p b)):=texActualNonrootPhysicalWrap (u:=uu) x fixed ordinal coin cursor latch
+    let Work:=texUnitOriginalRunWork (originalPaperPreDriver P) source coins
+    (∀ t≤paid,Work t (wrap initial)=some (wrap (run S initial t),texTwoTapeOriginalQuietReports (run S initial) cursor ordinal 0 t)) ∧
+    finish=texActualMovingRetagCfgMaterial branchOut z ∧
+    (∀ t≤paid,ownsA (run S initial t).headA ∧ ownsB (run S initial t).headB) ∧
+    finish.state=lift (texActualR6ZeroModeMaterial q W) := by
+  intro view C stageSeed R cut n bill total out exit gr pickHigh seed branchSeed branchPaid z
+    stageOut branchOut initial paid finish P wrap Work
+  obtain ⟨stageEarly,stageHit,stageVisits,chart,branchEarly,branchHit,branchVisits⟩ :=
+    texActualSelectedLateZeroClockFromStageEnlargedCurrentSlotMaterial W hp hN hw ha hA h0 hc hb hB hd hh hr hg kp E c entry
+      Aj Bp Bc ALo B0 m s L K u mp sp up room atA atB layout arithEnd arithChart arithHigh shortHigh shortBChart center left right
+      guide bSpan header shortAChart tileChart marked hm ownsA ownsB writeA slot arithLease shortLease homeLease readLease bLease
+      permitCode writeRecord writeHeader rightLease code recordB zeroGrant
+  obtain ⟨replay,quiet,visits,mode⟩ :=
+    texActualR6LateZeroStageChoiceBranchMountMaterial W C pickHigh rfl rest lift S zero nonzero covered stageSeed
+      (cut+total) branchPaid 0 rfl stageEarly stageHit ownsA ownsB stageVisits chart branchEarly branchHit branchVisits
+  have actual:=texActualFixedOldQuietPhysicalPrefixMaterial S zero returned launch workHigh unit fixed initial
+    source coins ordinal coin cursor paid latch quiet
+  exact ⟨actual,replay,visits,mode⟩
+
+end TwoTapes.Physical.Preparation

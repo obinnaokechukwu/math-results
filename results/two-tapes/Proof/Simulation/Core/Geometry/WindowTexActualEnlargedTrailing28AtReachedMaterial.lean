@@ -1,0 +1,100 @@
+module
+public import WindowTexActualEnlargedTrailing28GrantsMaterial
+public import WindowTexActualSelectedTrailingAndInitialWindowGuideCustodyMaterial
+public import WindowTexActualDetectorSelectedShortObserverFactors
+public import WindowTexActualSelectedInitialWindowStageMaterial
+import Lean.Elab.Tactic.Omega
+
+@[expose] public section
+namespace TwoTapes.Physical.Preparation
+open TwoTapes.Physical.WindowReturnTransfer.CounterFallback
+
+/-- Actual selected trailing28 from reached clear6 A1,Dp.
+Inherited first short, inclusive cap and genuine origin read
+through actual protected A fields; physical clear of the selected
+guide and real D-high chart are independent. True signed source
+geometry chooses its actual trailing/leading coordinates, not
+an elective future configuration. The strengthened old measured
+run retains actual guide and whole B exterior. -/
+theorem texActualEnlargedTrailing28AtReachedMaterial {p a b k g r : Nat}
+    (h0 : 0<a) (hN : 0<ConsumedPackedB a) (hw : 0<UnitRulerB (ConsumedPackedB a))
+    (ha : 0<ConsumedPackedA (UnitRulerB (ConsumedPackedB a))) (hA : 0<TexActualDetectorDeepRawA a)
+    (hp : 0<p) (hd : 0<2*(p*(UnitRulerB b))) (hh : 0<UnitRulerB (2*(p*(UnitRulerB b))))
+    (hr : 0<TexChildHeaderAlphabet (2*(p*(UnitRulerB b))))
+    (E : Fin p≃TexOriginalLogicalRecord k g) (lane : Fin k)
+    (D : (Fin (k+1)→Bool)≃Fin r) (hg : 0<r) (reverse : Bool)
+    (c : Configuration 2 (TexActualSuccessShiftA p a) (TexEpochRecordGuideSize r*TexOriginalSharedFrameB p b)) (entry : c.state=0)
+    (A1 Dp : Int) (K N m L q used : Nat) (Kroom : 8≤K) (mp : 0<m)
+    (layout : L=(N+2)*m) (lower : 2*L≤q+m) (upper : q≤2*L+m) (fit : used≤m)
+    (atA : c.headA=A1) (atB : c.headB=Dp)
+    (markChart : ∀ i≤q,texActualSelectedIncomingReturnedMarkMaterial hp hd hh hr hg E lane
+      (c.tapeB (Dp+Int.ofNat i))=decide (i=q))
+    (clearChart : ∀ i≤4*L,texEpochLaneGuideRead D hg (c.tapeB (Dp+Int.ofNat i)) lane.castSucc=false)
+    (rightChart : ∀ i≤4*L,texEpochLaneGuideRead D hg (c.tapeB (Dp+Int.ofNat i)) (Fin.last k)=decide (i=4*L))
+    (prior : Int→Fin (TexActualSuccessShiftA p a))
+    (held : ∀ z,texEpochIncomingSlotProtected (h:=TexActualDetectorDeepRawA a) hp (c.tapeA z)=
+      texEpochIncomingSlotProtected hp (prior z))
+    (short : ∀ i<m,let w:=texActualDetectorFixedShortRead hp ha hA (prior (A1+Int.ofNat i))
+      rulerLowBit w=decide (i=0) ∧ rulerHighBit w=decide (i+1=m))
+    (cap : ∀ i≤6*m,texEpochSlotOneWindowCap (prior (A1+Int.ofNat i))=decide (i=6*m))
+    (origin : ∀ i≤6*m,texActualSelectedInitialSlotOriginMaterial h0 hN hw ha hA hp (prior (A1+Int.ofNat i))=decide (i=0))
+    (ownsA ownsB writesA writesB : Int→Prop)
+    (parentA : ∀ i<K*L,ownsA (A1+Int.ofNat i) ∧ writesA (A1+Int.ofNat i))
+    (parentB : ∀ z,Dp≤z→z≤Dp+Int.ofNat (4*L+1)+Int.ofNat (6*m) → ownsB z∧writesB z) :
+    let trailing:=signedRulerAddress (c.headB+Int.ofNat q) (texWindowTemplateBMotion (!reverse)) (3*m)
+    let W:=c.headB+Int.ofNat (4*L+1)
+    ∃ j≤4*L,texWindowTemplateBAddress reverse trailing (6*m)=c.headB+Int.ofNat j ∧
+    let T:=texActualSelectedTrailingAndInitialWindowTableMaterial h0 hN hw ha hA hp hd hh hr E lane D hg reverse
+    let seed:=phaseSpliceOldCfg 12 (phaseSpliceOldCfg 2 (phaseSpliceOldCfg 12 c))
+    let paid:=(q+1)+6*m+1+(4*(6*m+1)+(4*L-j+2))
+    let y:=run T seed paid
+    TexEpochMeasuredBankCut T seed paid 27 ownsA ownsB ∧ paid≤26*L ∧
+    y.headA=c.headA ∧ y.headB=W+Int.ofNat (6*m) ∧
+    (∀ i≤4*L,texEpochLaneGuideRead D hg (y.tapeB (c.headB+Int.ofNat i)) lane.castSucc=
+      decide (c.headB+Int.ofNat i=trailing)) ∧
+    (∀ i≤6*m,texSharedWindowLaneWord hp hd hh hr E
+      (stationarySlotOld (texEpochRecordGuidePos hg) (y.tapeB (W+Int.ofNat i))) lane=
+      texSharedWindowLaneWord hp hd hh hr E
+      (stationarySlotOld (texEpochRecordGuidePos hg) (c.tapeB (texWindowTemplateBAddress reverse trailing i))) lane) ∧
+    (∀ l≠lane,∀ z,texSharedWindowLaneWord hp hd hh hr E (stationarySlotOld (texEpochRecordGuidePos hg) (y.tapeB z)) l=
+      texSharedWindowLaneWord hp hd hh hr E (stationarySlotOld (texEpochRecordGuidePos hg) (c.tapeB z)) l) ∧
+    (∀ i≤4*L,stationarySlotOld (texEpochRecordGuidePos hg) (y.tapeB (c.headB+Int.ofNat i))=
+      stationarySlotOld (texEpochRecordGuidePos hg) (c.tapeB (c.headB+Int.ofNat i))) ∧
+    (∀ z,texEpochIncomingSlotProtected hp (y.tapeA z)=texEpochIncomingSlotProtected hp (c.tapeA z)) ∧
+    (∀ z,texEpochRecordLeftRead hg (y.tapeB z)=texEpochRecordLeftRead hg (c.tapeB z) ∧
+      ∀ l : Fin (k+1),l≠lane.castSucc → texEpochLaneGuideRead D hg (y.tapeB z) l=
+        texEpochLaneGuideRead D hg (c.tapeB z) l) ∧
+    (∀ z,z≠trailing → (∀ i≤6*m,z≠W+Int.ofNat i) → y.tapeB z=c.tapeB z) := by
+  intro trailing W
+  obtain ⟨trailingInside,⟨j,jCap,jPose,clock⟩,aLease,qLease,stroke,source,station,trailWrite,window⟩:=
+    texActualEnlargedTrailing28GrantsMaterial A1 Dp K N m L q used Kroom mp layout lower upper fit reverse
+      ownsA ownsB writesA writesB parentA parentB
+  have trueShort (i : Nat) (h : i<m) : let w:=texActualDetectorFixedShortRead hp ha hA (c.tapeA (c.headA+Int.ofNat i))
+      rulerLowBit w=decide (i=0) ∧ rulerHighBit w=decide (i+1=m) := by
+    dsimp only
+    rw [atA,texActualDetectorFixedShortReadFactors hp ha hA _ _ (held _)]
+    exact short i h
+  have trueCap (i : Nat) (h : i≤6*m) : texEpochSlotOneWindowCap (c.tapeA (c.headA+Int.ofNat i))=decide (i=6*m) := by
+    rw [atA]
+    exact (texEpochIncomingWindowCapFactors hp _ _ (held _)).trans (cap i h)
+  have trueOrigin (i : Nat) (h : i≤6*m) :
+      texActualSelectedInitialSlotOriginMaterial h0 hN hw ha hA hp (c.tapeA (c.headA+Int.ofNat i))=decide (i=0) := by
+    rw [atA]
+    exact (texActualSelectedInitialSlotOriginFactorsMaterial h0 hN hw ha hA hp _ _ (held _)).trans (origin i h)
+  have inside : ∃ i≤4*L,trailing=c.headB+Int.ofNat i := by unfold trailing; rw [atB]; exact trailingInside
+  have leading : texWindowTemplateBAddress reverse trailing (6*m)=c.headB+Int.ofNat j := by unfold trailing; rw [atB]; exact jPose
+  obtain ⟨cut,rest⟩:=texActualSelectedTrailingAndInitialWindowGuideCustodyMaterial h0 hN hw ha hA hp hd hh hr E lane D hg reverse
+    c L m q j mp entry jCap (fun i h=>by rw [atB]; exact markChart i h)
+    (fun i h=>by rw [atB]; exact clearChart i h) trueShort trueCap trueOrigin
+    (fun i h=>by rw [atB]; exact rightChart i h) inside leading
+    ownsA ownsB writesA writesB
+    (fun i h=>by rw [atA]; exact aLease i h)
+    (fun i h=>by rw [atB]; exact qLease i h)
+    (fun i h=>by rw [atB]; exact stroke i h)
+    (fun i h=>by rw [atB]; exact source i h)
+    (fun i h=>by rw [atB]; exact station i h)
+    (by rw [atB]; exact trailWrite)
+    (fun i h=>by rw [atB]; exact window i h)
+  exact ⟨j,jCap,leading,cut,clock,rest⟩
+
+end TwoTapes.Physical.Preparation
