@@ -10,7 +10,9 @@ The double-critical graph conjecture of Erdős and Lovász (1966) asserts that e
 
 This is the verified subset of the paper: **16 of 17 numbered results**, including the main counterexample (Theorem 1.1) and prescribed-loss universality theorem (Theorem 1.2), and numbered results 1.3, 2.1, 2.2, 2.3, 3.1, 4.1, 5.1, 5.2, 8.1, 8.2, 8.3, 9.1, 9.2 and 9.3. **Remark 9.4, the exhaustive census, is not formally verified and is not part of this release.** No claim of full-paper verification is made.
 
-The public source contains exactly the 216 owners in the verified dependency closure, the isolated import-only entry point `DoubleCriticalVerifiedV1.lean`, and the named audit `DoubleCriticalVerifiedV1Audit.lean`.
+The verified source subset contains exactly the 216 owners in the verified dependency closure, the isolated import-only entry point `DoubleCriticalVerifiedV1.lean`, and the named audit `DoubleCriticalVerifiedV1Audit.lean`.
+
+The separate [`DoubleCritical/Erdos628.lean`](DoubleCritical/Erdos628.lean) file is an independently prepared source-only candidate for the explicit Erdős Problem 628 negation. It has not been kernel-elaborated or axiom-audited and is not imported by the verified entry point or included in the verified tally.
 
 Headline declarations: `DoubleCritical.explicit96_main_counterexample` and `DoubleCritical.SpecialForms.double_critical_universality`.
 
