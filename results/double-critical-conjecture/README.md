@@ -2,11 +2,9 @@
 
 ## Abstract
 
-The double-critical graph conjecture of Erdős and Lovász (1966) asserts that every connected double-critical graph is complete. We construct noncomplete double-critical graphs for every sufficiently large chromatic number, disproving the conjecture. More precisely, the construction applies for every $k\ge 10\cdot 2^{100}\cdot 3^{95}+1$ and yields a connected $k$-chromatic graph in which deleting the ends of any edge saves two colors. This also rules out the $(2,k-1)$ case of the Tihany conjecture. Mozhan and Stiebitz settled the five-color case affirmatively. Our conclusion conflicts with the general affirmative assertion of Dharmarajan and Ramachandran, even for graphs with a universal vertex. The construction gives a universality theorem. Given a finite graph $H$, choose a family of its cliques closed under subsets and containing all singletons. We embed $H$ as an induced subgraph of a double-critical graph so that deleting any set $X$ of its vertices saves the smaller of $\chi(H[X])$ and one plus the largest size of a chosen clique in $X$. First we realize the clique sizes as losses on the marked vertices. Adding one stable set then raises each of these losses by one whenever the chromatic upper bound permits it.
+The double-critical graph conjecture of Erdős and Lovász (1966) asserts that every connected double-critical graph is complete. We construct noncomplete double-critical graphs for every sufficiently large chromatic number, disproving the conjecture. More precisely, the construction applies for every $k\ge 10\cdot 2^{100}\cdot 3^{95}+1$ and yields a connected $k$-chromatic graph in which deleting the ends of any edge saves two colors. This also disproves the Erdős–Lovász Tihany conjecture (Erdős Problem 628), already in the $(2,k-1)$ case. Mozhan and Stiebitz settled the five-color case affirmatively. Our conclusion conflicts with the general affirmative assertion of Dharmarajan and Ramachandran, even for graphs with a universal vertex. The construction gives a universality theorem. Both main theorems have been formally verified in Lean. Given a finite graph $H$, choose a family of its cliques closed under subsets and containing all singletons. We embed $H$ as an induced subgraph of a double-critical graph so that deleting any set $X$ of its vertices saves the smaller of $\chi(H[X])$ and one plus the largest size of a chosen clique in $X$. First we realize the clique sizes as losses on the marked vertices. Adding one stable set then raises each of these losses by one whenever the chromatic upper bound permits it.
 
-**Lean:** [Code](./)
-
-No public manuscript link is verified for this version.
+**Lean:** [Code](./) · **Paper:** [Hexagon](https://hexagonmath.org/2612.10134v1)
 
 ## Verification scope
 
