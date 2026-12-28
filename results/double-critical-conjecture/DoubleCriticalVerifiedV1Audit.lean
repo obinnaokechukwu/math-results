@@ -1,0 +1,35 @@
+module
+
+import DoubleCriticalVerifiedV1
+
+#print axioms DoubleCritical.explicit96_main_counterexample
+#print axioms DoubleCritical.ExplicitConstants.exact_k_star
+#print axioms DoubleCritical.SpecialForms.double_critical_universality
+#print axioms DoubleCritical.doubleCritical_cone_iff
+#print axioms DoubleCritical.cone_complete_iff
+#print axioms DoubleCritical.exists_blocked_of_extra_color
+#print axioms DoubleCritical.exists_optimal_blocking_only
+#print axioms DoubleCritical.Cube.simultaneous_extension_theorem
+#print axioms DoubleCritical.BitProperty
+#print axioms DoubleCritical.bitProperty_extension
+#print axioms DoubleCritical.bit_property_vertex_critical_join_extension
+#print axioms DoubleCritical.PrivateCover.lemma31_narrow
+#print axioms DoubleCritical.ProductIsolation.proposition41_exact_slots
+#print axioms DoubleCritical.SpecialForms.lemma51_marked_realization
+#print axioms DoubleCritical.SpecialForms.lemma51_unmarked_realization96
+#print axioms DoubleCritical.PhaseData.lemma52_requestConditions
+#print axioms DoubleCritical.PhaseData.lemma52_cardinal_bounds
+#print axioms DoubleCritical.PhaseData.vertexCritical_of_phase_conditions
+#print axioms DoubleCritical.PhaseData.bitProperty_of_phase_conditions
+#print axioms DoubleCritical.PhaseData.lemma52_contextual
+#print axioms DoubleCritical.lemma81_loss_join_split
+#print axioms DoubleCritical.SpecialForms.explicit96_constructed_split_interval
+#print axioms DoubleCritical.theorem83_optimal_class_split
+#print axioms DoubleCritical.FixedPointRequests.theorem91_fixedpoint_extension_maxima
+#print axioms DoubleCritical.proposition92_every_graph
+#print axioms DoubleCritical.proposition92_request_characterization
+#print axioms DoubleCritical.lemma93_extension_arrows
+#print axioms DoubleCritical.lemma93_request_neighborhoods
+#print axioms DoubleCritical.strongly_connected_arrows_exclude_requests
+#print axioms DoubleCritical.example93_cycle_power
+#print axioms DoubleCritical.requestCycle_excludes_extensions

@@ -1,0 +1,24 @@
+module
+
+public import DoubleCritical.Explicit96MainCounterexample
+public import DoubleCritical.UniversalityTheorem
+public import DoubleCritical.Criticality
+public import DoubleCritical.Extension
+public import DoubleCritical.SimultaneousExtensionTheorem
+public import DoubleCritical.BitProperty
+public import DoubleCritical.BitPropertyJoinExact
+public import DoubleCritical.PrivateCover.NarrowLemma31
+public import DoubleCritical.ExactProposition41
+public import DoubleCritical.Lemma51FullRealization
+public import DoubleCritical.Lemma52
+public import DoubleCritical.PhaseBitProperty
+public import DoubleCritical.Lemma52Contextual
+public import DoubleCritical.TihanyLossSplit
+public import DoubleCritical.Explicit96SplitInterval
+public import DoubleCritical.OptimalClassSplit
+public import DoubleCritical.FixedPointExtensionMaximum
+public import DoubleCritical.RequestFamilyCharacterization
+public import DoubleCritical.RequestArrowObstruction
+public import DoubleCritical.RequestArrowCriterion
+public import DoubleCritical.RequestCyclePower
+public import DoubleCritical.AppendixAConstants
