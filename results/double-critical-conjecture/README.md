@@ -1,20 +1,20 @@
 # Universality of double-critical graphs: a disproof of the Erdős–Lovász Tihany conjecture
 
-## Abstract of the predecessor manuscript (V1)
+## Abstract
 
-The double-critical graph conjecture of Erdős and Lovász (1966) asserts that every connected double-critical graph is complete. We construct noncomplete double-critical graphs for every sufficiently large chromatic number, disproving the conjecture. More precisely, the construction applies for every $k\ge 10\cdot 2^{100}\cdot 3^{95}+1$ and yields a connected $k$-chromatic graph in which deleting the ends of any edge saves two colors. This also disproves the Erdős–Lovász Tihany conjecture (Erdős Problem 628), already in the $(2,k-1)$ case. Mozhan and Stiebitz settled the five-color case affirmatively. Our conclusion conflicts with the general affirmative assertion of Dharmarajan and Ramachandran, even for graphs with a universal vertex. The construction gives a universality theorem. Both main theorems have been formally verified in Lean. Given a finite graph $H$, choose a family of its cliques closed under subsets and containing all singletons. We embed $H$ as an induced subgraph of a double-critical graph so that deleting any set $X$ of its vertices saves the smaller of $\chi(H[X])$ and one plus the largest size of a chosen clique in $X$. First we realize the clique sizes as losses on the marked vertices. Adding one stable set then raises each of these losses by one whenever the chromatic upper bound permits it.
+The double-critical graph conjecture of Erdős and Lovász asserts that every connected double-critical graph is complete. We construct noncomplete double-critical graphs for every sufficiently large chromatic number, disproving the conjecture. For every $k\ge 10\cdot2^{100}\cdot3^{95}+1$, our examples are connected $k$-chromatic graphs in which deleting the ends of any edge saves two colors. This disproves the Erdős–Lovász Tihany conjecture (Erdős Problem 628), already in the $(2,k-1)$ case. Our conclusion conflicts with the affirmative assertion of Dharmarajan and Ramachandran. Both main theorem statements were formally verified in Lean using the revised construction. The counterexamples arise from a universality theorem. Given a finite graph $H$, choose a family of cliques closed under subsets and containing every singleton. We embed $H$ as an induced subgraph of a double-critical graph so that deleting any set $X$ of its vertices saves the smaller of $\chi(H[X])$ and one plus the largest size of a chosen clique in $X$. The proof separates the two terms. A family of partitions realizes the chosen clique sizes as chromatic losses. One additional stable set then increases every loss by one wherever the chromatic bound allows it. The same operation makes all edges double-critical, including the edges it creates.
 
-**Lean:** [Code](./) · **Paper:** [Hexagon V1](https://hexagonmath.org/2612.10134v1)
+**Lean:** [Code](./) · **Paper:** [Hexagon V2](https://hexagonmath.org/2612.10134v2), [V1 (predecessor)](https://hexagonmath.org/2612.10134v1)
 
 ## Revised V2 verification
 
 **Revised title:** Universality of double-critical graphs: a disproof of the Erdős–Lovász Tihany conjecture.
 
-All theorem, lemma, proposition, and corollary statements in the revised manuscript have been verified in Lean, including both main theorems and the explicit split characterization. The revised manuscript release is pending; the public Hexagon V1 above is the predecessor.
+All theorem, lemma, proposition, and corollary statements in the revised manuscript have been verified in Lean, including both main theorems and the explicit split characterization. The revised manuscript is published as [Hexagon 2612.10134v2](https://hexagonmath.org/2612.10134v2); V1 is the published predecessor.
 
 The revised theorem constructs connected noncomplete double-critical graphs for every chromatic number $k$ at least $10\cdot 2^{100}\cdot 3^{95}+1<2^{254}$, including the stated universal-vertex conclusions at the threshold and one above it. The marked universality theorem proves the prescribed chromatic losses simultaneously for every subset of the induced marked graph, with the stated degree and clique-minor conditions. The same revised construction gives the explicit interior Tihany split conclusion.
 
-**Lean:** [V2 entry point](DoubleCriticalV2.lean), [V2 proof modules](DoubleCriticalV2/) · **Paper:** [Hexagon V1 (predecessor)](https://hexagonmath.org/2612.10134v1)
+**Lean:** [V2 entry point](DoubleCriticalV2.lean), [V2 proof modules](DoubleCriticalV2/) · **Paper:** [Hexagon V2](https://hexagonmath.org/2612.10134v2), [V1 (predecessor)](https://hexagonmath.org/2612.10134v1)
 
 ### Revised local verification
 
