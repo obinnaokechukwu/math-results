@@ -1,6 +1,6 @@
 name = "doubleCriticalUniversality"
 version = "0.1.0"
-defaultTargets = ["DoubleCriticalVerifiedV1"]
+defaultTargets = ["DoubleCriticalV2"]
 moreLeanArgs = ["-DwarningAsError=true", "-DElab.async=false", "-Dcompiler.postponeCompile=false", "-j1", "-s4096", "-M3000"]
 
 [[require]]
@@ -235,3 +235,6 @@ name = "DoubleCriticalVerifiedV1"
 
 [[lean_lib]]
 name = "DoubleCriticalVerifiedV1Audit"
+
+[[lean_lib]]
+name = "DoubleCriticalV2"
