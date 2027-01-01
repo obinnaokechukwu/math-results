@@ -1,0 +1,53 @@
+version: "v0.4"
+project:
+  name: "Universality of double-critical graphs: a disproof of the Erdős–Lovász Tihany conjecture"
+  description: >-
+    Lean verification of the explicit threshold for connected noncomplete
+    double-critical graphs, the prescribed marked chromatic-loss universality
+    theorem, and the exact interior Tihany split characterization.
+  authors: ["Obinna Okechukwu"]
+  license: "Apache-2.0"
+  responsible_maintainers: ["Obinna Okechukwu"]
+classification:
+  arxiv: ["math.CO"]
+  msc2020: ["05C15", "05C83"]
+sources:
+  - title: "Universality of double-critical graphs: a disproof of the Erdős–Lovász conjecture"
+    authors: ["Obinna Okechukwu"]
+    type: "preprint"
+    location: "https://hexagonmath.org/2612.10134v1"
+    relationship: "background"
+status:
+  scope: >-
+    The verified revised theorem, lemma, proposition, and corollary statements
+    remain in the original source library. The four exact headline declarations
+    listed in comparator.json are separately verified Lean Solution wrappers.
+    Challenge and Solution printed types match exactly, with explicit arguments
+    and universes; all four Solution named audits report only standard axioms.
+    The independent Challenge contains four expected proof placeholders with
+    actual proved Solution counterparts. Official Comparator and Registry
+    verification have not run.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+automation:
+  methods:
+    - method: "agent"
+      models: []
+      tool_setup: "AI-assisted formalization, proof development, native Lean verification and independent statement-fidelity review."
+fidelity:
+  divergences: >-
+    The public statement interface copies the exact graph and chromatic-loss
+    definitions, with the clique minor expressed by equivalent finite branch
+    sets. The Solution constructs these sets from the verified original branch
+    model and uses the original cone certificate and chromatic-number lemmas to
+    prove the identical split characterization for its separately defined
+    recursive cone. No additional mathematical assumptions are introduced.
+review:
+  status: "agent-reviewed"
+  reviewers: ["Independent automated source-fidelity reviewer"]
+  notes: >-
+    Native checking and named-axiom audits were performed on Lean 4.37.1 and the
+    pinned Mathlib revision. The Challenge/Solution statement types were checked
+    independently. The revised public package has not passed official Comparator
+    or Registry verification; no human peer review is claimed.

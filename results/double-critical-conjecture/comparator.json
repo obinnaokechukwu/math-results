@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "TihanyPublished.direct96_main_counterexample",
+    "TihanyPublished.direct_kStar_lt_two_pow_254",
+    "TihanyPublished.direct96_main_and_split",
+    "TihanyPublished.direct_double_critical_universality"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}
