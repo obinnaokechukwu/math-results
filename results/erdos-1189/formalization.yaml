@@ -1,0 +1,30 @@
+project:
+  name: Erdős 1189 - irreducible covering sets
+  description: Lean formalization of the manuscript on irreducible covering sets.
+  authors: [Obinna Okechukwu]
+  license: Apache-2.0
+  responsible_maintainers: [Obinna Okechukwu]
+classification:
+  arxiv: math.NT
+  msc2020: [11B25]
+sources:
+  - title: A solution of Erdős's four questions on irreducible covering sets
+    authors: [Obinna Okechukwu]
+    type: preprint
+    location: Public manuscript record pending
+    relationship: formalizes
+status:
+  scope: Full manuscript (24 numbered results), all four literal Formal Conjectures #1189 parts, and the combined prize-facing theorem.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: [propext, Classical.choice, Quot.sound]
+automation:
+  methods:
+    - method: agent
+      models: []
+      tool_setup: Pinned Lean and Mathlib; stock cloud-only verification.
+fidelity:
+  divergences: Contraction uses the same ambient digit and row types with the contracted coordinate absent from all retained supports. The extension's local strictly later chain condition is equivalent to reaching a terminal row in the finite ordering. Distinct moduli and arbitrary reassignment after deletions are represented literally.
+review:
+  status: pending
+  notes: All 389 proof-owner modules passed bounded stock Lean, including requalification of the five whitespace-normalized files. All five modular Challenge files and root (72 intentional theorem placeholders), strict integrated aggregate and Solution, all 72 exact source-level type comparisons, and all 26 new named standard-axiom audits passed; previous 46 verified proof closures unchanged. Original Formal Conjectures definitions attributed under Apache-2.0. Official Comparator not run.

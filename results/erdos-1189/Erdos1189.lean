@@ -1,0 +1,48 @@
+module
+
+public import Erdos1189.LocalEquality
+public import Erdos1189.Contraction
+public import Erdos1189.Extension
+public import Erdos1189.IntegerSimpson
+public import Erdos1189.IntegerEnumeration
+public import Erdos1189.IntegerPolynomialCore
+public import Erdos1189.IntegerPolynomial
+public import Erdos1189.MaximumConclusion
+public import Erdos1189.InfiniteDivisorFamilies
+public import Erdos1189.AvailableCardError
+public import Erdos1189.AvailableMassError
+public import Erdos1189.MaximumReciprocalUpper
+public import Erdos1189.CutoffPolynomial
+public import Erdos1189.IntegerShortGroup
+public import Erdos1189.DivisorSupplyEventual
+public import Erdos1189.ControlReassignment
+public import Erdos1189.BinCodeRoster
+public import Erdos1189.SmallBinProbability
+public import Erdos1189.ActualSmallBinProbability
+public import Erdos1189.SmallBinUniquePrime
+public import Erdos1189.GlobalSmallSampleLaw
+public import Erdos1189.OfficialAnswers
+public import Erdos1189.CutoffReciprocalSpec
+public import Erdos1189.PackingLemma
+public import Erdos1189.TightSecondFormula
+public import Erdos1189.PhysicalGapAdjustment
+public import Erdos1189.ReciprocalSlackLimits
+public import Erdos1189.AreaCountLower
+public import Erdos1189.PrimeAreaAsymptotic
+public import Erdos1189.OfficialPartI
+public import Erdos1189.ControlMomentScalars
+public import Erdos1189.ActualCommonGoodSample
+public import Erdos1189.PhysicalActiveFree
+public import Erdos1189.RootActivationForced
+public import Erdos1189.PhysicalSlotsInduction
+public import Erdos1189.PhysicalControlNecessity
+public import Erdos1189.PhysicalControlProposition
+public import Erdos1189.ManuscriptControlIrreducible
+public import Erdos1189.ManuscriptMainEndpoints
+public import Erdos1189.ManuscriptCutoffTheorems
+public import Erdos1189.OfficialPartIII
+public import Erdos1189.PrizeConclusion
+public import Erdos1189.ManuscriptSupply
+public import Erdos1189.JointMainWitness
+
+/-! Verified numbered results and exact auxiliary statements. -/
