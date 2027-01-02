@@ -11,7 +11,7 @@ sources:
   - title: A solution of Erdős's four questions on irreducible covering sets
     authors: [Obinna Okechukwu]
     type: preprint
-    location: Public manuscript record pending
+    location: https://hexagonmath.org/2701.01568v1
     relationship: formalizes
 status:
   scope: Full manuscript (24 numbered results), all four literal Formal Conjectures #1189 parts, and the combined prize-facing theorem.

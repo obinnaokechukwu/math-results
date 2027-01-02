@@ -4,9 +4,7 @@
 
 Erdős (1980) asked four questions about irreducible covering sets, the finite sets of distinct moduli that admit a covering of the integers but lose this property when any modulus is deleted, even if all residues may be reassigned (Erdős Problem #1189). He asked how many such sets of size $k$ there are, how small and how large their greatest modulus can be, whether infinitely many integers have their divisors greater than one forming such a set, and how large their reciprocal sum can be. We answer all four, recovering Sun's positive answer to the third. For sets of size $k$, the least possible greatest modulus is asymptotic to $k/(1-\log 2)$, improving Pickhardt's bound $O(k\log^2 k)$, and the maximum reciprocal sum is asymptotic to $(3/2-\log 2)\log k$, attaining Öztürk's upper constant. The same constant holds when a bound on the moduli replaces the size. A finite recurrence enumerates the sets and computes their extrema exactly. We classify the sets attaining the greatest possible modulus. We estimate the logarithm of the number of sets of size $k$ to within $O(k\log k)$ by an explicit sum over prime powers, and find its asymptotic at each fixed interior density under a bound on the moduli. The proofs use the fact that congruences can force a digit of every integer escaping them, so later congruences can inspect this digit without losing any of those integers. All 24 numbered results and the four statements of Erdős Problem #1189 in Formal Conjectures have been formally verified in Lean.
 
-**Lean:** [Code](./)
-
-Public manuscript link pending publication.
+**Lean:** [Code](./) · **Paper:** [Hexagon](https://hexagonmath.org/2701.01568v1)
 
 ## Original problem sources
 
